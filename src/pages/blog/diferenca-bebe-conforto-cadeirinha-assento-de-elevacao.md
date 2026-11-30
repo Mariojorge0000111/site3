@@ -54,7 +54,7 @@ A desvantagem é a duração curta. Na maioria dos modelos vendidos aqui o teto 
 
 A cadeirinha é a fase em que o dispositivo deixa de ser uma concha e vira uma cadeira presa ao carro. O que define essa fase é o **cinto de 5 pontos próprio**: duas alças nos ombros, duas faixas no quadril e uma entre as pernas. É ele que segura a criança, não o cinto do carro.
 
-Algumas cadeirinhas começam no nascimento e fazem também o papel do bebê conforto. Outras, como a Fisher-Price MaxGuard, começam depois dele: segundo o fabricante, ela vai de 76 a 150 cm e só funciona de frente. Já uma multigrupo como a [Litet All Stages Fix 2.0](/reviews/litet-all-stages-fix-2/) faz as três fases numa peça só, com ISOFIX em todas.
+Algumas cadeirinhas começam no nascimento e fazem também o papel do bebê conforto. Outras, como a [Fisher-Price MaxGuard](/reviews/fisher-price-maxguard/), começam depois dele: segundo o fabricante, ela vai de 76 a 150 cm e só funciona de frente. Já uma multigrupo como a [Litet All Stages Fix 2.0](/reviews/litet-all-stages-fix-2/) faz as três fases numa peça só, com ISOFIX em todas.
 
 O ponto mais importante da cadeirinha é **quanto tempo ela deixa a criança de costas**. Há modelos em que a posição de costas acaba nos mesmos 13 kg do bebê conforto e modelos que vão até 18 kg. O texto sobre [quando virar a cadeirinha de frente](/blog/quando-virar-a-cadeirinha-de-frente/) explica por que vale esticar essa fase.
 
@@ -65,7 +65,7 @@ O assento de elevação é o mais mal entendido dos três. Ele **não segura a c
 - a faixa de baixo passe sobre as coxas e o osso do quadril, e não na barriga;
 - a faixa de cima cruze o meio do ombro e do peito, e não o pescoço.
 
-Existem dois tipos. O **com encosto**, como o [Burigotto Protege Fix](/reviews/burigotto-protege-fix/) (15 a 36 kg, segundo o fabricante), tem guias para a faixa do ombro e apoia a cabeça. O **sem encosto**, ou booster, como o Chicco GoFit Plus (18 a 36 kg), só levanta a criança e serve para quem já é maior.
+Existem dois tipos. O **com encosto**, como o [Burigotto Protege Fix](/reviews/burigotto-protege-fix/) (15 a 36 kg, segundo o fabricante), tem guias para a faixa do ombro e apoia a cabeça. O **sem encosto**, ou booster, como o [Chicco GoFit Plus](/reviews/chicco-gofit-plus/) (18 a 36 kg), só levanta a criança e serve para quem já é maior.
 
 ## Quando passar de uma fase para a outra
 

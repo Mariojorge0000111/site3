@@ -61,7 +61,7 @@ Dados dos fabricantes e anúncios. Preços de referência no Mercado Livre em ou
 
 **Safety 1st** tem a cadeira com a maior nota que demos: a [i-NXT 360](/reviews/safety-1st-i-nxt-360/), giratória i-Size com 5 reclinações. A [Multifix](/reviews/safety-1st-multifix/) é a multigrupo que serve em quase qualquer carro.
 
-Um dado curioso: Maxi-Cosi, Safety 1st e Cosco fazem parte do mesmo grupo, a Dorel Juvenile, segundo a própria empresa. Isso mostra como "marca" diz pouco sobre o produto: o mesmo grupo vende o bebê conforto mais barato que avaliamos, o Cosco Wizz, e uma das giratórias mais caras, a Spinel 360.
+Um dado curioso: Maxi-Cosi, Safety 1st e Cosco fazem parte do mesmo grupo, a Dorel Juvenile, segundo a própria empresa. Isso mostra como "marca" diz pouco sobre o produto: o mesmo grupo vende o bebê conforto mais barato que avaliamos, o [Cosco Wizz](/reviews/cosco-wizz/), e uma das giratórias mais caras, a Spinel 360.
 
 **Fisher-Price** tem uma linha inteira i-Size. A [ShieldPro 360](/reviews/fisher-price-shieldpro-360/) é a giratória i-Size mais em conta que avaliamos. O porém é o histórico curto, com poucas avaliações publicadas.
 

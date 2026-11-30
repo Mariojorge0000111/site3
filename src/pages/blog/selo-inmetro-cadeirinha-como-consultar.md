@@ -78,7 +78,7 @@ Imprima ou salve esta lista. Ela leva a conferência da loja até a primeira via
 2. **No anúncio:** veja qual norma aparece (NBR 14400, R129 ou FMVSS 213). Se ele cita uma norma estrangeira e não fala em Inmetro, desconfie.
 3. **Na loja ou ao receber:** encontre o selo do Inmetro na cadeira. Ele precisa estar no produto, e não só na caixa.
 4. **Ao receber:** anote o número de registro da etiqueta e compare com o do anúncio e o do manual.
-5. **Ao receber:** confira se o manual está em português e se a faixa de peso ou altura da etiqueta bate com a do anúncio. Anúncio com ficha trocada acontece, como aconteceu com a ficha de um assento de elevação que avaliamos, o Burigotto Protege Fix.
+5. **Ao receber:** confira se o manual está em português e se a faixa de peso ou altura da etiqueta bate com a do anúncio. Anúncio com ficha trocada acontece, como aconteceu com a ficha de um assento de elevação que avaliamos, o [Burigotto Protege Fix](/reviews/burigotto-protege-fix/).
 6. **Se algo não bater:** não instale. Fale com o vendedor e, se a resposta não resolver, devolva. Compra online dá direito de arrependimento.
 7. **Guarde a caixa e a nota** até a primeira viagem. Elas ajudam se precisar trocar ou acionar a garantia.
 

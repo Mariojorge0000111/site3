@@ -48,7 +48,7 @@ Para cadeirinha, a gente faria assim:
 
 - **Anote o preço do modelo exato** em pelo menos três lojas, com frete, desde o começo de novembro.
 - **Compare mais de um anúncio.** O mesmo modelo muda de valor conforme o vendedor. Se a "oferta" só aparece num anúncio isolado, não é oferta.
-- **Desconfie dos modelos de preço largo.** Algumas cadeiras aparecem com valores muito diferentes conforme o vendedor. A Cosco Evolutty 360 X fica na faixa intermediária e a Maxi-Cosi Spinel 360 na mais alta. Nesses casos, o "desconto" pode ser só a diferença entre um vendedor caro e um normal.
+- **Desconfie dos modelos de preço largo.** Algumas cadeiras aparecem com valores muito diferentes conforme o vendedor. A [Cosco Evolutty 360 X](/reviews/cosco-evolutty-360-x/) fica na faixa intermediária e a [Maxi-Cosi Spinel 360](/reviews/maxi-cosi-spinel-360/) na mais alta. Nesses casos, o "desconto" pode ser só a diferença entre um vendedor caro e um normal.
 - **Compare a mesma versão.** Bebê conforto com base e sem base são produtos com preços diferentes. Não compare um com o outro.
 
 Este texto não promete desconto em nenhum modelo. O que a gente garante é que, com essa régua, você sabe dizer se o preço do dia é bom.

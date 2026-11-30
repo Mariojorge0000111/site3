@@ -40,18 +40,18 @@ Toda cadeirinha vendida no Brasil passa por ensaios de impacto para conseguir o 
 
 | Até quando vai de costas, segundo o fabricante | Modelos |
 |---|---|
-| 18 kg | Maxi-Cosi Spinel 360, Joie Every Stage FX, Cosco Evolutty 360 X, Kiddo Supra 360 |
+| 18 kg | Maxi-Cosi Spinel 360, Joie Every Stage FX, [Cosco Evolutty 360 X](/reviews/cosco-evolutty-360-x/), Kiddo Supra 360 |
 | 87 cm (cerca de 13 kg) | Safety 1st i-NXT 360 |
-| 13 kg (grupo 0+) | Safety 1st Multifix, Cosco Progress, Litet All Stages Fix 2.0 |
-| Limite de altura do manual | Fisher-Price ShieldPro 360, Fisher-Price GrowStages |
+| 13 kg (grupo 0+) | [Safety 1st Multifix](/reviews/safety-1st-multifix/), [Cosco Progress](/reviews/cosco-progress/), [Litet All Stages Fix 2.0](/reviews/litet-all-stages-fix-2/) |
+| Limite de altura do manual | Fisher-Price ShieldPro 360, [Fisher-Price GrowStages](/reviews/fisher-price-growstages/) |
 
 Os sinais de quando virar estão em [quando virar a cadeirinha de frente](/blog/quando-virar-a-cadeirinha-de-frente/).
 
 ## Recurso 2: i-Size (R129) e teste de impacto lateral
 
-A norma i-Size exige um ensaio de batida lateral que a R44/04 não exigia, classifica a cadeira pela altura e obriga a posição de costas até pelo menos 15 meses. Nas fichas, são i-Size: Safety 1st i-NXT 360, Fisher-Price ShieldPro 360, Fisher-Price GrowStages, Fisher-Price MaxGuard e Maxi-Cosi Pebble 360 Pro².
+A norma i-Size exige um ensaio de batida lateral que a R44/04 não exigia, classifica a cadeira pela altura e obriga a posição de costas até pelo menos 15 meses. Nas fichas, são i-Size: Safety 1st i-NXT 360, Fisher-Price ShieldPro 360, Fisher-Price GrowStages, [Fisher-Price MaxGuard](/reviews/fisher-price-maxguard/) e Maxi-Cosi Pebble 360 Pro².
 
-Fora da i-Size, alguns modelos anunciam proteção lateral própria, como a Air Protect da Safety 1st Multifix. Ela pode ajudar, mas não passou pelo ensaio lateral da R129. Em outros, como o Burigotto Protege Fix, o Cosco Wizz e o Galzerano Cocoon, o anúncio não informa proteção lateral reforçada. O guia [o que é i-Size](/guias/o-que-e-i-size/) explica a norma em detalhe.
+Fora da i-Size, alguns modelos anunciam proteção lateral própria, como a Air Protect da Safety 1st Multifix. Ela pode ajudar, mas não passou pelo ensaio lateral da R129. Em outros, como o [Burigotto Protege Fix](/reviews/burigotto-protege-fix/), o [Cosco Wizz](/reviews/cosco-wizz/) e o [Galzerano Cocoon](/reviews/galzerano-cocoon/), o anúncio não informa proteção lateral reforçada. O guia [o que é i-Size](/guias/o-que-e-i-size/) explica a norma em detalhe.
 
 ## Recurso 3: terceiro ponto contra a rotação
 

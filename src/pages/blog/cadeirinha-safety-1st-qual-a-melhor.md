@@ -91,7 +91,7 @@ O porém é o carro. Nos grupos 0+ e 1, ela só instala com ISOFIX e top tether 
 
 **Carro com ISOFIX e top tether, rotina diária:** a [i-NXT 360](/reviews/safety-1st-i-nxt-360/), do nascimento aos 36 kg.
 
-**Carro sem top tether ou sem ISOFIX:** a [Multifix](/reviews/safety-1st-multifix/). Se o orçamento é ainda menor e a cadeira vai trocar de carro, compare com a Cosco Progress no nosso comparativo [Multifix ou Cosco Progress](/comparativos/safety-1st-multifix-vs-cosco-progress/).
+**Carro sem top tether ou sem ISOFIX:** a [Multifix](/reviews/safety-1st-multifix/). Se o orçamento é ainda menor e a cadeira vai trocar de carro, compare com a [Cosco Progress](/reviews/cosco-progress/) no nosso comparativo [Multifix ou Cosco Progress](/comparativos/safety-1st-multifix-vs-cosco-progress/).
 
 **Quer ficar de costas até 18 kg:** fora da Safety 1st. A [Joie Every Stage FX](/reviews/joie-every-stage-fx/) faz isso sem giro e sem exigir ISOFIX de costas.
 

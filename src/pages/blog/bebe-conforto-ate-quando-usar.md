@@ -36,7 +36,7 @@ O bebê conforto é testado com bonecos de um certo peso e tamanho. Dentro dessa
 
 Por isso existem dois limites, e vale o primeiro que chegar:
 
-- **Peso.** Nos modelos do grupo 0+, o teto é 13 kg. É o caso do [Cosco Wizz](/reviews/cosco-wizz/), do Galzerano Cocoon e do Maxi-Cosi Citi².
+- **Peso.** Nos modelos do grupo 0+, o teto é 13 kg. É o caso do [Cosco Wizz](/reviews/cosco-wizz/), do [Galzerano Cocoon](/reviews/galzerano-cocoon/) e do Maxi-Cosi Citi².
 - **Altura.** Mesmo leve, um bebê comprido pode ficar com a cabeça perto demais da borda da concha. Nessa situação, a concha deixa de cobrir a cabeça numa batida. O manual diz exatamente qual folga precisa existir entre o topo da cabeça e a borda.
 
 Nas cadeiras **i-Size** a conta muda um pouco. i-Size é o nome popular da norma europeia **R129**, que classifica a cadeira pela altura da criança em centímetros, com um limite de peso junto. O [Maxi-Cosi Pebble 360 Pro](/reviews/maxi-cosi-pebble-360-pro/), por exemplo, vai de 40 a 87 cm, o que dá cerca de 15 meses de uso. Se quiser entender a diferença entre as normas com calma, o [guia sobre o que é i-Size](/guias/o-que-e-i-size/) explica ponto a ponto.
@@ -79,16 +79,16 @@ E aqui vai o que **não** é sinal de troca:
 | A sua situação | O que faz sentido | Por quê |
 |---|---|---|
 | Quer o máximo de tempo de costas e tem carro com ISOFIX | Maxi-Cosi Spinel 360 | Vai de costas até 18 kg e usa perna de apoio |
-| Carro com ISOFIX e top tether, orçamento médio | Cosco Evolutty 360 X ou Kiddo Supra 360 | Giram e vão de costas até 18 kg |
-| Carro sem ISOFIX | Joie Every Stage FX | Vai de costas até 18 kg presa com o cinto do carro |
-| Orçamento apertado | Cosco Progress ou Safety 1st Multifix | Cumprem a lei, mas de costas só até 13 kg |
-| Criança já passou de 15 meses e 76 cm e vai de frente | Fisher-Price MaxGuard | Cadeirinha i-Size só de frente, de 76 a 150 cm |
+| Carro com ISOFIX e top tether, orçamento médio | [Cosco Evolutty 360 X](/reviews/cosco-evolutty-360-x/) ou [Kiddo Supra 360](/reviews/kiddo-supra-360/) | Giram e vão de costas até 18 kg |
+| Carro sem ISOFIX | [Joie Every Stage FX](/reviews/joie-every-stage-fx/) | Vai de costas até 18 kg presa com o cinto do carro |
+| Orçamento apertado | [Cosco Progress](/reviews/cosco-progress/) ou [Safety 1st Multifix](/reviews/safety-1st-multifix/) | Cumprem a lei, mas de costas só até 13 kg |
+| Criança já passou de 15 meses e 76 cm e vai de frente | [Fisher-Price MaxGuard](/reviews/fisher-price-maxguard/) | Cadeirinha i-Size só de frente, de 76 a 150 cm |
 
 **Top tether** é a fita que sai do alto da cadeira e prende num ponto atrás do banco do carro, para segurar a rotação para frente. **Perna de apoio** é uma haste que desce da base até o assoalho e faz o mesmo papel.
 
 ## A armadilha das cadeiras que vão de costas só até 13 kg
 
-Esse é o ponto que quase ninguém explica. Várias cadeiras do nascimento aos 36 kg só permitem a posição de costas no grupo 0+, ou seja, até 13 kg. É o caso do Cosco Progress, do Safety 1st Multifix e do Litet All Stages Fix 2.0.
+Esse é o ponto que quase ninguém explica. Várias cadeiras do nascimento aos 36 kg só permitem a posição de costas no grupo 0+, ou seja, até 13 kg. É o caso do Cosco Progress, do Safety 1st Multifix e do [Litet All Stages Fix 2.0](/reviews/litet-all-stages-fix-2/).
 
 Se o seu bebê saiu do bebê conforto **pelo peso**, ao chegar a 13 kg, uma dessas cadeiras não acrescenta nenhum dia de costas. Ele entra nela já de frente. Se saiu **pela altura**, antes dos 13 kg, elas ainda dão alguns meses de costas.
 

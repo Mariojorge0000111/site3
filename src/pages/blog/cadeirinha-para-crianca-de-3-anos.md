@@ -34,7 +34,7 @@ Essa é a idade em que muita família pensa em "simplificar" e passar para o ass
 
 A Resolução Contran nº 819/2021 coloca a criança **de 1 a 4 anos, de 9 a 18 kg**, na fase da cadeirinha. O assento de elevação é a fase seguinte, **dos 4 aos 7 anos e meio, de 15 a 36 kg**. Em qualquer caso, a criança vai no banco de trás, salvo as exceções do art. 3º explicadas no [guia da lei da cadeirinha](/guias/lei-da-cadeirinha/).
 
-O texto dos fabricantes acompanha: os assentos de elevação que a gente avaliou começam em 15 kg (Burigotto Protege Fix) e em 18 kg (Chicco GoFit Plus), e as fichas indicam uso a partir de cerca de 4 anos.
+O texto dos fabricantes acompanha: os assentos de elevação que a gente avaliou começam em 15 kg ([Burigotto Protege Fix](/reviews/burigotto-protege-fix/)) e em 18 kg ([Chicco GoFit Plus](/reviews/chicco-gofit-plus/)), e as fichas indicam uso a partir de cerca de 4 anos.
 
 ## Por que o cinto de 5 pontos ainda é a melhor opção
 

@@ -97,7 +97,7 @@ O que não vale é adiantar fase para ganhar espaço. Criança abaixo de 15 kg n
 
 ## O que a gente faria
 
-**Bebê conforto e criança de 2 ou 3 anos:** o bebê conforto atrás do passageiro, de preferência com base para encaixar a concha sem passar o cinto toda vez, como o [Maxi-Cosi Citi²](/reviews/maxi-cosi-citi-2/), ou o leve Cosco Wizz. A criança maior atrás do motorista, numa cadeira firme no ISOFIX, como a [Litet All Stages Fix 2.0](/reviews/litet-all-stages-fix-2/).
+**Bebê conforto e criança de 2 ou 3 anos:** o bebê conforto atrás do passageiro, de preferência com base para encaixar a concha sem passar o cinto toda vez, como o [Maxi-Cosi Citi²](/reviews/maxi-cosi-citi-2/), ou o leve [Cosco Wizz](/reviews/cosco-wizz/). A criança maior atrás do motorista, numa cadeira firme no ISOFIX, como a [Litet All Stages Fix 2.0](/reviews/litet-all-stages-fix-2/).
 
 **Cadeira de costas e criança de 5 anos:** a cadeira de costas atrás do passageiro. Uma giratória como a [Safety 1st i-NXT 360](/reviews/safety-1st-i-nxt-360/) ajuda a prender de frente para a porta, mas confira o espaço, porque ela ocupa bastante lugar. A criança maior num assento com encosto como o [Burigotto Protege Fix](/reviews/burigotto-protege-fix/), com os ganchos ISOFIX que deixam o assento firme mesmo vazio.
 

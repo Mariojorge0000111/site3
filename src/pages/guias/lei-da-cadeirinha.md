@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Artigo.astro
-titulo: "Lei da cadeirinha 2026: tabela de idade, peso e multa"
-descricao: "Tabela 2026 da lei da cadeirinha: bebê conforto, cadeirinha e assento por idade, peso e altura (1,45 m), multa de R$ 293,47 e o que mudou."
+titulo: "Tabela de idade para cadeirinha 2026"
+descricao: "Tabela 2026 por idade e peso: bebê conforto até 1 ano ou 13 kg, cadeirinha de 1 a 4 anos, assento até 7 anos e meio e cinto até 10 anos ou 1,45 m."
 h1: "Lei da cadeirinha 2026: o que a Resolução 819 exige, até que idade usar e qual é a multa"
 intro: "A regra vale para toda criança com menos de 10 anos que ainda não chegou a 1,45 m: ela viaja no banco de trás, no dispositivo certo para a fase. Quem descumpre leva multa gravíssima de R$ 293,47, 7 pontos na CNH e tem o carro retido até corrigir."
 data: "2026-10-31"

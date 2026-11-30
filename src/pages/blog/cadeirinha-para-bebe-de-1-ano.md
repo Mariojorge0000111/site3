@@ -79,8 +79,8 @@ Quando o bebê conforto acaba perto de 1 ano, a próxima cadeira precisa continu
 | Cosco Evolutty 360 X | 18 kg | ISOFIX com top tether |
 | Kiddo Supra 360 | 18 kg | ISOFIX com top tether com alarme |
 | Joie Every Stage FX | 18 kg | Cinto do carro |
-| Safety 1st i-NXT 360 | 87 cm (cerca de 13 kg) | ISOFIX com top tether |
-| Cosco Progress, Safety 1st Multifix, Litet All Stages Fix 2.0 | 13 kg (grupo 0+) | Cinto ou ISOFIX, conforme o modelo |
+| [Safety 1st i-NXT 360](/reviews/safety-1st-i-nxt-360/) | 87 cm (cerca de 13 kg) | ISOFIX com top tether |
+| [Cosco Progress](/reviews/cosco-progress/), [Safety 1st Multifix](/reviews/safety-1st-multifix/), [Litet All Stages Fix 2.0](/reviews/litet-all-stages-fix-2/) | 13 kg (grupo 0+) | Cinto ou ISOFIX, conforme o modelo |
 
 Se o bebê saiu do bebê conforto perto dos 13 kg, uma cadeira que vai de costas só até 13 kg não acrescenta tempo de costas: ele entraria nela já de frente. Se saiu pela altura, com 10 ou 11 kg, essas cadeiras ainda dão alguns meses. Para comparar os limites lado a lado, use o comparador de cadeirinhas do site.
 

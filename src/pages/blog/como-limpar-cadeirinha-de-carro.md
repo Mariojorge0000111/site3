@@ -83,7 +83,7 @@ Este é o ângulo que quase ninguém comenta: a limpeza em si raramente causa pr
 - [ ] As etiquetas com o selo do Inmetro, a faixa de uso e o número de registro continuam no lugar.
 - [ ] A cadeira foi reinstalada no carro e passou no teste da mão: segure perto do ponto de fixação e tente mover para os lados e para a frente.
 
-Se algo não bater com as fotos, pare e consulte o manual. Na Safety 1st Multifix, por exemplo, o cinto e o apoio de cabeça regulam juntos, e isso só funciona se as cintas passarem pelo caminho certo. Para reinstalar, o guia [ISOFIX ou cinto](/guias/isofix-ou-cinto/) mostra o que conferir em cada tipo de fixação.
+Se algo não bater com as fotos, pare e consulte o manual. Na [Safety 1st Multifix](/reviews/safety-1st-multifix/), por exemplo, o cinto e o apoio de cabeça regulam juntos, e isso só funciona se as cintas passarem pelo caminho certo. Para reinstalar, o guia [ISOFIX ou cinto](/guias/isofix-ou-cinto/) mostra o que conferir em cada tipo de fixação.
 
 ## Com que frequência limpar?
 

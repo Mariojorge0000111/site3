@@ -48,7 +48,7 @@ O que dá para fazer:
 - **De frente:** em viagens longas, use a posição mais reclinada que o manual libera para essa fase. A criança fica com o tronco mais para trás e a cabeça encosta no apoio.
 - **Bebê conforto preso com cinto do carro:** o ângulo depende de como o cinto passou pelas guias. O texto sobre [como instalar o bebê conforto no carro](/blog/como-instalar-bebe-conforto-no-carro/) mostra como acertar.
 
-Os modelos variam bastante aqui. Segundo os fabricantes, a [Joie Every Stage FX](/reviews/joie-every-stage-fx/) tem 6 posições de reclinação, a [Kiddo Supra 360](/reviews/kiddo-supra-360/) tem 5 e a [Safety 1st i-NXT 360](/reviews/safety-1st-i-nxt-360/) tem 5, ajustáveis com a cadeira instalada. Já a Fisher-Price MaxGuard não reclina, e a ShieldPro 360 tem só uma reclinação de costas.
+Os modelos variam bastante aqui. Segundo os fabricantes, a [Joie Every Stage FX](/reviews/joie-every-stage-fx/) tem 6 posições de reclinação, a [Kiddo Supra 360](/reviews/kiddo-supra-360/) tem 5 e a [Safety 1st i-NXT 360](/reviews/safety-1st-i-nxt-360/) tem 5, ajustáveis com a cadeira instalada. Já a [Fisher-Price MaxGuard](/reviews/fisher-price-maxguard/) não reclina, e a ShieldPro 360 tem só uma reclinação de costas.
 
 ## Ajuste 2: apoio de cabeça na altura certa
 

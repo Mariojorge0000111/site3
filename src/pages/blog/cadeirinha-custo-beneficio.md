@@ -36,7 +36,7 @@ Cada modelo do site recebe cinco notas de 0 a 10. A nota geral pesa segurança e
 
 Duas observações honestas antes da tabela:
 
-- **A nota de custo não é a nota geral.** O Burigotto Protege Fix tem custo 9,5 e geral 8,2. A Maxi-Cosi Spinel 360 tem custo 6,5 e geral 8,8. Uma é barata, a outra é boa, e as duas coisas não se confundem.
+- **A nota de custo não é a nota geral.** O [Burigotto Protege Fix](/reviews/burigotto-protege-fix/) tem custo 9,5 e geral 8,2. A [Maxi-Cosi Spinel 360](/reviews/maxi-cosi-spinel-360/) tem custo 6,5 e geral 8,8. Uma é barata, a outra é boa, e as duas coisas não se confundem.
 - **A tabela não traz valor.** A coluna Faixa diz entrada, intermediária, premium ou mais alta. Em alguns modelos, como Evolutty, Joie e Spinel, a diferença entre anúncios é grande.
 
 ## Tabela: nota, notas por critério e faixa de preço
@@ -51,9 +51,9 @@ Cadeiras que cobrem do nascimento aos 36 kg, da faixa de entrada à mais alta.
 | Cosco Evolutty 360 X | 8,7 | 9,0 | 8,5 | 8,5 | 9,5 | 7,5 | faixa intermediária |
 | Fisher-Price ShieldPro 360 | 8,9 | 9,3 | 8,5 | 8,5 | 9,5 | 8,5 | faixa premium |
 | Safety 1st i-NXT 360 | 9,1 | 9,5 | 9,0 | 9,0 | 9,5 | 8,0 | faixa premium |
-| Fisher-Price GrowStages | 8,8 | 9,2 | 8,5 | 8,5 | 9,5 | 8,0 | faixa premium |
-| Kiddo Supra 360 | 8,8 | 9,0 | 8,5 | 8,5 | 9,5 | 8,0 | faixa premium |
-| Joie Every Stage FX | 8,7 | 9,0 | 8,0 | 9,0 | 9,5 | 7,5 | faixa premium |
+| [Fisher-Price GrowStages](/reviews/fisher-price-growstages/) | 8,8 | 9,2 | 8,5 | 8,5 | 9,5 | 8,0 | faixa premium |
+| [Kiddo Supra 360](/reviews/kiddo-supra-360/) | 8,8 | 9,0 | 8,5 | 8,5 | 9,5 | 8,0 | faixa premium |
+| [Joie Every Stage FX](/reviews/joie-every-stage-fx/) | 8,7 | 9,0 | 8,0 | 9,0 | 9,5 | 7,5 | faixa premium |
 | Maxi-Cosi Spinel 360 | 8,8 | 9,4 | 9,0 | 9,0 | 9,5 | 6,5 | faixa mais alta |
 
 ## O que cada degrau de preço compra
