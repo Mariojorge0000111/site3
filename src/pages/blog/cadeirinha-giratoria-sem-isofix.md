@@ -36,13 +36,13 @@ Isso não quer dizer que não exista no mercado algum modelo que gire e aceite c
 |---|---|---|---|
 | [Safety 1st i-NXT 360](/reviews/safety-1st-i-nxt-360/) | Obrigatório nos grupos 0+ e 1 | Top tether (0+ e 1) | 87 cm (cerca de 13 kg) |
 | [Cosco Evolutty 360 X](/reviews/cosco-evolutty-360-x/) | Obrigatório nos grupos 0+ e 1 | Top tether (0+ e 1) | 18 kg |
-| Kiddo Supra 360 | Sim | Top tether com alarme | 18 kg |
-| Fisher-Price ShieldPro 360 | Sim | Top tether | Limite de altura do manual |
+| [Kiddo Supra 360](/reviews/kiddo-supra-360/) | Sim | Top tether com alarme | 18 kg |
+| [Fisher-Price ShieldPro 360](/reviews/fisher-price-shieldpro-360/) | Sim | Top tether | Limite de altura do manual |
 | [Maxi-Cosi Spinel 360](/reviews/maxi-cosi-spinel-360/) | Sim | Perna de apoio | 18 kg |
 
 Dados segundo os fabricantes. Na i-NXT e na Evolutty, o ISOFIX passa a ser opcional nos grupos 2 e 3, quando a criança já usa o cinto do carro. Mas para chegar lá a cadeira precisa ter sido usada nas fases anteriores, que exigem ISOFIX. Para quem compra do nascimento, não muda nada.
 
-O bebê conforto Maxi-Cosi Pebble 360 Pro², cuja base gira, segue a mesma lógica: a base é ISOFIX com perna de apoio.
+O bebê conforto [Maxi-Cosi Pebble 360 Pro²](/reviews/maxi-cosi-pebble-360-pro/), cuja base gira, segue a mesma lógica: a base é ISOFIX com perna de apoio.
 
 ## Por que o giro costuma exigir ISOFIX
 

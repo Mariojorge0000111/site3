@@ -37,22 +37,22 @@ Faixas do Mercado Livre em outubro de 2026, dos 17 modelos que a gente avaliou. 
 | Tipo | Modelo | Faixa de preço |
 |---|---|---|
 | Bebê conforto | [Cosco Wizz](/reviews/cosco-wizz/) | R$ 280 a R$ 470 |
-| Bebê conforto | Galzerano Cocoon | R$ 410 a R$ 530 |
+| Bebê conforto | [Galzerano Cocoon](/reviews/galzerano-cocoon/) | R$ 410 a R$ 530 |
 | Bebê conforto com base | Maxi-Cosi Citi² | R$ 1.030 a R$ 1.800 |
-| Bebê conforto i-Size premium | Maxi-Cosi Pebble 360 Pro² | R$ 3.100 a R$ 3.500 |
+| Bebê conforto i-Size premium | [Maxi-Cosi Pebble 360 Pro²](/reviews/maxi-cosi-pebble-360-pro/) | R$ 3.100 a R$ 3.500 |
 | Multigrupo 0 a 36 kg | [Cosco Progress](/reviews/cosco-progress/) | R$ 520 a R$ 780 |
 | Multigrupo com ISOFIX | [Litet All Stages Fix 2.0](/reviews/litet-all-stages-fix-2/) | R$ 730 a R$ 920 |
-| Multigrupo ISOFIX ou cinto | Safety 1st Multifix | R$ 840 a R$ 1.000 |
-| Multigrupo i-Size | Fisher-Price GrowStages | R$ 1.260 a R$ 1.900 |
-| Multigrupo de costas até 18 kg | Joie Every Stage FX | R$ 1.430 a R$ 3.000 |
-| Cadeirinha i-Size de frente | Fisher-Price MaxGuard | R$ 920 a R$ 1.580 |
-| Giratória | Cosco Evolutty 360 X | R$ 920 a R$ 1.800 |
-| Giratória i-Size | Fisher-Price ShieldPro 360 | R$ 1.190 a R$ 1.360 |
+| Multigrupo ISOFIX ou cinto | [Safety 1st Multifix](/reviews/safety-1st-multifix/) | R$ 840 a R$ 1.000 |
+| Multigrupo i-Size | [Fisher-Price GrowStages](/reviews/fisher-price-growstages/) | R$ 1.260 a R$ 1.900 |
+| Multigrupo de costas até 18 kg | [Joie Every Stage FX](/reviews/joie-every-stage-fx/) | R$ 1.430 a R$ 3.000 |
+| Cadeirinha i-Size de frente | [Fisher-Price MaxGuard](/reviews/fisher-price-maxguard/) | R$ 920 a R$ 1.580 |
+| Giratória | [Cosco Evolutty 360 X](/reviews/cosco-evolutty-360-x/) | R$ 920 a R$ 1.800 |
+| Giratória i-Size | [Fisher-Price ShieldPro 360](/reviews/fisher-price-shieldpro-360/) | R$ 1.190 a R$ 1.360 |
 | Giratória i-Size | [Safety 1st i-NXT 360](/reviews/safety-1st-i-nxt-360/) | R$ 1.250 a R$ 1.950 |
-| Giratória | Kiddo Supra 360 | R$ 1.380 a R$ 1.710 |
+| Giratória | [Kiddo Supra 360](/reviews/kiddo-supra-360/) | R$ 1.380 a R$ 1.710 |
 | Giratória premium | [Maxi-Cosi Spinel 360](/reviews/maxi-cosi-spinel-360/) | R$ 2.450 a R$ 4.600 |
 | Assento com encosto | [Burigotto Protege Fix](/reviews/burigotto-protege-fix/) | R$ 200 a R$ 380 |
-| Assento sem encosto | Chicco GoFit Plus | R$ 640 a R$ 790 |
+| Assento sem encosto | [Chicco GoFit Plus](/reviews/chicco-gofit-plus/) | R$ 640 a R$ 790 |
 
 ## O que muda de uma faixa para outra
 

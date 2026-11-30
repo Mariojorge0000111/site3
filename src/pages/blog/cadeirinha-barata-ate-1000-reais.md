@@ -44,7 +44,7 @@ Faixas de referência no Mercado Livre em out/2026. Dados técnicos do fabricant
 | Litet All Stages Fix 2.0 | 0 a 36 kg | ISOFIX em todos os grupos, top tether | 8,6 | R$ 730 a R$ 920 |
 | Safety 1st Multifix | 0 a 36 kg | Cinto ou ISOFIX de frente | 8,6 | R$ 840 a R$ 1.000 |
 
-A Cosco Evolutty 360 X e a Fisher-Price MaxGuard aparecem em alguns anúncios a partir de R$ 920, mas a faixa de referência delas passa de R$ 1.500. Por isso ficaram fora desta lista.
+A [Cosco Evolutty 360 X](/reviews/cosco-evolutty-360-x/) e a [Fisher-Price MaxGuard](/reviews/fisher-price-maxguard/) aparecem em alguns anúncios a partir de R$ 920, mas a faixa de referência delas passa de R$ 1.500. Por isso ficaram fora desta lista.
 
 ## Do nascimento aos 36 kg: uma compra só
 

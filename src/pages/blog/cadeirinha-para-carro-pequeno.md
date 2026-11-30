@@ -61,7 +61,7 @@ Você só precisa de uma fita métrica e do celular para anotar.
 | Multigrupo sem giro, com ISOFIX | Firme e ainda relativamente leve | Litet All Stages Fix 2.0, 8,5 kg |
 | Cadeirinha só de frente, i-Size | Não usa o espaço de costas, porque começa a partir de 76 cm | Fisher-Price MaxGuard, 7 kg |
 | Giratória 360 | A que mais pede espaço e a mais pesada | i-NXT 360, 11,5 kg; Spinel 360, 14 kg |
-| Assento de elevação sem encosto | O mais compacto de todos, só para criança maior | Chicco GoFit Plus, 3 kg |
+| Assento de elevação sem encosto | O mais compacto de todos, só para criança maior | [Chicco GoFit Plus](/reviews/chicco-gofit-plus/), 3 kg |
 
 Os pesos são os informados pelos fabricantes. A gente não publica medidas de largura e comprimento porque elas não aparecem de forma consistente nos anúncios, e não vamos estimar.
 

@@ -49,7 +49,7 @@ O que o giro **não** faz: ele não protege mais numa batida. Na estrada, o asse
 
 ## Os contras: peso, preço, espaço e fixação
 
-**Peso.** O mecanismo e a base pesam. Entre as giratórias que informam o peso, a Fisher-Price ShieldPro 360 tem 11 kg, a Safety 1st i-NXT 360 tem 11,5 kg e a Maxi-Cosi Spinel 360 tem 14 kg, segundo os fabricantes. A Cosco Progress, fixa e sem ISOFIX, pesa 5,8 kg. Giratória é cadeira para instalar e deixar.
+**Peso.** O mecanismo e a base pesam. Entre as giratórias que informam o peso, a Fisher-Price ShieldPro 360 tem 11 kg, a Safety 1st i-NXT 360 tem 11,5 kg e a Maxi-Cosi Spinel 360 tem 14 kg, segundo os fabricantes. A [Cosco Progress](/reviews/cosco-progress/), fixa e sem ISOFIX, pesa 5,8 kg. Giratória é cadeira para instalar e deixar.
 
 **Preço.** As giratórias que avaliamos vão da faixa intermediária (Evolutty 360 X) à faixa mais alta (Spinel 360). Cadeiras fixas de 0 a 36 kg começam na faixa de entrada. O valor muda conforme o vendedor: confira no anúncio.
 

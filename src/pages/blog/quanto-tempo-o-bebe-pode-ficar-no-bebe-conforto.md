@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Post.astro
 titulo: "Quanto tempo o bebê pode ficar no bebê conforto?"
-descricao: "Até 2 horas seguidas, e menos no recém-nascido. Veja o limite por idade, por que ele existe e o que fazer em viagem longa de carro."
+descricao: "No máximo 2 horas seguidas no bebê conforto, e menos no recém-nascido. Por que a pausa existe e o que fazer numa viagem longa de carro."
 h1: "Quanto tempo o bebê pode ficar no bebê conforto: a regra das 2 horas, as pausas e o que fazer ao chegar"
 intro: "A orientação mais usada por fabricantes e entidades de segurança infantil é não passar de 2 horas seguidas no bebê conforto, com pausas para tirar o bebê da concha. Com recém-nascidos e prematuros, o ideal é parar antes. E, ao chegar, o bebê sai da concha: ela não é lugar para dormir fora do carro."
 categoria: "Uso e cuidados"

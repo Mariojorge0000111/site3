@@ -80,7 +80,7 @@ Nesses casos, outras coisas importam mais do que 700 g: ter base no carro, insta
 
 ## E as cadeiras do nascimento aos 36 kg?
 
-Elas pesam muito mais, mas você não carrega. Segundo os fabricantes, a Cosco Progress pesa 5,8 kg e a Maxi-Cosi Spinel 360, 14 kg. Ficam instaladas no carro, e o bebê sai no colo.
+Elas pesam muito mais, mas você não carrega. Segundo os fabricantes, a [Cosco Progress](/reviews/cosco-progress/) pesa 5,8 kg e a [Maxi-Cosi Spinel 360](/reviews/maxi-cosi-spinel-360/), 14 kg. Ficam instaladas no carro, e o bebê sai no colo.
 
 É a troca clássica: o bebê conforto é leve e sai do carro com o bebê dormindo; a cadeira que vai do nascimento aos 36 kg é pesada e fica no carro. O texto sobre [bebê conforto até quando usar](/blog/bebe-conforto-ate-quando-usar/) compara as duas rotinas.
 

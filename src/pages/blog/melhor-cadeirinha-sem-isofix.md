@@ -43,7 +43,7 @@ Nas fichas que a gente mantém, a situação de cada modelo é esta. Dados do fa
 | Galzerano Cocoon | Bebê conforto | Cinto de 3 pontos; base 8185 à parte | Sempre de costas | faixa de entrada |
 | Maxi-Cosi Citi² com base | Bebê conforto | Base presa com cinto de 3 pontos | Sempre de costas | faixa intermediária |
 
-Ficam de fora os modelos que, segundo a ficha, exigem ISOFIX nas primeiras fases, como a Safety 1st i-NXT 360 e a Cosco Evolutty 360 X, e os que a ficha só descreve com ISOFIX, sem informar instalação por cinto: Litet All Stages Fix 2.0, Maxi-Cosi Spinel 360, Kiddo Supra 360 e as Fisher-Price i-Size. Se você gosta de algum deles, o manual é quem diz se existe uma opção com cinto.
+Ficam de fora os modelos que, segundo a ficha, exigem ISOFIX nas primeiras fases, como a [Safety 1st i-NXT 360](/reviews/safety-1st-i-nxt-360/) e a [Cosco Evolutty 360 X](/reviews/cosco-evolutty-360-x/), e os que a ficha só descreve com ISOFIX, sem informar instalação por cinto: [Litet All Stages Fix 2.0](/reviews/litet-all-stages-fix-2/), [Maxi-Cosi Spinel 360](/reviews/maxi-cosi-spinel-360/), [Kiddo Supra 360](/reviews/kiddo-supra-360/) e as Fisher-Price i-Size. Se você gosta de algum deles, o manual é quem diz se existe uma opção com cinto.
 
 ## Só cinto: Cosco Progress
 

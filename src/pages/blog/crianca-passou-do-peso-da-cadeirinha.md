@@ -73,11 +73,11 @@ Segundo os fabricantes:
 |---|---|---|
 | [Maxi-Cosi Spinel 360](/reviews/maxi-cosi-spinel-360/) | 0 a 36 kg | 18 kg |
 | [Cosco Evolutty 360 X](/reviews/cosco-evolutty-360-x/) | 0 a 36 kg | 18 kg |
-| Kiddo Supra 360 | 0 a 36 kg (40 a 150 cm) | 18 kg |
+| [Kiddo Supra 360](/reviews/kiddo-supra-360/) | 0 a 36 kg (40 a 150 cm) | 18 kg |
 | [Joie Every Stage FX](/reviews/joie-every-stage-fx/) | 0 a 36 kg | 18 kg, com cinto do carro |
 | [Fisher-Price GrowStages](/reviews/fisher-price-growstages/) | 40 a 150 cm | Limite de altura do manual |
 | [Fisher-Price MaxGuard](/reviews/fisher-price-maxguard/) | 76 a 150 cm | Só de frente |
-| Maxi-Cosi Pebble 360 Pro² | 40 a 87 cm | Sempre de costas, até cerca de 15 meses |
+| [Maxi-Cosi Pebble 360 Pro²](/reviews/maxi-cosi-pebble-360-pro/) | 40 a 87 cm | Sempre de costas, até cerca de 15 meses |
 
 O Pebble é o bebê conforto que vai mais longe em altura entre os avaliados: o limite chega a 87 cm. Para bebê comprido, faz diferença; o peso máximo da ficha continua 13 kg, então bebê pesado sai dele no mesmo ponto que dos outros. A tabela completa de grupos está em grupos da cadeirinha 0+, 1, 2 e 3.
 

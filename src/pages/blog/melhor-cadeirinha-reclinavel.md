@@ -46,15 +46,15 @@ Dados do fabricante. Onde a ficha separa as posições por direção, a tabela m
 | Safety 1st i-NXT 360 | 5, ajustáveis com a cadeira instalada | Não separa | 87 cm |
 | Kiddo Supra 360 | 5 | Não separa | 18 kg |
 | Maxi-Cosi Spinel 360 | 4 | Não separa | 18 kg |
-| Cosco Evolutty 360 X | 4 | Não separa | 18 kg |
+| [Cosco Evolutty 360 X](/reviews/cosco-evolutty-360-x/) | 4 | Não separa | 18 kg |
 | Fisher-Price ShieldPro 360 | 4 | 1 de costas e 3 de frente | Limite de altura do manual |
-| Fisher-Price GrowStages | 4 | Não separa | Limite de altura do manual |
-| Litet All Stages Fix 2.0 | 4 | Não separa | 13 kg |
-| Safety 1st Multifix | 4 | Não separa | 13 kg |
+| [Fisher-Price GrowStages](/reviews/fisher-price-growstages/) | 4 | Não separa | Limite de altura do manual |
+| [Litet All Stages Fix 2.0](/reviews/litet-all-stages-fix-2/) | 4 | Não separa | 13 kg |
+| [Safety 1st Multifix](/reviews/safety-1st-multifix/) | 4 | Não separa | 13 kg |
 | Cosco Progress | 3 | 1 de costas e 2 de frente | 13 kg |
-| Fisher-Price MaxGuard | Não reclina | Só de frente | Não vai de costas |
+| [Fisher-Price MaxGuard](/reviews/fisher-price-maxguard/) | Não reclina | Só de frente | Não vai de costas |
 
-Nos bebês conforto, a reclinação funciona de outro jeito. O [Maxi-Cosi Pebble 360 Pro²](/reviews/maxi-cosi-pebble-360-pro/) tem posição totalmente reclinada, inclusive no carrinho. O Cosco Wizz, o Galzerano Cocoon e o Maxi-Cosi Citi² não reclinam: o ângulo vem da instalação no banco ou da base.
+Nos bebês conforto, a reclinação funciona de outro jeito. O [Maxi-Cosi Pebble 360 Pro²](/reviews/maxi-cosi-pebble-360-pro/) tem posição totalmente reclinada, inclusive no carrinho. O [Cosco Wizz](/reviews/cosco-wizz/), o [Galzerano Cocoon](/reviews/galzerano-cocoon/) e o Maxi-Cosi Citi² não reclinam: o ângulo vem da instalação no banco ou da base.
 
 ## O que olhar além do número
 

@@ -61,7 +61,7 @@ São três formas de dizer coisas parecidas, e é aqui que a confusão costuma c
 
 **Multigrupo** é a cadeira que atende vários grupos numa peça só. A [Safety 1st Multifix](/reviews/safety-1st-multifix/), por exemplo, cobre 0+, 1, 2 e 3: começa de costas, vira de frente e termina como assento de elevação. A vantagem é comprar uma vez. O limite é que ela foi desenhada para servir em todas as fases, então em cada uma delas costuma ser menos especializada do que uma cadeira feita só para aquela fase.
 
-**0 a 36 kg** é o mesmo que 0+/1/2/3 escrito em quilos. Vale para a Multifix, para a Cosco Progress e para quase todas as giratórias.
+**0 a 36 kg** é o mesmo que 0+/1/2/3 escrito em quilos. Vale para a Multifix, para a [Cosco Progress](/reviews/cosco-progress/) e para quase todas as giratórias.
 
 **i-Size de 40 a 150 cm** é o equivalente em altura. A [Fisher-Price GrowStages](/reviews/fisher-price-growstages/) segue a R129 e vai do nascimento até 150 cm, com limite de 36 kg. A R129 também exige teste de impacto lateral, que a R44 não fazia, e obriga a criança a viajar de costas até pelo menos 15 meses. De frente, só a partir de 76 cm. O guia sobre [o que é i-Size](/guias/o-que-e-i-size/) compara as duas normas lado a lado.
 

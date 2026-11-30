@@ -54,7 +54,7 @@ Informações do fabricante ou do anúncio. Onde a ficha só diz "Sim", sem sepa
 | Kiddo Supra 360 | Giratória | Sim | Top tether com alarme | 18 kg |
 | Fisher-Price ShieldPro 360 | Giratória i-Size | Sim | Top tether | Limite de altura do manual |
 | Fisher-Price GrowStages | Multigrupo i-Size | Sim | Top tether | Limite de altura do manual |
-| Fisher-Price MaxGuard | Cadeirinha i-Size de frente | Sim | Top tether | Só de frente, a partir de 76 cm |
+| [Fisher-Price MaxGuard](/reviews/fisher-price-maxguard/) | Cadeirinha i-Size de frente | Sim | Top tether | Só de frente, a partir de 76 cm |
 | Safety 1st Multifix | Multigrupo | Só de frente, a partir do grupo 1 | Não tem | 13 kg, com cinto |
 | Joie Every Stage FX | Multigrupo | Só de frente, a partir de 9 kg | Não tem | 18 kg, com cinto |
 | Maxi-Cosi Pebble 360 Pro² | Bebê conforto i-Size | Na base FamilyFix 360 Pro | Perna de apoio | Sempre de costas |
@@ -75,7 +75,7 @@ As i-Size da Fisher-Price, [ShieldPro 360](/reviews/fisher-price-shieldpro-360/)
 
 A [Safety 1st Multifix](/reviews/safety-1st-multifix/) e a [Joie Every Stage FX](/reviews/joie-every-stage-fx/) são as duas que mais confundem. As duas aparecem em buscas por "cadeirinha com ISOFIX", e as duas instalam de costas só com o cinto do carro.
 
-Isso não é defeito. É uma escolha de projeto que tem um lado bom: elas servem em carro sem ISOFIX em todas as fases. Mas se o motivo da sua compra é não precisar esticar o cinto com um recém-nascido, elas não resolvem o primeiro ano. Na Joie a fase com cinto pode durar mais, porque ela vai de costas até 18 kg. As duas estão comparadas com a Cosco Progress em [Multifix vs Progress](/comparativos/safety-1st-multifix-vs-cosco-progress/).
+Isso não é defeito. É uma escolha de projeto que tem um lado bom: elas servem em carro sem ISOFIX em todas as fases. Mas se o motivo da sua compra é não precisar esticar o cinto com um recém-nascido, elas não resolvem o primeiro ano. Na Joie a fase com cinto pode durar mais, porque ela vai de costas até 18 kg. As duas estão comparadas com a [Cosco Progress](/reviews/cosco-progress/) em [Multifix vs Progress](/comparativos/safety-1st-multifix-vs-cosco-progress/).
 
 ## ISOFIX no bebê conforto e no assento de elevação
 

@@ -64,10 +64,10 @@ Esta tabela mostra o limite de costas dos modelos que a gente avaliou, segundo a
 | Cosco Evolutty 360 X | 18 kg | ISOFIX com top tether |
 | Kiddo Supra 360 | 18 kg | ISOFIX com top tether com alarme |
 | Joie Every Stage FX | 18 kg | Cinto do carro |
-| Safety 1st i-NXT 360 | 87 cm (cerca de 13 kg) | ISOFIX com top tether |
-| Safety 1st Multifix | 13 kg (grupo 0+) | Cinto do carro |
-| Cosco Progress | 13 kg (grupo 0+) | Cinto do carro |
-| Litet All Stages Fix 2.0 | 13 kg (grupo 0+) | ISOFIX com top tether |
+| [Safety 1st i-NXT 360](/reviews/safety-1st-i-nxt-360/) | 87 cm (cerca de 13 kg) | ISOFIX com top tether |
+| [Safety 1st Multifix](/reviews/safety-1st-multifix/) | 13 kg (grupo 0+) | Cinto do carro |
+| [Cosco Progress](/reviews/cosco-progress/) | 13 kg (grupo 0+) | Cinto do carro |
+| [Litet All Stages Fix 2.0](/reviews/litet-all-stages-fix-2/) | 13 kg (grupo 0+) | ISOFIX com top tether |
 
 **ISOFIX** são dois ganchos metálicos no vão do banco traseiro, onde a cadeira trava. **Top tether** é a fita que sai do alto da cadeira e prende num ponto atrás do banco. **Perna de apoio** é a haste que desce até o assoalho. Os dois últimos seguram a rotação da cadeira numa batida.
 

@@ -2,7 +2,7 @@
 layout: ../../layouts/Review.astro
 produto: safety-1st-i-nxt-360
 titulo: "Safety 1st i-NXT 360 vale a pena? Review 2026"
-descricao: "Cadeirinha Safety 1st i-NXT 360: i-Size de 40 a 150 cm, ISOFIX e giro 360. Pontos fortes, defeitos e para quem vale a pena, sem enrolação."
+descricao: "Vale a pena se o carro tem ISOFIX e top tether. i-Size de 40 a 150 cm, giro 360 e de costas até 87 cm. Defeitos e para quem não serve."
 h1: "Safety 1st i-NXT 360 vale a pena?"
 data: "2026-10-31"
 atualizado: "2026-10-31"
