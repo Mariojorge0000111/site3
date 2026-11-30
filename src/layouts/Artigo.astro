@@ -3,6 +3,7 @@ import Base from './Base.astro';
 import Faq from '../components/Faq.astro';
 import { SITE, PESSOAS, pessoaSchema } from '../config';
 import Autores from '../components/Autores.astro';
+import VideoYouTube from '../components/VideoYouTube.astro';
 import { dataBR } from '../lib/datas';
 import { md } from '../lib/md';
 
@@ -55,6 +56,15 @@ const schema = [
     </div>
   </header>
   <article class="texto conteudo" style="padding-top:28px">
+    {f.video && (
+      <VideoYouTube
+        id={f.video.id}
+        titulo={f.video.titulo}
+        descricao={f.video.descricao}
+        publicado={f.video.publicado}
+        duracao={f.video.duracao}
+      />
+    )}
     <slot />
   </article>
   {f.faq?.length && (
