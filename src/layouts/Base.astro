@@ -10,17 +10,35 @@ interface Props {
   description: string;
   schema?: object | object[];
   ogImage?: string;
+  ogWidth?: number;
+  ogHeight?: number;
   ogType?: string;
   preloadImg?: string;
   ctaFixo?: boolean;
   noindex?: boolean;
 }
-const { title, description, schema, ogImage, ogType = 'website', preloadImg, ctaFixo = false, noindex = false } = Astro.props;
+const { title, description, schema, ogImage, ogWidth, ogHeight, ogType = 'website', preloadImg, ctaFixo = false, noindex = false } = Astro.props;
 const comMarca = `${title} | ${SITE.nome}`;
 const fullTitle = title.includes(SITE.nome) || comMarca.length > 60 ? title : comMarca;
 const canonical = new URL(Astro.url.pathname, `https://${SITE.dominio}/`).href;
-const og = ogImage?.startsWith('http') ? ogImage : new URL(`/images/${ogImage ?? 'og-padrao'}.webp`, Astro.site).href;
 const caminho = Astro.url.pathname;
+const ehInicio = caminho === '/';
+
+/** og:image e twitter:image ficam sempre no nosso domínio. URL externa cai no cartão padrão. */
+function urlOg(valor?: string) {
+  const fallback = new URL('/images/og-padrao.webp', Astro.site).href;
+  if (!valor) return fallback;
+  if (/^https?:\/\//i.test(valor)) {
+    try {
+      const host = new URL(valor).hostname.toLowerCase();
+      if (host === SITE.dominio || host === `www.${SITE.dominio}`) return valor;
+    } catch { /* usa o cartão padrão */ }
+    return fallback;
+  }
+  const caminhoImg = valor.startsWith('/') ? valor : `/images/${valor}.webp`;
+  return new URL(caminhoImg, Astro.site).href;
+}
+const og = urlOg(ogImage);
 
 const schemaSite = {
   '@context': 'https://schema.org',
@@ -67,7 +85,12 @@ const schemas = [schemaSite, ...(schema ? (Array.isArray(schema) ? schema : [sch
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={og} />
+    <meta property="og:image:alt" content={fullTitle} />
+    {ogWidth && <meta property="og:image:width" content={String(ogWidth)} />}
+    {ogHeight && <meta property="og:image:height" content={String(ogHeight)} />}
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content={og} />
+    <meta name="twitter:image:alt" content={fullTitle} />
     <link rel="sitemap" href="/sitemap-index.xml" />
     {schemas.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
     <Analytics />
@@ -75,7 +98,7 @@ const schemas = [schemaSite, ...(schema ? (Array.isArray(schema) ? schema : [sch
   <body class={ctaFixo ? 'tem-cta-fixo' : undefined}>
     <a class="pular" href="#conteudo">Pular para o conteúdo</a>
     <header class="topo">
-      <FaixaOfertasAmazon />
+      {!ehInicio && <FaixaOfertasAmazon />}
       <div class="wrap">
         <a class="logo" href="/" aria-label={`${SITE.nome}, página inicial`}>
           <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#13233f"/><path d="M11 7.5c0-1 1-1.6 1.9-1.1l1.2.7c.6.3.9.9.9 1.5v8.9h6.3c1.3 0 2.4.9 2.7 2.2l1 4.6c.2.9-.5 1.7-1.4 1.7H10.5c-.8 0-1.5-.6-1.5-1.4l-.2-4.4c0-.6.2-1.1.6-1.5l1.6-1.4V7.5z" fill="#fff"/><circle cx="20.5" cy="11.5" r="2.6" fill="#ffe600"/></svg>

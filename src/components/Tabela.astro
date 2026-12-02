@@ -1,6 +1,7 @@
 ---
 import type { Produto } from '../data/produtos';
-import { urlReview, imgProduto } from '../data/produtos';
+import { imgProduto } from '../data/produtos';
+import { REL_AFILIADO } from '../lib/afiliado';
 interface Props { produtos: Produto[]; selos?: Record<string, string>; }
 const { produtos, selos = {} } = Astro.props;
 ---
@@ -23,7 +24,7 @@ const { produtos, selos = {} } = Astro.props;
           <td data-rotulo="ISOFIX">{p.isofix.split(' (')[0]}</td>
           <td data-rotulo="De costas">{p.costasAte}</td>
           <td data-rotulo="Nota" class="num">{p.nota.toFixed(1).replace('.', ',')}</td>
-          <td data-rotulo=""><a class="btn btn-ml" style="padding:8px 12px;font-size:.88rem" href={p.mlUrl} target="_blank" rel="sponsored nofollow noopener">Mercado Livre</a></td>
+          <td data-rotulo=""><a class="btn btn-ml" style="padding:8px 12px;font-size:.88rem" href={p.mlUrl} target="_blank" rel={REL_AFILIADO}>Mercado Livre</a></td>
         </tr>
       ))}
     </tbody>
