@@ -6,7 +6,7 @@ import Faq from '../components/Faq.astro';
 import FotoProduto from '../components/FotoProduto.astro';
 import BotaoML from '../components/BotaoML.astro';
 import BotaoAmazon from '../components/BotaoAmazon.astro';
-import { produto, urlReview, imgProduto } from '../data/produtos';
+import { produto, urlReview } from '../data/produtos';
 import { SITE, PESSOAS, pessoaSchema } from '../config';
 import Autores from '../components/Autores.astro';
 import { md } from '../lib/md';
@@ -32,7 +32,7 @@ const schema = [
     dateModified: f.atualizado ?? f.data,
     author: [pessoaSchema(PESSOAS.mariana, Astro.site!), pessoaSchema(PESSOAS.joao, Astro.site!)],
     publisher: { '@id': new URL('/#organizacao', Astro.site).href },
-    image: imgProduto(itens[0].p.imagem),
+    image: new URL(`/images/og/${itens[0].p.slug}.webp`, Astro.site).href,
     mainEntityOfPage: url,
     inLanguage: 'pt-BR',
   },
@@ -64,7 +64,7 @@ const schema = [
     : []),
 ];
 ---
-<Base title={f.titulo} description={f.descricao} schema={schema} ogImage={imgProduto(itens[0].p.imagem)} ogType="article">
+<Base title={f.titulo} description={f.descricao} schema={schema} ogImage={`og/${itens[0].p.slug}`} ogWidth={1200} ogHeight={630} ogType="article">
   <header class="cabeca-pagina">
     <div class="wrap">
       <nav class="migalhas" aria-label="Você está em"><a href="/">Início</a> / {f.migalha ?? 'Listas'}</nav>

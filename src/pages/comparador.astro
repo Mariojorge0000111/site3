@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import { PRODUTOS, CATEGORIAS, FAIXAS_PRECO, urlReview, imgProduto } from '../data/produtos';
+import { REL_AFILIADO } from '../lib/afiliado';
 
 const linhas = PRODUTOS.map((p) => ({
   p,
@@ -91,7 +92,7 @@ const schema = {
               <td data-rotulo="Norma">{p.norma}</td>
               <td data-rotulo="Faixa">{FAIXAS_PRECO[p.precoFaixa]}</td>
               <td data-rotulo="Nota" class="num">{p.nota.toFixed(1).replace('.', ',')}</td>
-              <td data-rotulo=""><a class="btn btn-ml" style="padding:8px 12px;font-size:.88rem" href={p.mlUrl} target="_blank" rel="sponsored nofollow noopener">Mercado Livre</a></td>
+              <td data-rotulo=""><a class="btn btn-ml" style="padding:8px 12px;font-size:.88rem" href={p.mlUrl} target="_blank" rel={REL_AFILIADO}>Mercado Livre</a></td>
             </tr>
           ))}
         </tbody>

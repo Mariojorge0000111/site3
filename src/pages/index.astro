@@ -3,8 +3,6 @@ import Base from '../layouts/Base.astro';
 import Faq from '../components/Faq.astro';
 import FotoProduto from '../components/FotoProduto.astro';
 import Nota from '../components/Nota.astro';
-import BotaoML from '../components/BotaoML.astro';
-import BotaoAmazon from '../components/BotaoAmazon.astro';
 import { imagemPost } from '../lib/blog';
 import { PRODUTOS, produto, urlReview, imgProduto } from '../data/produtos';
 
@@ -25,7 +23,7 @@ const fases = [
 // Dados enxutos para o seletor no navegador
 const dadosSeletor = PRODUTOS.map((p) => ({
   slug: p.slug, nome: p.nome, faixa: p.faixa, kgMin: p.kgMin, kgMax: p.kgMax, categoria: p.categoria,
-  semIsofix: p.isofix.startsWith('Não') || /cinto/i.test(p.isofix), nota: p.nota, img: imgProduto(p.imagem), ml: p.mlUrl, melhor: p.melhorPara,
+  semIsofix: p.isofix.startsWith('Não') || /cinto/i.test(p.isofix), nota: p.nota, img: imgProduto(p.imagem), melhor: p.melhorPara,
 }));
 
 const faq = [
@@ -122,8 +120,7 @@ const bento = [
               <div><h3 style="font-size:1.12rem"><a href={urlReview(p.slug)} style="color:inherit;text-decoration:none">{p.nome}</a></h3><div style="color:var(--suave);font-size:.9rem">{p.faixa}</div></div>
               <Nota valor={p.nota} pequena />
             </div>
-            {p.amazonUrl && <BotaoAmazon href={p.amazonUrl} texto="Amazon" bloco />}
-            <BotaoML href={p.mlUrl} texto={p.amazonUrl ? 'Mercado Livre' : 'Ver preço'} bloco />
+            <a class="btn btn-linha btn-bloco" href={urlReview(p.slug)}>Ler o review</a>
           </div>
         ))}
       </div>

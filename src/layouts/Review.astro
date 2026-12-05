@@ -11,6 +11,7 @@ import Regua from '../components/Regua.astro';
 import PostsRelacionados from '../components/PostsRelacionados.astro';
 import { postsRelacionados } from '../lib/blog';
 import { produto, urlReview, CATEGORIAS, imgProduto } from '../data/produtos';
+import { ehLinkAfiliado, REL_AFILIADO } from '../lib/afiliado';
 import { SITE, PESSOAS, pessoaSchema } from '../config';
 import Autores from '../components/Autores.astro';
 import VideoYouTube from '../components/VideoYouTube.astro';
@@ -36,7 +37,7 @@ const schema = [
     '@type': 'Product',
     name: p.nome,
     brand: { '@type': 'Brand', name: p.marca },
-    image: imgProduto(p.imagem),
+    image: new URL(`/images/produtos/${p.slug}.webp`, Astro.site).href,
     description: p.resumo,
     review: {
       '@type': 'Review',
@@ -67,7 +68,7 @@ const schema = [
     : []),
 ];
 ---
-<Base title={f.titulo} description={f.descricao} schema={schema} ogImage={imgProduto(p.imagem)} ogType="article" ctaFixo preloadImg={imgProduto(p.imagem)}>
+<Base title={f.titulo} description={f.descricao} schema={schema} ogImage={`og/${p.slug}`} ogWidth={1200} ogHeight={630} ogType="article" ctaFixo preloadImg={imgProduto(p.imagem)}>
   <header class="cabeca-pagina">
     <div class="wrap">
       <nav class="migalhas" aria-label="Você está em"><a href="/">Início</a> / <a href="/reviews/">Reviews</a> / <a href={cat.lista}>{cat.nome}</a></nav>
@@ -118,7 +119,7 @@ const schema = [
 
       <h2 style="margin:40px 0 14px">Ficha técnica</h2>
       <div class="tabela-rolagem" style="border-radius:16px"><Ficha p={p} /></div>
-      <p style="font-size:.88rem;color:var(--suave);margin-top:10px">Nossa equipe analisou e comparou os dados da <a href={p.fonte} target="_blank" rel="nofollow noopener">ficha do fabricante ou do varejista</a>, o manual e as avaliações de compradores. Antes de comprar, confira o número de registro no Inmetro na etiqueta e o manual do seu carro.</p>
+      <p style="font-size:.88rem;color:var(--suave);margin-top:10px">Nossa equipe analisou e comparou os dados da <a href={p.fonte} target="_blank" rel={ehLinkAfiliado(p.fonte) ? REL_AFILIADO : 'nofollow noopener'}>ficha do fabricante ou do varejista</a>, o manual e as avaliações de compradores. Antes de comprar, confira o número de registro no Inmetro na etiqueta e o manual do seu carro.</p>
     </div>
 
     <aside class="review-lateral" aria-label="Onde comprar">

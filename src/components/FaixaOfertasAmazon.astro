@@ -1,5 +1,6 @@
 ---
 import { SITE } from '../config';
+import { REL_AFILIADO } from '../lib/afiliado';
 const texto = 'Cadeirinhas e bebês conforto em oferta na Amazon. Ver descontos';
 const textoCurto = 'Cadeirinhas em oferta na Amazon. Ver descontos';
 ---
@@ -7,7 +8,7 @@ const textoCurto = 'Cadeirinhas em oferta na Amazon. Ver descontos';
   <a
     href={SITE.amazonOfertasUrl}
     target="_blank"
-    rel="sponsored nofollow noopener"
+    rel={REL_AFILIADO}
     aria-label={`${texto} (link de afiliado)`}
     data-produto="faixa_ofertas_amazon"
   >
