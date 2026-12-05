@@ -33,6 +33,19 @@ const schema = [
       { '@type': 'ListItem', position: 3, name: f.h1, item: url },
     ],
   },
+  ...(f.lista?.length
+    ? [{
+        '@context': 'https://schema.org',
+        '@type': 'ItemList',
+        name: f.h1,
+        itemListElement: f.lista.map((i: any, n: number) => ({
+          '@type': 'ListItem',
+          position: n + 1,
+          name: i.nome,
+          url: new URL(i.url, Astro.site).href,
+        })),
+      }]
+    : []),
   ...(f.faq?.length
     ? [{
         '@context': 'https://schema.org',
