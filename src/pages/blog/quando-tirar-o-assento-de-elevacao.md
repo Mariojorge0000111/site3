@@ -103,3 +103,5 @@ As opções que a gente avaliou estão na lista dos [melhores assentos de eleva�
 ## No mesmo assunto
 
 Para ver as três fases juntas, [bebê conforto, cadeirinha e assento](/blog/diferenca-bebe-conforto-cadeirinha-assento-de-elevacao/).
+
+Se a dúvida é a etapa anterior, a hora de sair da cadeirinha e começar no booster, veja [quando trocar a cadeirinha pelo assento de elevação](/blog/quando-trocar-a-cadeirinha-pelo-assento-de-elevacao/).
