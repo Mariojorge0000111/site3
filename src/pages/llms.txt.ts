@@ -20,6 +20,7 @@ export const GET: APIRoute = ({ site }) => {
     `- [Lei da cadeirinha](${u('/guias/lei-da-cadeirinha/')})`,
     `- [O que é i-Size](${u('/guias/o-que-e-i-size/')})`,
     `- [ISOFIX ou cinto](${u('/guias/isofix-ou-cinto/')})`,
+    `- [Presente de Natal para bebê por faixa de preço](${u('/guias/presente-de-natal-para-bebe-por-faixa-de-preco/')})`,
     '',
     '## Blog',
     ...todosPosts().map((p) => `- [${p.frontmatter.h1}](${u(p.url)})`),
