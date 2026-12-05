@@ -7,6 +7,12 @@ intro: "A **Maxi-Cosi See Pro** é a mais completa: monitor próprio, aplicativo
 data: "2026-11-30"
 atualizado: "2026-11-30"
 secao: { nome: "Guias", url: "/guias/" }
+video:
+  id: m0gDeo13Oi8
+  titulo: "Melhor babá eletrônica 2026: 4 modelos para dar no Natal"
+  descricao: "Os 4 modelos no vídeo: Maxi-Cosi See Pro, Philips Avent SCD643, Maxi-Cosi See e Motorola VM482."
+  publicado: "2026-11-30T19:30:12-03:00"
+  duracao: "PT4M39S"
 faq:
   - p: "Qual a melhor babá eletrônica em 2026?"
     r: "Para a maioria das famílias que querem o mais completo, a Maxi-Cosi See Pro, porque junta monitor de 5 polegadas que funciona sem Wi-Fi, aplicativo com imagem 2K e o CryAssist. Para quem só usa o celular, a Philips Avent SCD643."
@@ -29,7 +35,7 @@ faq:
 
 Nossa equipe analisou e comparou as fichas oficiais da Maxi-Cosi, da Philips e da Motorola, os anúncios da Amazon e do Mercado Livre e as avaliações de compradores. A babá eletrônica é um dos presentes mais pedidos em chá de bebê e no Natal, e o nome parecido entre os modelos confunde. Este guia resolve isso.
 
-<!-- VIDEO: inserir o embed do YouTube aqui depois da publicação (ver link-artigo-video.md do projeto melhor-baba-eletronica-2026) -->
+Assista ao vídeo completo no <a href="https://www.youtube.com/watch?v=m0gDeo13Oi8" target="_blank" rel="noopener">YouTube</a>: Melhor babá eletrônica 2026: 4 modelos para dar no Natal.
 
 ## As 4 babás eletrônicas lado a lado
 
