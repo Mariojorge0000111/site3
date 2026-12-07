@@ -1,11 +1,11 @@
 ---
 layout: ../../layouts/Review.astro
 produto: safety-1st-i-nxt-360
-titulo: "Safety 1st i-NXT 360 vale a pena? Review 2026"
-descricao: "Vale a pena se o carro tem ISOFIX e top tether. i-Size de 40 a 150 cm, giro 360 e de costas até 87 cm. Defeitos e para quem não serve."
+titulo: "Safety 1st i-NXT 360 vale a pena? Review e comparação"
+descricao: "Review da Safety 1st i-NXT 360: exige ISOFIX e top tether, i-Size de 40 a 150 cm, defeitos e comparação com Spinel, Evolutty, ShieldPro e Kiddo."
 h1: "Safety 1st i-NXT 360 vale a pena?"
 data: "2026-10-31"
-atualizado: "2026-10-31"
+atualizado: "2026-12-07"
 video:
   id: lwhkjWe8cS4
   titulo: "Safety 1st i-NXT 360: giro i-Size vale a pena?"
@@ -93,6 +93,24 @@ O giro compensa parte do volume. Com o assento virado para a porta, você acomod
 - **O peso para revezar.** Se a criança alterna entre o carro dos pais e o dos avós, uma segunda cadeira mais leve no outro carro sai mais em conta em esforço.
 - **O tempo de costas.** Correto pela norma, mas menor que o das giratórias de 18 kg.
 - **O espaço que ocupa.** Em compactos, o passageiro da frente sente.
+
+## i-NXT 360 ou outra giratória? Comparamos as 360 do blog
+
+A nossa equipe analisou e comparou as cinco giratórias 360 que o blog cobre. O que separa uma da outra é o tempo de costas, o ponto extra de fixação (top tether ou perna de apoio) e o peso da cadeira. Os números abaixo vêm das fichas dos fabricantes, e as notas seguem a nossa [metodologia](/metodologia/).
+
+| Modelo | De costas até | Fixação extra | Peso da cadeira | Nota |
+|---|---|---|---|---|
+| [Safety 1st i-NXT 360](/reviews/safety-1st-i-nxt-360/) | 87 cm (cerca de 13 kg) | Top tether | 11,5 kg | 9,1 |
+| [Fisher-Price ShieldPro 360](/reviews/fisher-price-shieldpro-360/) | Fase bebê, até o limite de altura do manual | Top tether | 11 kg | 8,9 |
+| [Maxi-Cosi Spinel 360](/reviews/maxi-cosi-spinel-360/) | 18 kg | Perna de apoio | 14 kg | 8,8 |
+| [Kiddo Supra 360](/reviews/kiddo-supra-360/) | 18 kg | Top tether com alarme | Não informado de forma consistente | 8,8 |
+| [Cosco Evolutty 360 X](/reviews/cosco-evolutty-360-x/) | 18 kg | Top tether | Não informado | 8,7 |
+
+**Quando a i-NXT 360 ganha:** você quer i-Size (R129), 5 reclinações com a cadeira instalada e a melhor nota geral do grupo, e o carro tem ISOFIX com top tether na mesma posição.
+
+**Quando outra faz mais sentido:** se manter a criança de costas por mais tempo é a prioridade, a Spinel 360, a Kiddo Supra 360 e a Evolutty 360 X vão até 18 kg. Se o carro não tem top tether, a Spinel 360 usa perna de apoio no assoalho, desde que não haja compartimento no ponto de apoio. E se você quer a i-Size giratória mais em conta, a ShieldPro 360 é a rival direta, e o [comparativo i-NXT 360 ou ShieldPro 360](/comparativos/safety-1st-i-nxt-360-vs-fisher-price-shieldpro-360/) mostra as diferenças lado a lado.
+
+Para ver as cinco juntas, com os pontos fortes e fracos de cada uma, leia a lista das [melhores cadeirinhas giratórias 360](/melhor-cadeirinha-giratoria-360/). Se ainda está em dúvida se o giro compensa, o texto [cadeirinha 360 vale a pena?](/blog/cadeirinha-360-vale-a-pena/) ajuda a decidir, e o comparativo [Spinel 360 ou Evolutty 360 X](/comparativos/maxi-cosi-spinel-360-vs-cosco-evolutty-360-x/) resolve a briga de quem quer ficar de costas até 18 kg.
 
 ## O que a gente faria
 

@@ -1,13 +1,15 @@
 ---
 layout: ../../layouts/Artigo.astro
-titulo: "Tabela de idade para cadeirinha 2026"
-descricao: "Tabela 2026 por idade e peso: bebê conforto até 1 ano ou 13 kg, cadeirinha de 1 a 4 anos, assento até 7 anos e meio e cinto até 10 anos ou 1,45 m."
+titulo: "Lei da cadeirinha 2026: tabela de idade e banco da frente"
+descricao: "Lei da cadeirinha 2026 (Resolução 819): tabela de idade e peso, multa e a partir de que idade ou altura a criança pode ir no banco da frente."
 h1: "Lei da cadeirinha 2026: o que a Resolução 819 exige, até que idade usar e qual é a multa"
 intro: "A regra vale para toda criança com menos de 10 anos que ainda não chegou a 1,45 m: ela viaja no banco de trás, no dispositivo certo para a fase. Quem descumpre leva multa gravíssima de R$ 293,47, 7 pontos na CNH e tem o carro retido até corrigir."
 data: "2026-10-31"
-atualizado: "2026-10-31"
+atualizado: "2026-12-07"
 secao: { nome: "Guias", url: "/guias/" }
 faq:
+  - p: "Com quantos anos a criança pode andar no banco da frente?"
+    r: "A partir dos 10 anos ou de 1,45 m de altura, o que vier primeiro. O art. 64 do CTB manda crianças com menos de 10 anos que ainda não chegaram a 1,45 m para o banco de trás, e o art. 3º, IV, da Resolução 819 libera o banco da frente para quem já tem 1,45 m. A NHTSA recomenda o banco de trás pelo menos até os 12 anos."
   - p: "Até que idade a criança precisa usar cadeirinha?"
     r: "Pela Resolução Contran 819/2021, o dispositivo de retenção é obrigatório até os 10 anos ou até a criança atingir 1,45 m. Até 7 anos e meio ela usa bebê conforto, cadeirinha ou assento de elevação, conforme a fase. Depois disso, e até os 10 anos, usa o cinto do carro no banco de trás."
   - p: "Qual é a multa por transportar criança sem cadeirinha?"
@@ -55,7 +57,28 @@ A resolução diz quando é obrigatório usar cada tipo de cadeira. Ela não diz
 
 Troque de dispositivo quando a criança passar do limite de peso ou de altura informado no manual da cadeira atual, e não antes. Sinais comuns de que chegou a hora: a cabeça já passa do alto do encosto ou os ombros ficaram acima da última regulagem do cinto. Muitas famílias pulam a troca do bebê conforto para a cadeirinha comprando um modelo giratório que acompanha a criança por várias fases. Veja as opções na lista de [cadeirinha giratória 360 com ISOFIX](/melhor-cadeirinha-giratoria-360/).
 
-## Criança no banco da frente: quando pode
+## Com que idade a criança pode andar no banco da frente?
+
+**Resposta curta:** a partir dos 10 anos ou de 1,45 m de altura, o que acontecer primeiro. Antes disso, a regra é o banco de trás.
+
+O que as duas normas dizem, sem juridiquês:
+
+- **Código de Trânsito Brasileiro, art. 64** (redação da Lei nº 14.071/2020): crianças com menos de 10 anos que ainda não atingiram 1,45 m devem ser transportadas nos bancos traseiros, em dispositivo de retenção adequado para a idade, o peso e a altura, salvo exceções para tipos específicos de veículos regulamentadas pelo Contran.
+- **Resolução Contran 819/2021, art. 3º, inciso IV:** o transporte de criança com menos de 10 anos no banco dianteiro é permitido, com o dispositivo adequado ao peso e à altura, quando ela **já tiver atingido 1,45 m**.
+
+| Situação | Banco da frente? | Base |
+|---|---|---|
+| Menos de 10 anos e menos de 1,45 m, carro com banco traseiro normal | Não: banco de trás, no dispositivo da fase | CTB art. 64 e Res. 819, art. 2º |
+| 1,45 m ou mais, mesmo antes dos 10 anos | Pode | Res. 819, art. 3º, IV |
+| 10 anos ou mais | A norma deixa de se aplicar à criança | CTB art. 64 e Res. 819, art. 1º |
+| Carro só com banco dianteiro, mais crianças do que lugares atrás ou cintos traseiros de 2 pontos de fábrica | Pode, com o dispositivo adequado | Res. 819, art. 3º, I a III |
+| Qualquer um dos casos acima, em carro com airbag no passageiro | Só com as condições do art. 4º (veja abaixo) | Res. 819, art. 4º |
+
+A lei é o mínimo. A NHTSA, órgão de segurança viária dos Estados Unidos, recomenda manter a criança no banco de trás pelo menos até os 12 anos, e é nisso que a gente se baseia: se o carro tem espaço atrás, a gente deixaria atrás mesmo depois de a lei liberar. Essa é a nossa leitura, e não uma exigência do Contran.
+
+Quem ainda está na fase do dispositivo de retenção precisa escolher o modelo certo para a idade. Entre 4 e 7 anos e meio, o caminho costuma ser um assento de elevação, como o [Burigotto Protege Fix](/reviews/burigotto-protege-fix/) ou o [Chicco GoFit Plus](/reviews/chicco-gofit-plus/), ou uma cadeira multigrupo que vai até 36 kg, como a [Cosco Progress](/reviews/cosco-progress/) e a [Safety 1st Multifix](/reviews/safety-1st-multifix/). A nossa equipe analisou e comparou os dois tipos na lista de [assentos de elevação](/melhor-assento-de-elevacao/) e na de [cadeirinhas para carro](/melhor-cadeirinha-para-carro/). O artigo [quando tirar o assento de elevação](/blog/quando-tirar-o-assento-de-elevacao/) mostra como saber se o cinto do carro já serve sozinho.
+
+## Criança no banco da frente: as exceções do art. 3º
 
 A regra geral é o banco de trás. O art. 3º abre exceções em que a criança com menos de 10 anos pode ir na frente, sempre no dispositivo adequado:
 
@@ -139,7 +162,8 @@ Se quiser comparar faixa de uso, tipo de instalação e registro de vários mode
 ## Fontes
 
 - [Resolução Contran nº 819/2021 (Ministério dos Transportes)](https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8192021.pdf/@@display-file/file)
-- [Código de Trânsito Brasileiro, Lei nº 9.503/1997 (Planalto)](https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm)
+- [Código de Trânsito Brasileiro, Lei nº 9.503/1997 (Planalto), art. 64 e art. 168](https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm)
+- [NHTSA: Car Seats and Booster Seats (banco de trás pelo menos até os 12 anos)](https://www.nhtsa.gov/vehicle-safety/car-seats-and-booster-seats)
 - [Inmetro: regras da certificação de dispositivos de retenção](https://www.gov.br/inmetro/pt-br/acesso-a-informacao/perguntas-frequentes/avaliacao-da-conformidade/dispositivos-de-retencao-para-criancas/o-que-a-medida-regulatoria-para-dispositivos-de-retencao-para-criancas-estabelece)
 - [Inmetro: qual legislação estabelece o regulamento](https://www.gov.br/inmetro/pt-br/acesso-a-informacao/perguntas-frequentes/avaliacao-da-conformidade/dispositivos-de-retencao-para-criancas/qual-legislacao-estabelece-o-regulamento-para-dispositivos-de-retencao-para-criancas)
 - [Inmetro: assentos de elevação são dispositivos de retenção](https://www.gov.br/inmetro/pt-br/acesso-a-informacao/perguntas-frequentes/avaliacao-da-conformidade/dispositivos-de-retencao-para-criancas/assentos-de-elevacao-sao-considerados-como-dispositivos-de-retencao)

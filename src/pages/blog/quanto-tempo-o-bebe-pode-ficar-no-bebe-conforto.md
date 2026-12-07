@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Post.astro
-titulo: "Quanto tempo o bebê pode ficar no bebê conforto?"
-descricao: "No máximo 2 horas seguidas no bebê conforto, e menos no recém-nascido. Por que a pausa existe e o que fazer numa viagem longa de carro."
+titulo: "Quanto tempo o bebê fica no bebê conforto? No máximo 2 horas"
+descricao: "Bebê conforto: no máximo 2 horas seguidas, e menos com recém-nascido. Veja por que a pausa importa, o que fazer na estrada e quando tirar a concha."
 h1: "Quanto tempo o bebê pode ficar no bebê conforto: a regra das 2 horas, as pausas e o que fazer ao chegar"
 intro: "A orientação mais usada por fabricantes e entidades de segurança infantil é não passar de 2 horas seguidas no bebê conforto, com pausas para tirar o bebê da concha. Com recém-nascidos e prematuros, o ideal é parar antes. E, ao chegar, o bebê sai da concha: ela não é lugar para dormir fora do carro."
 categoria: "Uso e cuidados"
@@ -10,7 +10,7 @@ produtos: ["maxi-cosi-pebble-360-pro", "maxi-cosi-citi-2", "cosco-wizz", "galzer
 capa: "pexels 6182086"
 capaAlt: "Mãe sorrindo para o bebê no bebê conforto, no banco de trás do carro"
 data: "2026-11-03"
-atualizado: "2026-12-01"
+atualizado: "2026-12-07"
 faq:
   - p: "Qual é a regra das 2 horas do bebê conforto?"
     r: "É a orientação de não deixar o bebê mais de 2 horas seguidas no bebê conforto. Ela vem de fabricantes e entidades de segurança infantil, principalmente europeias, e não de uma lei. Depois desse tempo, a ideia é parar, tirar o bebê da concha e deixá-lo deitado de costas por um tempo antes de seguir."
@@ -30,7 +30,7 @@ Para recém-nascidos e prematuros, o ideal é parar antes das 2 horas. E existe 
 
 > **Resposta rápida:** planeje uma pausa a cada 2 horas de estrada, no máximo, e mais cedo com bebê de poucas semanas. Na pausa, tire o bebê da concha e deixe ele deitado de costas por uns 15 a 20 minutos. Ao chegar ao destino, transfira o bebê para o berço, mesmo dormindo.
 
-**Vai viajar e ainda não tem bebê conforto?** Os modelos que deixam o bebê mais deitado ajudam nas pausas longas:
+**Vai viajar e ainda não tem bebê conforto?** A nossa equipe analisou e comparou os modelos no ranking dos [melhores bebês conforto](/melhor-bebe-conforto/). Os que deixam o bebê mais deitado ajudam nas pausas longas:
 
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
   <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0D9KRX63N?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Pebble 360 Pro² na Amazon</a>
