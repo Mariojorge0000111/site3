@@ -1,11 +1,11 @@
 ---
 layout: ../../layouts/Review.astro
 produto: cosco-progress
-titulo: "Cosco Progress é boa? Review da cadeirinha 0 a 36 kg"
-descricao: "Cosco Progress não tem ISOFIX: instala com o cinto de 3 pontos e vai de 0 a 36 kg. Veja pontos fortes, defeitos e para quem vale a pena."
+titulo: "Cosco Progress: 0 a 36 kg sem ISOFIX, vale a pena?"
+descricao: "Cosco Progress tem ISOFIX? Não: instala só com o cinto de 3 pontos e vai de 0 a 36 kg. Veja prós, contras, como instalar firme e para quem vale."
 h1: "Cosco Progress é boa? Review da cadeirinha 0 a 36 kg"
 data: "2026-10-31"
-atualizado: "2026-10-31"
+atualizado: "2026-12-07"
 video:
   id: ChIlOBC-fk0
   titulo: "Cosco Progress vale a pena? Review sem Isofix"
@@ -29,6 +29,8 @@ faq:
 > **Resposta rápida:** a Cosco Progress não tem ISOFIX. Instala só com o cinto de 3 pontos e vai de 0 a 36 kg. A gente indicaria para quem quer a faixa de entrada, tem carro sem ISOFIX ou divide a cadeira entre dois carros. O porém é a instalação: com folga no cinto, ela perde boa parte da proteção, e de costas só vai até 13 kg.
 
 Peso, posições e alturas do apoio de cabeça foram tirados da ficha da Cosco. O que a equipe comparou no manual e nas avaliações de compradores está no texto.
+
+Se o seu carro tem ISOFIX e você ainda quer comparar, veja também a lista de [melhor cadeirinha 0 a 36 kg](/blog/melhor-cadeirinha-0-a-36-kg/) e o artigo sobre [cadeirinha sem ISOFIX](/blog/melhor-cadeirinha-sem-isofix/), onde a nossa equipe analisou e comparou as opções.
 
 ## Por que a cadeira mais vendida pede mais cuidado?
 

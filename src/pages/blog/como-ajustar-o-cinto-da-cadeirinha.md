@@ -1,8 +1,8 @@
 ---
 layout: ../../layouts/Post.astro
-titulo: "Como afrouxar o cinto da cadeirinha: pinça"
-descricao: "Como afrouxar e apertar o cinto de 5 pontos: teste da pinça no peito, alça na altura do ombro e a fita de ajuste na frente ou sob o assento."
-h1: "Como ajustar o cinto da cadeirinha: altura das alças, teste da pinça e os erros que deixam a criança solta"
+titulo: "Como ajustar e afrouxar o cinto da cadeirinha: passo a passo"
+descricao: "Como ajustar o cinto de 5 pontos da cadeirinha: altura das alças, teste da pinça e como afrouxar ou apertar na fita de ajuste, sem deixar a criança solta."
+h1: "Como ajustar o cinto da cadeirinha: altura das alças, teste da pinça, como afrouxar e os erros que deixam a criança solta"
 intro: "O cinto de 5 pontos da cadeirinha está certo quando as alças saem na altura certa dos ombros, passam retas, sem torção, e ficam tão firmes que você não consegue beliscar o tecido na altura do peito. Isso leva dois minutos e vale ser conferido a cada viagem."
 categoria: "Instalação"
 tags: ["instalacao", "cadeirinha", "multigrupo", "giratoria"]
@@ -10,7 +10,7 @@ produtos: ["maxi-cosi-spinel-360", "cosco-evolutty-360-x", "safety-1st-multifix"
 capa: "pexels 36552332"
 capaAlt: "Cadeirinha com cinto de 5 pontos instalada no banco de trás do carro"
 data: "2026-11-03"
-atualizado: "2026-11-03"
+atualizado: "2026-12-07"
 faq:
   - p: "Como saber se o cinto da cadeirinha está apertado o suficiente?"
     r: "Faça o teste da pinça. Com a criança presa, tente beliscar a alça na altura do peito, no sentido vertical, entre o polegar e o indicador. Se você conseguir formar uma dobra no tecido, está frouxo. Aperte até os dedos escorregarem sem pegar nada."
@@ -60,6 +60,17 @@ Confira a altura com a criança sentada, com as costas bem encostadas. Repita a 
 5. **Se os dedos escorregam sem pegar nada, está certo.**
 
 Firme não é apertado demais. A criança tem que conseguir respirar normalmente, e as alças não podem marcar a pele com força. Se ela chora quando você aperta, quase sempre é pela novidade e passa em poucos dias.
+
+## Como afrouxar (ou folgar) o cinto da cadeirinha
+
+Quem busca "afrouxar", "folgar" ou "regular" o cinto quase sempre quer uma de duas coisas: tirar a criança da cadeira ou soltar um pouco o cinto porque a criança cresceu e ficou apertada. Nos dois casos, o caminho é parecido na maioria das cadeiras, mas o botão muda de lugar de um modelo para outro, então confirme no manual da sua.
+
+1. **Procure o botão ou a alavanca de liberação da fita de ajuste.** Ela costuma ficar na frente da cadeira, entre as pernas da criança ou embaixo do assento, perto da fita que você puxa para apertar.
+2. **Segure o botão e puxe as alças para a frente**, uma de cada vez, ou as duas ao mesmo tempo, até a folga ficar suficiente para os ombros passarem.
+3. **Para tirar a criança, desafivele** a fivela entre as pernas e, se precisar, abra as ombreiras para os lados.
+4. **Na hora de prender de novo, aperte pela fita de ajuste** e termine com o teste da pinça descrito acima. Nunca deixe a folga "do jeito que ficou".
+
+Se a criança já está apertada, não afrouxe só o cinto: veja se as alças não estão baixas demais para a posição da cadeira e se ela não passou do peso ou da altura do cinto de 5 pontos. Afrouxar para a criança dormir à vontade é um dos erros da lista mais abaixo.
 
 ## Na prática: o checklist de dois minutos antes de sair
 

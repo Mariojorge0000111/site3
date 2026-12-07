@@ -7,7 +7,7 @@ migalha: "Melhor cadeirinha giratória 360"
 tituloAnalises: "As 5 giratórias, girando uma por uma"
 intro: "A **Safety 1st i-NXT 360** é a melhor cadeirinha giratória 360 que avaliamos, pela norma i-Size e pela faixa de preço abaixo das premium. Se manter a criança de costas por mais tempo é prioridade, a **Maxi-Cosi Spinel 360** vai até 18 kg, e a **Cosco Evolutty 360 X** chega lá gastando menos."
 data: "2026-10-31"
-atualizado: "2026-10-31"
+atualizado: "2026-12-07"
 produtos:
   - slug: "safety-1st-i-nxt-360"
     selo: "Melhor no geral"
@@ -39,7 +39,7 @@ faq:
     r: "Não. O giro serve para acomodar a criança com o carro parado. Antes de sair, a cadeira precisa estar travada na posição de viagem, de costas ou de frente, conforme a fase."
 ---
 
-> **Resposta rápida:** uma giratória só compensa se você coloca e tira a criança várias vezes por dia e o carro tem ISOFIX com top tether, ou piso firme para perna de apoio. Passando esse filtro, a escolha entre os cinco modelos se resume a uma pergunta: você quer virar de frente perto dos 13 kg (i-NXT 360) ou manter de costas até os 18 kg (Spinel, Kiddo, Evolutty)?
+> **Resposta rápida:** uma giratória só compensa se você coloca e tira a criança várias vezes por dia e o carro tem ISOFIX com top tether, ou piso firme para perna de apoio. Passando esse filtro, a escolha entre os cinco modelos se resume a uma pergunta: você quer virar de frente perto dos 13 kg ([Safety 1st i-NXT 360](/reviews/safety-1st-i-nxt-360/)) ou manter de costas até os 18 kg ([Spinel](/reviews/maxi-cosi-spinel-360/), [Kiddo](/reviews/kiddo-supra-360/), [Evolutty](/reviews/cosco-evolutty-360-x/))?
 
 Os números de faixa, reclinação, peso e limite de costas citados aqui são do fabricante. As impressões de uso são da equipe, que instalou e girou cada cadeira várias vezes.
 
