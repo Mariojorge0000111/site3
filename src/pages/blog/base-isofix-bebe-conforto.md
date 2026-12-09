@@ -62,7 +62,7 @@ Os outros modelos da nossa lista não têm ISOFIX. O Maxi-Cosi Citi² vem com ba
 
 ### 1. A lista de veículos do fabricante da base
 
-Bases com perna de apoio normalmente não são "universais". Na classificação europeia, a cadeira ISOFIX universal é a que usa top tether como terceiro ponto. Quando o terceiro ponto é uma perna de apoio, a cadeira costuma ser homologada para uma lista de veículos, porque o assoalho muda muito de um carro para outro.
+Bases com perna de apoio normalmente não são "universais". Na classificação europeia, a cadeira ISOFIX universal é a que usa top tether como terceiro ponto. Quando o terceiro ponto é uma perna de apoio, a cadeira costuma ser homologada para uma lista de veículos, porque o assoalho muda muito de um carro para outro. A página [ISOFIX universal serve em qualquer carro](/blog/isofix-universal-serve-em-qualquer-carro/) explica as categorias universal, semi-universal e veículo específico.
 
 Os manuais dos carros dizem isso com todas as letras. O manual da Kia, por exemplo, orienta consultar, para cadeiras semi-universais e de veículo específico, a lista de veículos que vem no manual da cadeira. A RoSPA, entidade britânica de prevenção de acidentes, avisa que cadeiras ISOFIX não servem em todo carro com pontos ISOFIX e indica a lista do fabricante da cadeira.
 
