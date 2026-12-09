@@ -5,7 +5,7 @@ titulo: "Fisher-Price MaxGuard: review da i-Size de frente"
 descricao: "Review da Fisher-Price MaxGuard: cadeirinha i-Size com ISOFIX para depois do bebê conforto, de 76 a 150 cm. Veja quando trocar e o que ela não faz."
 h1: "Review Fisher-Price MaxGuard: a cadeira i-Size para depois do bebê conforto"
 data: "2026-10-31"
-atualizado: "2026-10-31"
+atualizado: "2026-12-09"
 alternativas: ["fisher-price-growstages", "safety-1st-multifix", "burigotto-protege-fix"]
 faq:
   - p: "A MaxGuard pode ser usada de costas?"
@@ -68,7 +68,7 @@ Por cobrir os grupos 1, 2 e 3, a MaxGuard chega à fase em que o cinto do carro 
 
 ## Por quanto tempo dá para usar a mesma cadeira?
 
-Pela faixa, até perto dos 12 anos. Pelo desgaste, talvez menos. Não existe validade legal para cadeirinha no Brasil. O fabricante define o prazo de uso, e a Abramet indica uso médio de até cerca de 6 anos. Confira a data de fabricação na etiqueta. Se o carro sofrer batida moderada ou grave com a cadeira instalada, a NHTSA orienta trocar, mesmo sem dano visível. O artigo [cadeirinha depois de acidente](/blog/cadeirinha-depois-de-acidente/) explica os critérios.
+Pela faixa, até perto dos 12 anos. Pelo desgaste, talvez menos. Não existe validade legal para cadeirinha no Brasil. O prazo de uso é o que o fabricante indica no manual ou na etiqueta. Confira a data de fabricação na etiqueta. Se o carro sofrer batida moderada ou grave com a cadeira instalada, a NHTSA orienta trocar, mesmo sem dano visível. O artigo [cadeirinha depois de acidente](/blog/cadeirinha-depois-de-acidente/) explica os critérios.
 
 ## O que a gente faria
 
