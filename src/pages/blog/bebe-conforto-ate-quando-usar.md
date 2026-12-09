@@ -10,10 +10,12 @@ produtos: ["cosco-wizz", "maxi-cosi-citi-2", "maxi-cosi-pebble-360-pro", "maxi-c
 capa: "baby car seat carrier"
 capaAlt: "Bebê de touca e chupeta acomodado no bebê conforto"
 data: "2026-10-31"
-atualizado: "2026-10-31"
+atualizado: "2026-12-09"
 faq:
   - p: "Bebê conforto pode ser usado até quantos meses?"
     r: "Não existe um número fixo de meses. Vale o limite de peso ou de altura do manual. Nos modelos do grupo 0+, o teto é 13 kg, que muitos bebês atingem perto de 1 ano. Nos modelos i-Size o limite vem em centímetros: no Pebble 360 Pro, por exemplo, são 87 cm, cerca de 15 meses."
+  - p: "Até quando usar o bebê conforto é o mesmo que quanto tempo ele pode ficar na concha?"
+    r: "Não. Até quando usar é o limite de peso e de altura do modelo, que dura meses. Quanto tempo pode ficar é a duração de cada viagem ou período dentro da concha, que se conta em horas. A segunda dúvida tem página própria: quanto tempo o bebê pode ficar no bebê conforto."
   - p: "Meu bebê tem 8 meses e já parece grande para o bebê conforto. Posso trocar antes?"
     r: "Pode, e não há problema nisso. O cuidado é trocar por uma cadeira que continue de costas. Trocar cedo é tranquilo; virar de frente cedo é o que a gente evita. Uma conversível que vai de costas até 18 kg cobre bem essa fase."
   - p: "O pé do bebê encosta no banco do carro. Isso quer dizer que ele não cabe mais?"
@@ -29,6 +31,19 @@ Use o bebê conforto até o seu filho atingir o limite de peso ou de altura que 
 O que mais confunde os pais é outra coisa: sair do bebê conforto não significa virar a criança de frente. São duas decisões separadas, e este texto ajuda você a acertar as duas.
 
 > **Resposta rápida:** o bebê conforto acaba no limite do manual, em geral 13 kg ou a altura indicada, o que vier antes. Quando ele acabar, passe para uma cadeira que continue de costas. A virada para frente fica para depois, quando a nova cadeira chegar ao limite de costas dela.
+
+## Bebê conforto até quando usar: até quantos meses, kg e cm
+
+Resumo por tipo de modelo:
+
+| Tipo de bebê conforto | Limite que vale | Em geral, chega perto de |
+|---|---|---|
+| Grupo 0+ (norma R44) | Até 13 kg, ou a altura indicada no manual | 1 ano, em muitos bebês |
+| i-Size (norma R129) | Altura em cm, até 87 cm no máximo pela norma; o manual diz o limite do seu modelo | Cerca de 15 meses no Maxi-Cosi Pebble 360 Pro, de 40 a 87 cm, segundo o fabricante |
+
+O número de meses é só referência: vale o primeiro limite que o bebê atingir, de peso ou de altura. Os sinais para trocar estão mais abaixo.
+
+**Não confunda "até quando usar" com "quanto tempo pode ficar".** Aqui a resposta é em meses, quilos e centímetros. Quanto tempo seguido o bebê pode ficar na concha, em horas e em viagens longas, é outra dúvida, e está em [quanto tempo o bebê pode ficar no bebê conforto](/blog/quanto-tempo-o-bebe-pode-ficar-no-bebe-conforto/).
 
 ## Por que o limite é peso e altura, e não a idade?
 

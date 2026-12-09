@@ -28,6 +28,8 @@ A orientação que mais aparece em manuais de fabricantes e em entidades de segu
 
 Para recém-nascidos e prematuros, o ideal é parar antes das 2 horas. E existe uma segunda regra, que vale até mais que a primeira: quando o carro para, o bebê sai do bebê conforto. A concha é feita para proteger numa batida, não para dormir.
 
+Este texto é sobre quanto tempo seguido o bebê pode ficar na concha. Se a sua dúvida é por quantos meses (ou até quantos quilos e centímetros) dá para usar o bebê conforto, veja [até quantos meses usar o bebê conforto](/blog/bebe-conforto-ate-quando-usar/).
+
 > **Resposta rápida:** planeje uma pausa a cada 2 horas de estrada, no máximo, e mais cedo com bebê de poucas semanas. Na pausa, tire o bebê da concha e deixe ele deitado de costas por uns 15 a 20 minutos. Ao chegar ao destino, transfira o bebê para o berço, mesmo dormindo.
 
 **Vai viajar e ainda não tem bebê conforto?** A nossa equipe analisou e comparou os modelos no ranking dos [melhores bebês conforto](/melhor-bebe-conforto/). Os que deixam o bebê mais deitado ajudam nas pausas longas:
