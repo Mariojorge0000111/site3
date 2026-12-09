@@ -1,8 +1,8 @@
 ---
 layout: ../../layouts/Post.astro
-titulo: "Cadeirinha tem validade? Onde ver a data e comprar usada"
-descricao: "Não há prazo em lei: quem define é o fabricante, e a Abramet fala em cerca de 6 anos. Veja a data na etiqueta e o que conferir antes de comprar usada."
-h1: "Cadeirinha tem validade? Onde ver a data e comprar usada"
+titulo: "Cadeirinha de carro tem validade? Onde ver a data e usada"
+descricao: "Cadeirinha de carro tem validade? Em lei não: o prazo é o que o fabricante indica no manual ou na etiqueta. Veja onde achar a data e se vale comprar usada."
+h1: "Cadeirinha de carro tem validade? Onde ver a data e comprar usada"
 intro: "No Brasil não existe prazo legal de validade para cadeirinha: quem define é o fabricante, no manual ou na etiqueta. Cadeirinha usada pode valer a pena se tiver registro no Inmetro, estiver inteira, tiver pouco tempo de uso e nunca tiver passado por batida moderada ou grave."
 categoria: "Uso e cuidados"
 tags: ["cadeirinha", "lei"]
@@ -10,10 +10,12 @@ produtos: ["litet-all-stages-fix-2", "safety-1st-multifix", "cosco-evolutty-360-
 capa: "child car seat label"
 capaAlt: "Cadeirinha instalada no banco traseiro de um carro"
 data: "2026-10-31"
-atualizado: "2026-12-01"
+atualizado: "2026-12-09"
 faq:
   - p: "Qual é a validade da cadeirinha de carro?"
-    r: "Não há prazo fixado em lei no Brasil. O prazo é do fabricante e aparece no manual ou numa etiqueta na cadeira. Como referência, a Abramet fala em uso médio de até cerca de 6 anos."
+    r: "Não há prazo fixado em lei no Brasil. O prazo é o que o fabricante indica no manual ou numa etiqueta na cadeira, e cada marca e modelo pode ter o seu. Sem essa informação, ligue para o atendimento da marca com o modelo e a data de fabricação."
+  - p: "Cadeirinha de bebê tem validade?"
+    r: "Tem o mesmo tipo de regra: não há prazo em lei, e quem define é o fabricante, no manual ou na etiqueta. Isso vale para o bebê conforto e para a cadeirinha de bebê em geral. A data de fabricação costuma estar na etiqueta ou num relógio de data moldado no plástico."
   - p: "Posso usar a cadeirinha do primeiro filho no segundo?"
     r: "Pode, se ela estiver dentro do prazo do fabricante, inteira, com o manual em mãos e sem histórico de batida moderada ou grave. Antes de usar, confira a etiqueta com a data de fabricação e faça uma inspeção completa das fitas, da fivela e do plástico."
   - p: "Cadeirinha usada sem manual pode ser usada?"
@@ -24,11 +26,11 @@ faq:
     r: "O prazo do fabricante costuma contar a partir da data de fabricação, não do primeiro uso. Então uma cadeira guardada por anos também envelhece. Confira no manual a partir de quando o prazo conta."
 ---
 
-No Brasil não existe prazo de validade para cadeirinha definido em lei. Quem define o tempo de uso é o fabricante, e essa informação fica no manual ou numa etiqueta presa na cadeira. Como referência geral, a Associação Brasileira de Medicina de Tráfego (Abramet) fala em uso médio de até cerca de 6 anos.
+No Brasil não existe prazo de validade para cadeirinha definido em lei. Quem define o tempo de uso é o fabricante, e essa informação fica no manual ou numa etiqueta presa na cadeira. Não existe um número único para todas as marcas: o prazo vale o que está escrito na sua cadeira.
 
 Cadeirinha usada pode, sim, valer a pena. Mas só passa no filtro se cumprir quatro condições ao mesmo tempo. A gente mostra quais são e como checar cada uma.
 
-**Passou do prazo ou não sabe a história da usada?** Uma cadeirinha nova com registro do Inmetro custa menos do que parece. As que a gente mais indica:
+**Passou do prazo ou não sabe a história da usada?** Uma cadeirinha nova, com registro do Inmetro e histórico limpo, resolve a dúvida de vez. As que a gente mais indica:
 
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
   <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0BXMCSK8J?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver [Litet All Stages Fix 2.0](/reviews/litet-all-stages-fix-2/) na Amazon</a>
@@ -39,15 +41,25 @@ Cadeirinha usada pode, sim, valer a pena. Mas só passa no filtro se cumprir qua
   <a class="btn btn-ml" href="https://meli.la/28uEjYN" target="_blank" rel="sponsored nofollow noopener">Ver Safety 1st Multifix no Mercado Livre</a>
 </div>
 
-> **Resposta rápida:** procure a data de fabricação na etiqueta e o prazo no manual. Se não achar o prazo, use cerca de 6 anos como teto. Uma cadeira usada só vale a pena se tiver registro no Inmetro, estiver em perfeito estado, estiver dentro do prazo e nunca tiver passado por batida moderada ou grave.
+> **Resposta rápida:** procure a data de fabricação na etiqueta e o prazo no manual. Se não achar o prazo, ligue para o atendimento da marca antes de decidir: sem prazo confirmado, a gente não usaria. Uma cadeira usada só vale a pena se tiver registro no Inmetro, estiver em perfeito estado, estiver dentro do prazo e nunca tiver passado por batida moderada ou grave.
 
-## Existe validade de cadeirinha no Brasil?
+## Cadeirinha de carro tem validade? O que diz a lei
 
 Não em lei. A Resolução Contran nº 819/2021 exige que a criança viaje num dispositivo de retenção adequado, e o Inmetro exige que a cadeira tenha registro para ser vendida. Nenhuma das duas regras fixa um prazo de validade.
 
-O que existe é o prazo do fabricante. Cada marca define o seu, e ele pode mudar de um modelo para outro. Você vai ver números como "5 a 10 anos" circulando em sites sem nenhuma fonte. Desconfie de qualquer número que não venha do manual da sua cadeira.
+O que existe é o prazo do fabricante. Cada marca define o seu, e ele pode mudar de um modelo para outro. Você vai ver números como "5 a 10 anos" ou "6 anos" circulando em sites e vídeos. A gente não achou nenhuma fonte oficial, nem do Inmetro nem da Contran, que fixe um desses números para todas as cadeirinhas. Desconfie de qualquer prazo que não venha do manual da sua cadeira.
 
-Quando o manual não diz nada, a referência mais usada no Brasil é a da Abramet: uso médio de até cerca de 6 anos. A gente usa esse número como teto prático, não como regra oficial.
+Quando o manual não diz nada, o caminho é perguntar ao fabricante. O Inmetro exige que a cadeira venha com marcação, instalação e instruções, e é no manual ou na etiqueta que o fabricante informa o prazo. Se a marca não responder e a cadeira não tiver prazo nenhum, a gente trataria como sem garantia de desempenho e não usaria.
+
+## Como ler a data de fabricação na etiqueta
+
+Em muitas cadeirinhas a data aparece de duas formas: escrita na etiqueta (às vezes como "Data de fabricação" ou "Manufactured", com mês e ano) e marcada num pequeno relógio de data moldado no próprio plástico, geralmente na parte de baixo da concha. Nesse relógio, a seta costuma indicar o mês e o número no centro, o ano; confira no manual como ler o da sua marca. Se as duas informações não baterem, ou se a etiqueta estiver apagada, trate como sem data confirmada e fale com a marca.
+
+Lembre que o prazo do fabricante costuma contar da fabricação, não da compra. Uma cadeira guardada no armário também envelhece.
+
+## Bebê conforto tem validade?
+
+Tem o mesmo tipo de regra: não há prazo em lei, e o que vale é o que o fabricante indica no manual ou na etiqueta do bebê conforto. Na prática, muita família troca o bebê conforto antes de o prazo chegar, porque o bebê passa do limite de peso ou de altura do modelo. Para saber quando isso acontece, veja [até quando usar o bebê conforto](/blog/bebe-conforto-ate-quando-usar/).
 
 ## Por que uma cadeira de plástico envelhece?
 
@@ -56,7 +68,7 @@ Uma cadeirinha parece sólida, mas trabalha o tempo todo dentro do carro.
 - **O plástico sofre com sol e calor.** Carro fechado ao sol aquece muito, dia após dia. Com o tempo, o plástico pode ficar mais quebradiço, e numa batida ele precisa absorver energia sem rachar.
 - **As fitas desgastam.** O cinto da cadeira é esticado e solto em toda viagem, por anos. Fita gasta pode ceder mais do que deveria.
 - **Peças pequenas se perdem.** Uma guia de cinto, um protetor de fivela ou um redutor de recém-nascido somem numa mudança de carro.
-- **As normas mudam.** Na Europa, a venda de cadeiras pela norma antiga R44 terminou em 1º de setembro de 2024, embora o uso continue permitido. A norma atual, R129 (i-Size), inclui teste de impacto lateral. Uma cadeira antiga foi aprovada pelos critérios da época dela.
+- **As normas mudam.** A norma europeia mais nova, a R129 (i-Size), inclui teste de impacto lateral. Uma cadeira antiga foi aprovada pelos critérios da época dela.
 
 Nada disso quer dizer que a cadeira vira um risco no dia seguinte ao prazo. Quer dizer que o fabricante só garante o desempenho dentro do período que ele testou.
 
@@ -76,7 +88,7 @@ Nada disso quer dizer que a cadeira vira um risco no dia seguinte ao prazo. Quer
 | Veio de alguém que você conhece, com histórico claro, manual, etiqueta legível, registro no Inmetro e dentro do prazo | Vale a pena, depois da inspeção |
 | Desconhecido, mas etiqueta legível, registro no Inmetro, manual disponível e estado perfeito | Pode valer, se o vendedor responder às perguntas abaixo |
 | Etiqueta apagada ou arrancada | Não vale: você não sabe a idade nem a norma |
-| Fora do prazo do fabricante ou com mais de cerca de 6 anos sem prazo informado | Não vale |
+| Fora do prazo do fabricante, ou sem nenhum prazo que você consiga confirmar com a marca | Não vale |
 | Passou por batida moderada ou grave, ou ninguém sabe dizer | Não vale |
 | Faltando peça, fita desfiada, fivela que trava mal ou plástico com marca branca de estresse | Não vale |
 
@@ -153,6 +165,12 @@ Parece exagero, mas uma cadeira inteira deixada na calçada pode ser recolhida e
 **Se a ideia é economizar comprando de um desconhecido:** compararia antes com as opções novas de entrada. O [Cosco Wizz](/reviews/cosco-wizz/) para a fase do bebê conforto e o [Cosco Progress](/reviews/cosco-progress/) do nascimento aos 36 kg estão na faixa de preço mais baixa da categoria, com registro no Inmetro e sem histórico desconhecido. Para crianças maiores, o [Burigotto Protege Fix](/reviews/burigotto-protege-fix/) é assento de elevação com ISOFIX também barato. As três aparecem na lista das [melhores cadeirinhas para carro](/melhor-cadeirinha-para-carro/) e das categorias vizinhas.
 
 **Se você quer passar a cadeira adiante depois:** guardaria o manual, a nota e a foto da etiqueta, e registraria qualquer batida. Uma cadeira com histórico claro ajuda a próxima família a decidir. Para comparar o que existe hoje antes de vender ou comprar, o [comparador de cadeirinhas](/comparador/) mostra os modelos lado a lado. As regras de uso por idade estão no [guia da lei da cadeirinha](/guias/lei-da-cadeirinha/).
+
+## Fontes
+
+- [Resolução Contran nº 819/2021](https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8192021.pdf/@@display-file/file): obrigatoriedade do dispositivo de retenção para crianças.
+- [Inmetro: principais requisitos exigidos para dispositivos de retenção para crianças (Portaria Inmetro nº 246/2021)](https://www.gov.br/inmetro/pt-br/acesso-a-informacao/perguntas-frequentes/avaliacao-da-conformidade/dispositivos-de-retencao-para-criancas/quais-sao-os-principais-requisitos-gerais-exigidos-para-os-dispositivos-de-retencao-para-criancas): marcação, instalação e instruções do produto.
+- Manual e etiqueta do fabricante: a única fonte para o prazo de uso da sua cadeirinha.
 
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
   <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0BXMCSK8J?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Litet All Stages Fix 2.0 na Amazon</a>
