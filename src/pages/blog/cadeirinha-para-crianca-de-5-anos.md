@@ -10,7 +10,7 @@ produtos: ["burigotto-protege-fix", "chicco-gofit-plus", "safety-1st-multifix", 
 capa: "pexels 31061847"
 capaAlt: "Blocos de madeira de montar espalhados sobre um piso de madeira"
 data: "2026-11-20"
-atualizado: "2026-11-20"
+atualizado: "2026-12-09"
 faq:
   - p: "Criança de 5 anos pode andar só com o cinto do carro?"
     r: "Não. Pela Resolução Contran 819/2021, dos 4 aos 7 anos e meio a criança usa assento de elevação. Só com o cinto do carro é infração gravíssima pelo art. 168 do CTB. A exceção é o carro que veio de fábrica só com cinto de 2 pontos atrás."
@@ -93,7 +93,7 @@ Se a criança passa a faixa do ombro por trás das costas ou por baixo do braço
 
 ## O que a gente faria
 
-**Criança de 5 anos que já passou do cinto de 5 pontos, orçamento curto:** o [Burigotto Protege Fix](/reviews/burigotto-protege-fix/), de 15 a 36 kg, com encosto removível e ganchos ISOFIX, segundo o fabricante. Fica na faixa de entrada. O anúncio não informa proteção lateral reforçada.
+**Criança de 5 anos que já passou do cinto de 5 pontos, orçamento curto:** o [Burigotto Protege Fix](/reviews/burigotto-protege-fix/), de 15 a 36 kg, com encosto removível e ganchos ISOFIX, segundo o fabricante. O anúncio não informa proteção lateral reforçada.
 
 **Família com multigrupo em casa:** usaria o modo de assento da própria cadeira. [Safety 1st Multifix](/reviews/safety-1st-multifix/), [Cosco Evolutty 360 X](/reviews/cosco-evolutty-360-x/) e [Joie Every Stage FX](/reviews/joie-every-stage-fx/) vão até 36 kg, segundo os fabricantes.
 

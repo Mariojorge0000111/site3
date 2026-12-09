@@ -10,7 +10,7 @@ produtos: ["chicco-gofit-plus", "burigotto-protege-fix", "fisher-price-growstage
 capa: "pexels 6952419"
 capaAlt: "Lápis de cor apontados, em várias cores, num porta-lápis contra fundo bege"
 data: "2026-11-21"
-atualizado: "2026-11-21"
+atualizado: "2026-12-09"
 faq:
   - p: "Criança de 6 anos precisa de cadeirinha?"
     r: "Precisa de assento de elevação. A Resolução Contran 819/2021 coloca a criança dos 4 aos 7 anos e meio, de 15 a 36 kg, nesse dispositivo, no banco de trás. Só com o cinto do carro é infração gravíssima."
@@ -102,7 +102,7 @@ Se forem três crianças atrás, ou se você precisa decidir qual lugar usar, o 
 
 **Família com cadeira i-Size desde o nascimento:** a [Fisher-Price GrowStages](/reviews/fisher-price-growstages/) e a [Safety 1st i-NXT 360](/reviews/safety-1st-i-nxt-360/) acompanham a criança até 150 cm e 36 kg, segundo os fabricantes, no modo de assento de elevação. Vale conferir no manual como fazer a conversão.
 
-Para comparar opções e preços de referência, veja [melhor assento de elevação](/melhor-assento-de-elevacao/). Quando chegar a hora de pensar em tirar o assento, o teste dos 5 passos está em [quando tirar o assento de elevação](/blog/quando-tirar-o-assento-de-elevacao/).
+Para comparar opções, veja [melhor assento de elevação](/melhor-assento-de-elevacao/). Quando chegar a hora de pensar em tirar o assento, o teste dos 5 passos está em [quando tirar o assento de elevação](/blog/quando-tirar-o-assento-de-elevacao/).
 
 ## Fontes
 
