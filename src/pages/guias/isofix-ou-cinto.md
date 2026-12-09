@@ -54,6 +54,8 @@ Três jeitos, do mais seguro ao mais rápido:
 
 Se encontrar os ganchos, procure também o ponto de top tether. O manual também diz se o lugar do meio tem ISOFIX. A escolha entre os lugares do banco está em [cadeirinha no banco do meio ou atrás do motorista](/blog/cadeirinha-no-banco-do-meio-ou-atras-do-motorista/). Se a cadeira que você quer usa perna de apoio, confira no manual se o piso daquele lugar aceita.
 
+Tem ISOFIX no carro e ainda assim a cadeira não encaixa? "Universal" não quer dizer "qualquer carro": veja [ISOFIX universal serve em qualquer carro](/blog/isofix-universal-serve-em-qualquer-carro/), que também explica o que fazer em carro sem ISOFIX.
+
 ## ISOFIX ou cinto: comparação rápida
 
 | Critério | ISOFIX | Cinto do carro |
