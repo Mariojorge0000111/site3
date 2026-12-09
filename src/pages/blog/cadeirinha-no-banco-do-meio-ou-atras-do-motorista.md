@@ -1,8 +1,8 @@
 ---
 layout: ../../layouts/Post.astro
-titulo: "Cadeirinha no banco do meio pode? Qual o lugar mais seguro"
-descricao: "Pode, e o meio é o lugar mais protegido se o carro tiver cinto de 3 pontos ou ISOFIX ali. Compare meio, atrás do motorista e do passageiro."
-h1: "Cadeirinha no banco do meio pode? Qual o lugar mais seguro"
+titulo: "Pode colocar cadeirinha no banco do meio? Qual o mais seguro"
+descricao: "Pode colocar a cadeirinha no banco do meio se ali houver cinto de 3 pontos ou ISOFIX e ela ficar firme. Compare meio, atrás do motorista e do passageiro."
+h1: "Pode colocar cadeirinha no banco do meio? Qual o lugar mais seguro"
 intro: "O melhor lugar é o banco de trás onde a cadeirinha fica mais firme. O meio é o mais afastado das portas, mas só vale se ali houver cinto de 3 pontos ou ISOFIX e a cadeira ficar bem presa."
 categoria: "Instalação"
 tags: ["instalacao", "cadeirinha"]
@@ -10,7 +10,7 @@ produtos: ["safety-1st-i-nxt-360", "maxi-cosi-spinel-360", "cosco-progress", "co
 capa: "child seat back seat car interior"
 capaAlt: "Banco traseiro de couro de um carro, visto de lado"
 data: "2026-10-31"
-atualizado: "2026-10-31"
+atualizado: "2026-12-09"
 faq:
   - p: "A lei diz em qual banco de trás a cadeirinha deve ficar?"
     r: "Não. A Resolução Contran 819/2021 exige que a criança vá no banco traseiro, no dispositivo adequado, mas não escolhe entre meio, esquerda ou direita. A escolha é sua e deve seguir o manual do carro e o da cadeira."
@@ -30,13 +30,21 @@ O lugar certo para a cadeirinha é o banco de trás em que ela fica **mais firme
 
 A seguir, o porquê de cada regra, uma tabela de decisão por tipo de carro e o que muda quando são duas crianças.
 
-## Por que o meio parece o lugar mais seguro?
+## Pode colocar a cadeirinha no banco do meio? Quando ele é o mais seguro
 
 É pura distância. Numa batida lateral, a porta e a lateral do carro entram para dentro do habitáculo. Quem está no meio tem mais espaço entre o corpo e o ponto do impacto, e a cadeira absorve menos energia antes de a lateral chegar perto da criança.
 
 Esse raciocínio é correto, mas tem uma condição: a cadeira precisa estar presa direito. Uma cadeira que se mexe vários centímetros para os lados perde a vantagem da distância, porque o próprio movimento leva a criança em direção à porta.
 
 Por isso a pergunta real não é "meio ou lateral". É **"em qual desses lugares a minha cadeira fica firme?"**.
+
+## Carro sem ISOFIX no meio: dá para usar a cadeirinha ali?
+
+Dá, se o meio tiver cinto de 3 pontos e a cadeira for do tipo que instala com o cinto. Foi o que a gente resumiu na tabela abaixo, mas vale separar em três casos:
+
+- **Cinto de 3 pontos no meio, sem ISOFIX:** serve para cadeira presa com o cinto do carro, como a [Cosco Progress](/reviews/cosco-progress/). Se ela ficar firme no teste da mão, o meio é uma boa opção.
+- **Só cinto de 2 pontos no meio:** não serve para cadeira que pede cinto de 3 pontos. Use uma lateral.
+- **Cadeira que exige ISOFIX em todas as fases:** não instala no meio se o manual do carro não indicar ISOFIX ali. Use a lateral que tenha os pontos, ou escolha uma cadeira que aceite cinto. A lista de [melhor cadeirinha sem ISOFIX](/blog/melhor-cadeirinha-sem-isofix/) ajuda, e a página sobre [ISOFIX universal](/blog/isofix-universal-serve-em-qualquer-carro/) explica por que ter ISOFIX no carro não garante que a cadeira encaixe.
 
 ## O que o banco do meio costuma ter (e não ter)
 
