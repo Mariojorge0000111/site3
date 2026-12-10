@@ -14,6 +14,7 @@ export const GET: APIRoute = ({ site }) => {
     `- [Melhor bebê conforto](${u('/melhor-bebe-conforto/')})`,
     `- [Melhor cadeirinha giratória 360](${u('/melhor-cadeirinha-giratoria-360/')})`,
     `- [Melhor assento de elevação](${u('/melhor-assento-de-elevacao/')})`,
+    `- [Melhor travel system](${u('/melhor-travel-system/')})`,
     `- [Comparador](${u('/comparador/')})`,
     '',
     '## Guias',
