@@ -10,7 +10,7 @@ produtos: ["cosco-wizz", "maxi-cosi-pebble-360-pro", "maxi-cosi-citi-2", "galzer
 capa: "pexels 7397042"
 capaAlt: "Cinco carrinhos de bebê vazios enfileirados junto a uma parede, em preto e branco"
 data: "2026-11-24"
-atualizado: "2026-11-24"
+atualizado: "2026-12-10"
 faq:
   - p: "O que é travel system?"
     r: "É o sistema em que a concha do bebê conforto encaixa no carrinho, direto ou com adaptador. Você tira a concha do carro com o bebê dentro e prende no carrinho sem desafivelar o bebê."
@@ -85,6 +85,8 @@ Na prática:
 6. **Usar a concha por mais tempo do que o carro pede.** Ela é transporte, não lugar de soneca.
 
 ## O que a gente faria
+
+**Se você vai comprar carrinho e bebê conforto juntos:** um kit pronto evita a dúvida de compatibilidade, porque carrinho, concha e base já vêm feitos para encaixar. Comparamos cinco kits, do mais completo ao mais em conta, em [melhor travel system 2026](/melhor-travel-system/).
 
 **Se você ainda vai comprar o bebê conforto e já tem carrinho:** começaria pelo manual do carrinho, para saber quais conchas ele aceita, e só depois escolheria o bebê conforto. Compatibilidade decide antes do preço.
 
