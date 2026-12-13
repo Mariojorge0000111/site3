@@ -204,7 +204,7 @@ Reclinação de verdade é a que ajusta com a cadeira instalada: [melhor cadeiri
 
 Choro na cadeira tem causa comum e o que não resolve: [bebê chora na cadeirinha](/blog/bebe-chora-na-cadeirinha/).
 
-Quem tem teto de orçamento pode começar pela [cadeirinha barata até R$ 1.000](/blog/cadeirinha-barata-ate-1000-reais/), sem abrir mão do Inmetro.
+Quem tem teto de orçamento pode começar pela [cadeirinha barata e segura](/blog/cadeirinha-barata-ate-1000-reais/), sem abrir mão do Inmetro.
 
 Acessório que não veio com a cadeira quase nunca foi previsto no ensaio: [acessórios de cadeirinha](/blog/acessorios-de-cadeirinha-o-que-e-seguro/).
 

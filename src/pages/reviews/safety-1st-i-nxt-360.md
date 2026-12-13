@@ -142,6 +142,6 @@ A i-NXT começa em 40 cm. O que um recém-nascido pede além disso está em [mel
 
 As 5 reclinações da i-NXT entram na comparação de [melhor cadeirinha reclinável](/blog/melhor-cadeirinha-reclinavel/).
 
-Se a i-NXT passar do teto, a lista de [cadeirinha barata até R$ 1.000](/blog/cadeirinha-barata-ate-1000-reais/) fica nas cadeiras de entrada certificadas.
+Se a i-NXT passar do teto, a lista de [cadeirinha barata e segura](/blog/cadeirinha-barata-ate-1000-reais/) fica nas cadeiras de entrada certificadas.
 
 Antes de acrescentar algo na i-NXT, leia [acessórios de cadeirinha](/blog/acessorios-de-cadeirinha-o-que-e-seguro/).

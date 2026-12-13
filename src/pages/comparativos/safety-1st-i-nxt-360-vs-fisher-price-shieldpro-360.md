@@ -20,6 +20,13 @@ faq:
     r: "Sim. A i-NXT 360 informa o registro nº 005197/2021 e tem dupla homologação, R129 e NBR 14400:2020. A ShieldPro 360 é certificada, mas o anúncio não mostra o número: confira na etiqueta."
 ---
 
+<div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
+  <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B09SP9WPPC?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Safety 1st i-NXT 360 na Amazon</a>
+</div>
+<div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
+  <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0F14PVC4W?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Fisher-Price ShieldPro 360 na Amazon</a>
+</div>
+
 > **Resposta rápida:** no papel, as duas são quase a mesma cadeira: giratórias i-Size de 40 a 150 cm, com ISOFIX e top tether e cerca de 11 kg. A diferença está no conforto da fase de costas e na informação disponível. A i-NXT tem 5 reclinações ajustáveis sem desinstalar e números claros; a ShieldPro tem 1 reclinação de costas e custa menos.
 
 A Safety 1st i-NXT 360 e a Fisher-Price ShieldPro 360 são as duas giratórias i-Size que mais aparecem para quem quer uma cadeira só, do nascimento até a fase de assento, com giro e a norma europeia mais recente. As duas classificam a criança por altura, passaram pelo teste de impacto lateral da R129 e precisam dos mesmos três pontos de fixação no carro.
@@ -101,6 +108,13 @@ A ShieldPro 360 é a giratória i-Size de entrada da lista, perto das multigrupo
 - **Carro sem top tether:** nenhuma das duas. Veja o guia [ISOFIX ou cinto](/guias/isofix-ou-cinto/) e as opções com cinto no ranking de [melhor cadeirinha para carro](/melhor-cadeirinha-para-carro/).
 
 As duas estão na lista de [melhor cadeirinha giratória 360](/melhor-cadeirinha-giratoria-360/).
+
+<div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
+  <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B09SP9WPPC?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Safety 1st i-NXT 360 na Amazon</a>
+</div>
+<div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
+  <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0F14PVC4W?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Fisher-Price ShieldPro 360 na Amazon</a>
+</div>
 
 ## Fontes
 

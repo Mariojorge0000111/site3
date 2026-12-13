@@ -20,6 +20,13 @@ faq:
     r: "Não dá para comparar com precisão: a Spinel pesa 14 kg, segundo o fabricante, e a Cosco não informa o peso da Evolutty. Trate as duas como cadeiras para instalar e deixar."
 ---
 
+<div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
+  <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B09SNNKFVQ?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Maxi-Cosi Spinel 360 na Amazon</a>
+</div>
+<div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
+  <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0GVTDW6SP?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Cosco Evolutty 360 X na Amazon</a>
+</div>
+
 > **Resposta rápida:** as duas resolvem o mesmo problema, giro mais costas até 18 kg, e a diferença está em como seguram a cadeira contra a rotação. A Spinel usa perna de apoio e pede assoalho firme; a Evolutty usa top tether e pede a argola no carro. Confira qual dos dois o seu carro tem antes de olhar preço.
 
 A Maxi-Cosi Spinel 360 e a Cosco Evolutty 360 X são as giratórias que mais aparecem para quem quer manter a criança de costas além do primeiro ano. As duas vão do nascimento aos 36 kg, giram com a cadeira instalada, ficam de costas até 18 kg e terminam como assento de elevação. Seguem a mesma norma brasileira.
@@ -110,6 +117,13 @@ Na Evolutty, há ainda um cuidado com o nome: a Cosco tem outras cadeiras com no
 - **Quer 18 kg de costas sem pagar por giro:** a [Joie Every Stage FX](/reviews/joie-every-stage-fx/), presa com o cinto do carro nessa fase.
 
 As duas estão na lista de [melhor cadeirinha giratória 360](/melhor-cadeirinha-giratoria-360/), e o [comparador](/comparador/) coloca as duas ao lado das outras giratórias. Qualquer que seja a escolha, confira o registro do Inmetro na etiqueta e lembre da [lei da cadeirinha](/guias/lei-da-cadeirinha/): criança no banco de trás até os 10 anos, salvo se já tiver 1,45 m.
+
+<div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
+  <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B09SNNKFVQ?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Maxi-Cosi Spinel 360 na Amazon</a>
+</div>
+<div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
+  <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0GVTDW6SP?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Cosco Evolutty 360 X na Amazon</a>
+</div>
 
 ## Fontes
 

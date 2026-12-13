@@ -31,7 +31,7 @@ layout: ../../layouts/Post.astro, titulo, descricao, h1, intro, categoria, tags,
 
 ## Regras de conteúdo (obrigatórias)
 - Voz: calma, técnica, honesta, "você" e "a gente". Sem travessão longo (— ou –): use vírgula, dois-pontos ou ponto. Sem clichês de IA ("no mundo de hoje", "é crucial", "mergulhar", "jornada", "não é apenas X, é Y", listas de três adjetivos).
-- Dados de produto: SÓ o que está na ficha JSON (peso, faixa, ISOFIX, giro, norma, prós, contras, precoRef). Atribua ao fabricante ("segundo o fabricante"). Preço só como a faixa do precoRef, com mês e ano (out/2026).
+- Dados de produto: SÓ o que está na ficha JSON (peso, faixa, ISOFIX, giro, norma, prós, contras, precoRef). Atribua ao fabricante ("segundo o fabricante"). NUNCA cite preço nem faixa de preço em reais (política de afiliados); use só "entrada", "intermediária", "premium" ou "mais alta" (precoFaixa) e mande conferir o valor no anúncio. A multa de R$ 293,47 do CTB pode ser citada. O campo precoRef não vai para a página.
 - Não invente estatísticas, estudos, depoimentos, preços, modelos de carro, pessoas. Não cite produto que não está nas fichas como recomendação.
 - Lei brasileira: Resolução Contran 819/2021 e art. 168 do CTB. Confira no guia src/pages/guias/lei-da-cadeirinha.md e mantenha coerência com ele. Qualquer fato novo (ANAC, regra de companhia aérea, estudo, orientação de entidade) precisa ser checado com WebSearch/WebFetch e citado em Fontes.
 - Entidades que podem ser citadas: AAP (HealthyChildren.org), NHTSA, Criança Segura, Abramet, Inmetro, Contran/Senatran. NUNCA atribua recomendação à SBP.

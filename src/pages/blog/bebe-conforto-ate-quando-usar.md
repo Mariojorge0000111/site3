@@ -143,4 +143,4 @@ Se o choro começou junto com o casco pequeno, [bebê chora na cadeirinha](/blog
 
 Enquanto o bebê vai de costas, [espelho para bebê conforto](/blog/espelho-para-bebe-conforto/) mostra onde prender o espelho sem atrapalhar o airbag.
 
-A cadeira que vem depois do casco, na faixa de entrada, está em [cadeirinha barata até R$ 1.000](/blog/cadeirinha-barata-ate-1000-reais/).
+A cadeira que vem depois do casco, na faixa de entrada, está em [cadeirinha barata e segura](/blog/cadeirinha-barata-ate-1000-reais/).

@@ -20,6 +20,13 @@ faq:
     r: "A Litet, com 8,5 kg contra 14 kg da Joie, segundo os fabricantes. Mas o outro carro também precisa de ISOFIX e top tether. A Joie é pesada, mas instala de costas com o cinto em qualquer carro com cinto de 3 pontos."
 ---
 
+<div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
+  <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0BXMCSK8J?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Litet All Stages Fix 2.0 na Amazon</a>
+</div>
+<div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
+  <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B086LZZWC3?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Joie Every Stage FX na Amazon</a>
+</div>
+
 > **Resposta rápida:** as duas são multigrupo de 0 a 36 kg sem giro, com a mesma norma R44/04. A Litet resolve a instalação: ISOFIX de costas e de frente, com top tether, por menos da faixa intermediária. A Joie resolve o tempo de costas: até 18 kg, presa com o cinto, mas pesa 14 kg e custa mais. Decida o que importa mais para você: encaixe desde o nascimento ou virar para frente mais tarde.
 
 A Litet All Stages Fix 2.0 e a Joie Every Stage FX aparecem juntas na busca de quem quer uma cadeira só, do nascimento aos 36 kg, sem pagar por giro. Seguem a mesma norma europeia, têm registro no Inmetro e notas próximas na nossa avaliação. Mas cada uma foi desenhada para resolver um problema diferente.
@@ -112,6 +119,13 @@ A Litet fica na faixa intermediária e a Joie na premium. O anúncio da Joie mud
 - **Carro sem ISOFIX e orçamento curto:** a [Safety 1st Multifix](/reviews/safety-1st-multifix/) ou a Cosco Progress, comparadas em [Multifix ou Cosco Progress](/comparativos/safety-1st-multifix-vs-cosco-progress/).
 
 As duas estão no ranking de [melhor cadeirinha para carro](/melhor-cadeirinha-para-carro/), e o [comparador](/comparador/) mostra o limite de costas de cada modelo lado a lado.
+
+<div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
+  <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0BXMCSK8J?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Litet All Stages Fix 2.0 na Amazon</a>
+</div>
+<div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
+  <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B086LZZWC3?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Joie Every Stage FX na Amazon</a>
+</div>
 
 ## Fontes
 

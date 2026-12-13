@@ -97,6 +97,7 @@ const schemas = [schemaSite, ...(schema ? (Array.isArray(schema) ? schema : [sch
   </head>
   <body class={ctaFixo ? 'tem-cta-fixo' : undefined}>
     <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+    <p class="aviso-topo">Este conteúdo tem links de afiliado (Amazon e Mercado Livre): se você comprar por eles, recebemos uma comissão, sem custo extra.{caminho !== '/aviso-de-afiliado/' && <> <a href="/aviso-de-afiliado/">Saiba mais</a></>}</p>
     <header class="topo">
       {!ehInicio && <FaixaOfertasAmazon />}
       <div class="wrap">
