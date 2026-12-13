@@ -36,11 +36,11 @@ Este texto é sobre quanto tempo seguido o bebê pode ficar na concha. Se a sua 
 
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
   <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0D9KRX63N?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Pebble 360 Pro² na Amazon</a>
-  <a class="btn btn-ml" href="https://meli.la/1oraAXM" target="_blank" rel="sponsored nofollow noopener">Ver Pebble 360 Pro² no Mercado Livre</a>
+  <a class="btn btn-ml" href="https://meli.la/2LLkBPB" target="_blank" rel="sponsored nofollow noopener">Ver Pebble 360 Pro² no Mercado Livre</a>
 </div>
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
   <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0DTLLV6MX?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Citi² com base na Amazon</a>
-  <a class="btn btn-ml" href="https://meli.la/33NbLxv" target="_blank" rel="sponsored nofollow noopener">Ver Citi² com base no Mercado Livre</a>
+  <a class="btn btn-ml" href="https://meli.la/1bsviHW" target="_blank" rel="sponsored nofollow noopener">Ver Citi² com base no Mercado Livre</a>
 </div>
 
 ## De onde vem a regra das 2 horas
@@ -104,10 +104,10 @@ Na regra das 2 horas, o que mais ajuda é um bebê conforto que reclina mais e u
 
 | Modelo | Reclinação | Base | Para quem | Comprar |
 |---|---|---|---|---|
-| Maxi-Cosi Pebble 360 Pro² | Totalmente reclinável, também no carrinho | ISOFIX com perna, gira 360° | Viagem longa e uso diário | <a href="https://www.amazon.com.br/dp/B0D9KRX63N?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Amazon</a> · <a href="https://meli.la/1oraAXM" target="_blank" rel="sponsored nofollow noopener">Mercado Livre</a> |
-| Maxi-Cosi Citi² com base | Não reclina | Base no cinto | Rotina diária sem ISOFIX | <a href="https://www.amazon.com.br/dp/B0DTLLV6MX?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Amazon</a> · <a href="https://meli.la/33NbLxv" target="_blank" rel="sponsored nofollow noopener">Mercado Livre</a> |
-| Cosco Wizz | Casco não reclina | Sem base (versão básica) | Poucas saídas, orçamento curto | <a href="https://www.amazon.com.br/dp/B09WG3HDT7?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Amazon</a> · <a href="https://meli.la/1JPAr4F" target="_blank" rel="sponsored nofollow noopener">Mercado Livre</a> |
-| Galzerano Cocoon | Não reclina | Base vendida à parte | Começar barato | <a href="https://www.amazon.com.br/dp/B07H8NTWXQ?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Amazon</a> · <a href="https://meli.la/31rzcLT" target="_blank" rel="sponsored nofollow noopener">Mercado Livre</a> |
+| Maxi-Cosi Pebble 360 Pro² | Totalmente reclinável, também no carrinho | ISOFIX com perna, gira 360° | Viagem longa e uso diário | <a href="https://www.amazon.com.br/dp/B0D9KRX63N?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Amazon</a> · <a href="https://meli.la/2LLkBPB" target="_blank" rel="sponsored nofollow noopener">Mercado Livre</a> |
+| Maxi-Cosi Citi² com base | Não reclina | Base no cinto | Rotina diária sem ISOFIX | <a href="https://www.amazon.com.br/dp/B0DTLLV6MX?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Amazon</a> · <a href="https://meli.la/1bsviHW" target="_blank" rel="sponsored nofollow noopener">Mercado Livre</a> |
+| Cosco Wizz | Casco não reclina | Sem base (versão básica) | Poucas saídas, orçamento curto | <a href="https://www.amazon.com.br/dp/B09WG3HDT7?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Amazon</a> · <a href="https://meli.la/29gfxeC" target="_blank" rel="sponsored nofollow noopener">Mercado Livre</a> |
+| Galzerano Cocoon | Não reclina | Base vendida à parte | Começar barato | <a href="https://www.amazon.com.br/dp/B07H8NTWXQ?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Amazon</a> · <a href="https://meli.la/2fTANbU" target="_blank" rel="sponsored nofollow noopener">Mercado Livre</a> |
 | Travel system Anna³ Trio | Carrinho vira moisés (bebê deitado nas paradas) | Base no cinto | Quem viaja e passeia muito | <a href="https://www.amazon.com.br/dp/B0BKFSZT8G?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Amazon</a> · <a href="https://meli.la/26BbxaK" target="_blank" rel="sponsored nofollow noopener">Mercado Livre</a> |
 
 Nas paradas, tirar o bebê da concha e deixá-lo deitado é o que conta. Se você ainda vai comprar o carrinho, veja o comparativo [Anna³ Trio vs Magnific Trio](/comparativos/maxi-cosi-anna3-trio-vs-safety-1st-magnific-trio/).
@@ -122,7 +122,7 @@ Nas paradas, tirar o bebê da concha e deixá-lo deitado é o que conta. Se voc�
 
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
   <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0D9KRX63N?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Pebble 360 Pro² na Amazon</a>
-  <a class="btn btn-ml" href="https://meli.la/1oraAXM" target="_blank" rel="sponsored nofollow noopener">Ver Pebble 360 Pro² no Mercado Livre</a>
+  <a class="btn btn-ml" href="https://meli.la/2LLkBPB" target="_blank" rel="sponsored nofollow noopener">Ver Pebble 360 Pro² no Mercado Livre</a>
 </div>
 
 > **Aviso de afiliado:** os botões da Amazon e do Mercado Livre são links de afiliado. Se você comprar por eles, o site pode receber uma comissão, sem custo extra para você. Como Associado da Amazon, recebemos por compras qualificadas. [Entenda](/aviso-de-afiliado/).

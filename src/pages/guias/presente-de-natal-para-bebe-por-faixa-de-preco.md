@@ -87,7 +87,7 @@ Aqui estão os presentes para orçamento mais curto, sem abrir mão do registro 
 
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
   <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B09WG3HDT7?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Cosco Wizz na Amazon</a>
-  <a class="btn btn-ml" href="https://meli.la/1JPAr4F" target="_blank" rel="sponsored nofollow noopener">Ver Cosco Wizz no Mercado Livre</a>
+  <a class="btn btn-ml" href="https://meli.la/29gfxeC" target="_blank" rel="sponsored nofollow noopener">Ver Cosco Wizz no Mercado Livre</a>
 </div>
 
 Bebê conforto de 0 a 13 kg, instalado de costas com o cinto de 3 pontos do carro, com certificação NBR 14400 e registro no Inmetro. É leve (2,5 kg segundo o fabricante) e tem alça com 4 posições para carregar, balançar ou apoiar no chão. Encaixa em carrinhos Cosco compatíveis: confira a compatibilidade antes de comprar.
@@ -98,7 +98,7 @@ Bebê conforto de 0 a 13 kg, instalado de costas com o cinto de 3 pontos do carr
 
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
   <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0CHX2SJ66?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Burigotto Protege Fix na Amazon</a>
-  <a class="btn btn-ml" href="https://meli.la/1s9uR1k" target="_blank" rel="sponsored nofollow noopener">Ver Burigotto Protege Fix no Mercado Livre</a>
+  <a class="btn btn-ml" href="https://meli.la/1L524ht" target="_blank" rel="sponsored nofollow noopener">Ver Burigotto Protege Fix no Mercado Livre</a>
 </div>
 
 Assento de elevação com encosto para crianças de 15 a 36 kg, com ganchos ISOFIX que mantêm a cadeira firme mesmo vazia. O encosto sai e ele vira booster. Tem registro no Inmetro (nº 010883/2022 segundo o anúncio).
@@ -122,7 +122,7 @@ A câmera fala direto com um monitor colorido de 2,4 polegadas, sem aplicativo e
 
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
   <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B08YMXTLX2?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Cosco Progress na Amazon</a>
-  <a class="btn btn-ml" href="https://meli.la/1hjt9v6" target="_blank" rel="sponsored nofollow noopener">Ver Cosco Progress no Mercado Livre</a>
+  <a class="btn btn-ml" href="https://meli.la/1v9az7G" target="_blank" rel="sponsored nofollow noopener">Ver Cosco Progress no Mercado Livre</a>
 </div>
 
 Cadeirinha de 0 a 36 kg (grupos 0+, 1, 2 e 3) com registro no Inmetro, 5,8 kg e apoio de cabeça com 9 alturas que regula junto com o cinto de 5 pontos. A capa e as almofadas são removíveis e laváveis. Tem mais de 12 mil avaliações no Mercado Livre.
@@ -144,7 +144,7 @@ Câmera HD com pan, tilt e zoom pelo aplicativo Maxi-Cosi Connected Home, visão
 
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
   <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B07M7WXK9S?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Chicco GoFit Plus na Amazon</a>
-  <a class="btn btn-ml" href="https://meli.la/2t5zbrd" target="_blank" rel="sponsored nofollow noopener">Ver Chicco GoFit Plus no Mercado Livre</a>
+  <a class="btn btn-ml" href="https://meli.la/2W28wxx" target="_blank" rel="sponsored nofollow noopener">Ver Chicco GoFit Plus no Mercado Livre</a>
 </div>
 
 Booster sem encosto, com 3 kg, alça de transporte e conectores LATCH nas âncoras ISOFIX que firmam o assento quando ninguém está sentado. Tem espuma dupla, porta-copos removível e registro no Inmetro (nº 008878/2022).
@@ -168,7 +168,7 @@ Travel system com carrinho de assento reversível e encosto totalmente reclináv
 
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
   <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0F14PVC4W?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Fisher-Price ShieldPro 360 na Amazon</a>
-  <a class="btn btn-ml" href="https://meli.la/1qRsrG5" target="_blank" rel="sponsored nofollow noopener">Ver Fisher-Price ShieldPro 360 no Mercado Livre</a>
+  <a class="btn btn-ml" href="https://meli.la/1aARMgG" target="_blank" rel="sponsored nofollow noopener">Ver Fisher-Price ShieldPro 360 no Mercado Livre</a>
 </div>
 
 Giratória i-Size com ISOFIX e top tether, indicada de 40 a 150 cm (até 36 kg), com giro de 360° mesmo instalada e teste de impacto lateral da norma R129. Segundo o review da equipe, é uma das giratórias i-Size mais acessíveis que avaliamos.
@@ -190,7 +190,7 @@ Imagem 2K no aplicativo, monitor de 5 polegadas que funciona sem Wi-Fi, câmera 
 
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
   <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B09SP9WPPC?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Safety 1st i-NXT 360 na Amazon</a>
-  <a class="btn btn-ml" href="https://meli.la/13ZosGN" target="_blank" rel="sponsored nofollow noopener">Ver Safety 1st i-NXT 360 no Mercado Livre</a>
+  <a class="btn btn-ml" href="https://meli.la/1Kzhv1a" target="_blank" rel="sponsored nofollow noopener">Ver Safety 1st i-NXT 360 no Mercado Livre</a>
 </div>
 
 Giratória de 0 a 36 kg (40 a 150 cm) que gira 360° com a cadeira instalada, tem 5 reclinações ajustáveis e homologação i-Size e NBR 14400:2020. É a de maior nota entre as 17 cadeirinhas que a equipe analisou e comparou.
@@ -203,7 +203,7 @@ Giratória de 0 a 36 kg (40 a 150 cm) que gira 360° com a cadeira instalada, te
 
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
   <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B09SNNKFVQ?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Maxi-Cosi Spinel 360 na Amazon</a>
-  <a class="btn btn-ml" href="https://meli.la/2dokpxk" target="_blank" rel="sponsored nofollow noopener">Ver Maxi-Cosi Spinel 360 no Mercado Livre</a>
+  <a class="btn btn-ml" href="https://meli.la/1Kya1gz" target="_blank" rel="sponsored nofollow noopener">Ver Maxi-Cosi Spinel 360 no Mercado Livre</a>
 </div>
 
 Giratória de 0 a 36 kg que mantém a criança de costas até 18 kg, tem perna de apoio no assoalho e garantia de 5 anos com registro no site da marca. Instala com ISOFIX e pesa 14 kg segundo o fabricante.
@@ -225,7 +225,7 @@ Carrinho com assento que vira moisés, suspensão nas quatro rodas, cesto grande
 
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
   <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0D9KRX63N?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Maxi-Cosi Pebble 360 Pro² na Amazon</a>
-  <a class="btn btn-ml" href="https://meli.la/1oraAXM" target="_blank" rel="sponsored nofollow noopener">Ver Maxi-Cosi Pebble 360 Pro² no Mercado Livre</a>
+  <a class="btn btn-ml" href="https://meli.la/2LLkBPB" target="_blank" rel="sponsored nofollow noopener">Ver Maxi-Cosi Pebble 360 Pro² no Mercado Livre</a>
 </div>
 
 Bebê conforto i-Size com base FamilyFix 360 Pro, que gira 360° e desliza na direção dos pais, com ISOFIX, perna de apoio e posição totalmente reclinada. Serve de 40 a 87 cm (cerca de 15 meses) e aceita prematuros a partir de 40 cm.
@@ -234,12 +234,12 @@ Bebê conforto i-Size com base FamilyFix 360 Pro, que gira 360° e desliza na di
 
 ## O que a gente daria de presente em cada situação
 
-- **Bebê chegando, orçamento curto:** <a href="https://www.amazon.com.br/dp/B09WG3HDT7?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Cosco Wizz na Amazon</a> ou <a href="https://meli.la/1JPAr4F" target="_blank" rel="sponsored nofollow noopener">no Mercado Livre</a>.
-- **Uma cadeirinha para todas as fases, sem ISOFIX:** <a href="https://www.amazon.com.br/dp/B08YMXTLX2?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Cosco Progress na Amazon</a> ou <a href="https://meli.la/1hjt9v6" target="_blank" rel="sponsored nofollow noopener">no Mercado Livre</a>.
-- **Giratória para o carro com ISOFIX:** <a href="https://www.amazon.com.br/dp/B09SP9WPPC?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Safety 1st i-NXT 360 na Amazon</a> ou <a href="https://meli.la/13ZosGN" target="_blank" rel="sponsored nofollow noopener">no Mercado Livre</a> ou, para gastar menos, <a href="https://www.amazon.com.br/dp/B0F14PVC4W?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Fisher-Price ShieldPro 360 na Amazon</a> ou <a href="https://meli.la/1qRsrG5" target="_blank" rel="sponsored nofollow noopener">no Mercado Livre</a>.
+- **Bebê chegando, orçamento curto:** <a href="https://www.amazon.com.br/dp/B09WG3HDT7?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Cosco Wizz na Amazon</a> ou <a href="https://meli.la/29gfxeC" target="_blank" rel="sponsored nofollow noopener">no Mercado Livre</a>.
+- **Uma cadeirinha para todas as fases, sem ISOFIX:** <a href="https://www.amazon.com.br/dp/B08YMXTLX2?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Cosco Progress na Amazon</a> ou <a href="https://meli.la/1v9az7G" target="_blank" rel="sponsored nofollow noopener">no Mercado Livre</a>.
+- **Giratória para o carro com ISOFIX:** <a href="https://www.amazon.com.br/dp/B09SP9WPPC?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Safety 1st i-NXT 360 na Amazon</a> ou <a href="https://meli.la/1Kzhv1a" target="_blank" rel="sponsored nofollow noopener">no Mercado Livre</a> ou, para gastar menos, <a href="https://www.amazon.com.br/dp/B0F14PVC4W?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Fisher-Price ShieldPro 360 na Amazon</a> ou <a href="https://meli.la/1aARMgG" target="_blank" rel="sponsored nofollow noopener">no Mercado Livre</a>.
 - **Vaquinha da família para o passeio:** <a href="https://www.amazon.com.br/dp/B0CRZ8FZBP?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Safety 1st Magnific Trio na Amazon</a> ou <a href="https://meli.la/1Lp28jK" target="_blank" rel="sponsored nofollow noopener">no Mercado Livre</a>, ou <a href="https://www.amazon.com.br/dp/B0BKFSZT8G?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Maxi-Cosi Anna³ Trio na Amazon</a> ou <a href="https://meli.la/26BbxaK" target="_blank" rel="sponsored nofollow noopener">no Mercado Livre</a> para quem quer moisés.
 - **Noites mais tranquilas:** <a href="https://www.amazon.com.br/dp/B0DFMXNW7G?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Maxi-Cosi See Pro na Amazon</a> ou <a href="https://meli.la/2ACpTgE" target="_blank" rel="sponsored nofollow noopener">no Mercado Livre</a> para o mais completo, <a href="https://www.amazon.com.br/dp/B09W51HNXJ?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Maxi-Cosi See na Amazon</a> ou <a href="https://meli.la/1wTLMFj" target="_blank" rel="sponsored nofollow noopener">no Mercado Livre</a> para giro remoto por menos e <a href="https://www.amazon.com.br/dp/B0BSC8B2ZP?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Motorola VM482 na Amazon</a> ou <a href="https://meli.la/2fPgdnw" target="_blank" rel="sponsored nofollow noopener">no Mercado Livre</a> para os avós.
-- **Criança de 4 a 7 anos:** <a href="https://www.amazon.com.br/dp/B0CHX2SJ66?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Burigotto Protege Fix na Amazon</a> ou <a href="https://meli.la/1s9uR1k" target="_blank" rel="sponsored nofollow noopener">no Mercado Livre</a>.
+- **Criança de 4 a 7 anos:** <a href="https://www.amazon.com.br/dp/B0CHX2SJ66?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Burigotto Protege Fix na Amazon</a> ou <a href="https://meli.la/1L524ht" target="_blank" rel="sponsored nofollow noopener">no Mercado Livre</a>.
 
 ## Vai viajar no fim de ano com o bebê?
 

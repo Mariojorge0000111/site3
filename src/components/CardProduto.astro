@@ -29,7 +29,7 @@ const { p, posicao, selo, texto } = Astro.props;
       <p class="produto-resumo">{texto ?? p.resumo}</p>
       <div class="produto-acoes">
         {p.amazonUrl && <BotaoAmazon href={p.amazonUrl} />}
-        <BotaoML href={p.mlUrl} />
+        {p.mlUrl && <BotaoML href={p.mlUrl} />}
         <a class="btn btn-linha" href={urlReview(p.slug)}>Ler review completo</a>
       </div>
       <p class="preco-ref">Confira o valor atualizado na Amazon e no Mercado Livre. Links de afiliado.</p>

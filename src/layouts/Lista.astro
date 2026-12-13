@@ -93,7 +93,7 @@ const schema = [
             <p>{i.p.faixa}, nota {i.p.nota.toFixed(1).replace('.', ',')}</p>
           </div>
           {i.p.amazonUrl && <BotaoAmazon href={i.p.amazonUrl} texto="Amazon" bloco />}
-          <BotaoML href={i.p.mlUrl} texto={i.p.amazonUrl ? 'Mercado Livre' : 'Ver preço'} bloco />
+          {i.p.mlUrl && <BotaoML href={i.p.mlUrl} texto={i.p.amazonUrl ? 'Mercado Livre' : 'Ver preço'} bloco />}
         </div>
       ))}
     </div>

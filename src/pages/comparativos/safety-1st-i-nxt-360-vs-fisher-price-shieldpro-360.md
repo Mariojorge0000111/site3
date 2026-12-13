@@ -22,9 +22,11 @@ faq:
 
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
   <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B09SP9WPPC?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Safety 1st i-NXT 360 na Amazon</a>
+  <a class="btn btn-ml" href="https://meli.la/1Kzhv1a" target="_blank" rel="sponsored nofollow noopener">Ver Safety 1st i-NXT 360 no Mercado Livre</a>
 </div>
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
   <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0F14PVC4W?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Fisher-Price ShieldPro 360 na Amazon</a>
+  <a class="btn btn-ml" href="https://meli.la/1aARMgG" target="_blank" rel="sponsored nofollow noopener">Ver Fisher-Price ShieldPro 360 no Mercado Livre</a>
 </div>
 
 > **Resposta rápida:** no papel, as duas são quase a mesma cadeira: giratórias i-Size de 40 a 150 cm, com ISOFIX e top tether e cerca de 11 kg. A diferença está no conforto da fase de costas e na informação disponível. A i-NXT tem 5 reclinações ajustáveis sem desinstalar e números claros; a ShieldPro tem 1 reclinação de costas e custa menos.
@@ -111,9 +113,11 @@ As duas estão na lista de [melhor cadeirinha giratória 360](/melhor-cadeirinha
 
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
   <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B09SP9WPPC?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Safety 1st i-NXT 360 na Amazon</a>
+  <a class="btn btn-ml" href="https://meli.la/1Kzhv1a" target="_blank" rel="sponsored nofollow noopener">Ver Safety 1st i-NXT 360 no Mercado Livre</a>
 </div>
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
   <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0F14PVC4W?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Fisher-Price ShieldPro 360 na Amazon</a>
+  <a class="btn btn-ml" href="https://meli.la/1aARMgG" target="_blank" rel="sponsored nofollow noopener">Ver Fisher-Price ShieldPro 360 no Mercado Livre</a>
 </div>
 
 ## Fontes
