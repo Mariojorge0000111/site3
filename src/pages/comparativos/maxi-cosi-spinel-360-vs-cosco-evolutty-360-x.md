@@ -22,9 +22,11 @@ faq:
 
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
   <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B09SNNKFVQ?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Maxi-Cosi Spinel 360 na Amazon</a>
+  <a class="btn btn-ml" href="https://meli.la/1Kya1gz" target="_blank" rel="sponsored nofollow noopener">Ver Maxi-Cosi Spinel 360 no Mercado Livre</a>
 </div>
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
   <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0GVTDW6SP?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Cosco Evolutty 360 X na Amazon</a>
+  <a class="btn btn-ml" href="https://meli.la/2YDJHfs" target="_blank" rel="sponsored nofollow noopener">Ver Cosco Evolutty 360 X no Mercado Livre</a>
 </div>
 
 > **Resposta rápida:** as duas resolvem o mesmo problema, giro mais costas até 18 kg, e a diferença está em como seguram a cadeira contra a rotação. A Spinel usa perna de apoio e pede assoalho firme; a Evolutty usa top tether e pede a argola no carro. Confira qual dos dois o seu carro tem antes de olhar preço.
@@ -120,9 +122,11 @@ As duas estão na lista de [melhor cadeirinha giratória 360](/melhor-cadeirinha
 
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
   <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B09SNNKFVQ?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Maxi-Cosi Spinel 360 na Amazon</a>
+  <a class="btn btn-ml" href="https://meli.la/1Kya1gz" target="_blank" rel="sponsored nofollow noopener">Ver Maxi-Cosi Spinel 360 no Mercado Livre</a>
 </div>
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
   <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0GVTDW6SP?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Cosco Evolutty 360 X na Amazon</a>
+  <a class="btn btn-ml" href="https://meli.la/2YDJHfs" target="_blank" rel="sponsored nofollow noopener">Ver Cosco Evolutty 360 X no Mercado Livre</a>
 </div>
 
 ## Fontes

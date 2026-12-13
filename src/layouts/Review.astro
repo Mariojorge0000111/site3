@@ -130,7 +130,7 @@ const schema = [
           <Nota valor={p.nota} pequena />
         </div>
         {p.amazonUrl && <BotaoAmazon href={p.amazonUrl} bloco />}
-        <BotaoML href={p.mlUrl} bloco />
+        {p.mlUrl && <BotaoML href={p.mlUrl} bloco />}
         <p class="preco-ref">Confira o valor atualizado no anúncio. Links de afiliado.</p>
       </div>
     </aside>
@@ -169,6 +169,6 @@ const schema = [
   <div class="cta-fixo">
     <span>{p.nome}</span>
     {p.amazonUrl && <BotaoAmazon href={p.amazonUrl} texto="Ver na Amazon" />}
-    <BotaoML href={p.mlUrl} texto={p.amazonUrl ? 'Mercado Livre' : 'Ver preço'} />
+    {p.mlUrl && <BotaoML href={p.mlUrl} texto={p.amazonUrl ? 'Mercado Livre' : 'Ver preço'} />}
   </div>
 </Base>

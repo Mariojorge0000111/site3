@@ -93,7 +93,7 @@ const schema = [
               <Nota valor={p.nota} pequena />
             </div>
             {p.amazonUrl && <BotaoAmazon href={p.amazonUrl} texto="Amazon" bloco />}
-            <BotaoML href={p.mlUrl} texto={p.amazonUrl ? 'Mercado Livre' : 'Ver preço'} bloco />
+            {p.mlUrl && <BotaoML href={p.mlUrl} texto={p.amazonUrl ? 'Mercado Livre' : 'Ver preço'} bloco />}
           </div>
         ))}
       </div>

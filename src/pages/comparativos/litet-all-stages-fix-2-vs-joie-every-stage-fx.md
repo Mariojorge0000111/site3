@@ -22,9 +22,11 @@ faq:
 
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
   <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0BXMCSK8J?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Litet All Stages Fix 2.0 na Amazon</a>
+  <a class="btn btn-ml" href="https://meli.la/1osHvzj" target="_blank" rel="sponsored nofollow noopener">Ver Litet All Stages Fix 2.0 no Mercado Livre</a>
 </div>
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
   <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B086LZZWC3?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Joie Every Stage FX na Amazon</a>
+  <a class="btn btn-ml" href="https://meli.la/2r8gsi4" target="_blank" rel="sponsored nofollow noopener">Ver Joie Every Stage FX no Mercado Livre</a>
 </div>
 
 > **Resposta rápida:** as duas são multigrupo de 0 a 36 kg sem giro, com a mesma norma R44/04. A Litet resolve a instalação: ISOFIX de costas e de frente, com top tether, por menos da faixa intermediária. A Joie resolve o tempo de costas: até 18 kg, presa com o cinto, mas pesa 14 kg e custa mais. Decida o que importa mais para você: encaixe desde o nascimento ou virar para frente mais tarde.
@@ -122,9 +124,11 @@ As duas estão no ranking de [melhor cadeirinha para carro](/melhor-cadeirinha-p
 
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
   <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0BXMCSK8J?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Litet All Stages Fix 2.0 na Amazon</a>
+  <a class="btn btn-ml" href="https://meli.la/1osHvzj" target="_blank" rel="sponsored nofollow noopener">Ver Litet All Stages Fix 2.0 no Mercado Livre</a>
 </div>
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
   <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B086LZZWC3?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Joie Every Stage FX na Amazon</a>
+  <a class="btn btn-ml" href="https://meli.la/2r8gsi4" target="_blank" rel="sponsored nofollow noopener">Ver Joie Every Stage FX no Mercado Livre</a>
 </div>
 
 ## Fontes

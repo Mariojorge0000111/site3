@@ -34,11 +34,11 @@ Cadeirinha usada pode, sim, valer a pena. Mas só passa no filtro se cumprir qua
 
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
   <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0BXMCSK8J?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver [Litet All Stages Fix 2.0](/reviews/litet-all-stages-fix-2/) na Amazon</a>
-  <a class="btn btn-ml" href="https://meli.la/16V1M87" target="_blank" rel="sponsored nofollow noopener">Ver Litet All Stages Fix 2.0 no Mercado Livre</a>
+  <a class="btn btn-ml" href="https://meli.la/1osHvzj" target="_blank" rel="sponsored nofollow noopener">Ver Litet All Stages Fix 2.0 no Mercado Livre</a>
 </div>
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
   <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B09BDZZV23?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver [Safety 1st Multifix](/reviews/safety-1st-multifix/) na Amazon</a>
-  <a class="btn btn-ml" href="https://meli.la/28uEjYN" target="_blank" rel="sponsored nofollow noopener">Ver Safety 1st Multifix no Mercado Livre</a>
+  <a class="btn btn-ml" href="https://meli.la/2kpeTLC" target="_blank" rel="sponsored nofollow noopener">Ver Safety 1st Multifix no Mercado Livre</a>
 </div>
 
 > **Resposta rápida:** procure a data de fabricação na etiqueta e o prazo no manual. Se não achar o prazo, ligue para o atendimento da marca antes de decidir: sem prazo confirmado, a gente não usaria. Uma cadeira usada só vale a pena se tiver registro no Inmetro, estiver em perfeito estado, estiver dentro do prazo e nunca tiver passado por batida moderada ou grave.
@@ -100,10 +100,10 @@ Dados dos fabricantes e anúncios, conferidos em out–nov/2026. Preços mudam.
 
 | Modelo | Faixa | Fixação | Para quem | Comprar |
 |---|---|---|---|---|
-| Litet All Stages Fix 2.0 | 0 a 36 kg | ISOFIX + top tether | Uma cadeira do nascimento aos 10 anos | <a href="https://www.amazon.com.br/dp/B0BXMCSK8J?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Amazon</a> · <a href="https://meli.la/16V1M87" target="_blank" rel="sponsored nofollow noopener">Mercado Livre</a> |
-| Safety 1st Multifix | 9 a 36 kg | ISOFIX ou cinto | Saiu do bebê conforto | <a href="https://www.amazon.com.br/dp/B09BDZZV23?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Amazon</a> · <a href="https://meli.la/28uEjYN" target="_blank" rel="sponsored nofollow noopener">Mercado Livre</a> |
-| [Cosco Evolutty 360 X](/reviews/cosco-evolutty-360-x/) | 0 a 36 kg | ISOFIX, giratória | Quer giro 360° | <a href="https://www.amazon.com.br/dp/B0GVTDW6SP?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Amazon</a> · <a href="https://meli.la/2Q3TJy8" target="_blank" rel="sponsored nofollow noopener">Mercado Livre</a> |
-| Cosco Wizz | 0 a 13 kg | Cinto do carro | Bebê conforto barato | <a href="https://www.amazon.com.br/dp/B09WG3HDT7?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Amazon</a> · <a href="https://meli.la/1JPAr4F" target="_blank" rel="sponsored nofollow noopener">Mercado Livre</a> |
+| Litet All Stages Fix 2.0 | 0 a 36 kg | ISOFIX + top tether | Uma cadeira do nascimento aos 10 anos | <a href="https://www.amazon.com.br/dp/B0BXMCSK8J?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Amazon</a> · <a href="https://meli.la/1osHvzj" target="_blank" rel="sponsored nofollow noopener">Mercado Livre</a> |
+| Safety 1st Multifix | 9 a 36 kg | ISOFIX ou cinto | Saiu do bebê conforto | <a href="https://www.amazon.com.br/dp/B09BDZZV23?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Amazon</a> · <a href="https://meli.la/2kpeTLC" target="_blank" rel="sponsored nofollow noopener">Mercado Livre</a> |
+| [Cosco Evolutty 360 X](/reviews/cosco-evolutty-360-x/) | 0 a 36 kg | ISOFIX, giratória | Quer giro 360° | <a href="https://www.amazon.com.br/dp/B0GVTDW6SP?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Amazon</a> · <a href="https://meli.la/2YDJHfs" target="_blank" rel="sponsored nofollow noopener">Mercado Livre</a> |
+| Cosco Wizz | 0 a 13 kg | Cinto do carro | Bebê conforto barato | <a href="https://www.amazon.com.br/dp/B09WG3HDT7?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Amazon</a> · <a href="https://meli.la/29gfxeC" target="_blank" rel="sponsored nofollow noopener">Mercado Livre</a> |
 
 Comparou e ainda está em dúvida? O [comparador de cadeirinhas](/comparador/) cruza peso, ISOFIX e preço.
 
@@ -174,7 +174,7 @@ Parece exagero, mas uma cadeira inteira deixada na calçada pode ser recolhida e
 
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
   <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0BXMCSK8J?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Litet All Stages Fix 2.0 na Amazon</a>
-  <a class="btn btn-ml" href="https://meli.la/16V1M87" target="_blank" rel="sponsored nofollow noopener">Ver Litet All Stages Fix 2.0 no Mercado Livre</a>
+  <a class="btn btn-ml" href="https://meli.la/1osHvzj" target="_blank" rel="sponsored nofollow noopener">Ver Litet All Stages Fix 2.0 no Mercado Livre</a>
 </div>
 
 > **Aviso de afiliado:** os botões da Amazon e do Mercado Livre são links de afiliado. Se você comprar por eles, o site pode receber uma comissão, sem custo extra para você. Como Associado da Amazon, recebemos por compras qualificadas. [Entenda](/aviso-de-afiliado/).

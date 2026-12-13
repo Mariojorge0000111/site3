@@ -22,9 +22,11 @@ faq:
 
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
   <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B09BDZZV23?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Safety 1st Multifix na Amazon</a>
+  <a class="btn btn-ml" href="https://meli.la/2kpeTLC" target="_blank" rel="sponsored nofollow noopener">Ver Safety 1st Multifix no Mercado Livre</a>
 </div>
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
   <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B08YMXTLX2?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Cosco Progress na Amazon</a>
+  <a class="btn btn-ml" href="https://meli.la/1v9az7G" target="_blank" rel="sponsored nofollow noopener">Ver Cosco Progress no Mercado Livre</a>
 </div>
 
 > **Resposta rápida:** na fase de costas, até 13 kg, as duas são praticamente a mesma cadeira: ambas vão presas pelo cinto do carro e nenhuma gira. A diferença só aparece depois, de frente, onde a Multifix trava no ISOFIX, e no peso, que é quase o dobro na Multifix. Então pergunte duas coisas: o carro tem ISOFIX e a cadeira vai sair dele?
@@ -131,9 +133,11 @@ Qualquer que seja a escolha, confira o selo e o registro do Inmetro na etiqueta,
 
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
   <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B09BDZZV23?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Safety 1st Multifix na Amazon</a>
+  <a class="btn btn-ml" href="https://meli.la/2kpeTLC" target="_blank" rel="sponsored nofollow noopener">Ver Safety 1st Multifix no Mercado Livre</a>
 </div>
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
   <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B08YMXTLX2?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Cosco Progress na Amazon</a>
+  <a class="btn btn-ml" href="https://meli.la/1v9az7G" target="_blank" rel="sponsored nofollow noopener">Ver Cosco Progress no Mercado Livre</a>
 </div>
 
 ## Fontes
