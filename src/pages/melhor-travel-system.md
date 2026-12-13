@@ -44,13 +44,13 @@ Nossa equipe analisou e comparou as fichas oficiais da Maxi-Cosi, da Safety 1st 
 
 ## Os 5 travel systems lado a lado
 
-| | Base do carro | Recém-nascido no carrinho | Cesto | Bebê conforto | Nota na Amazon |
-|---|---|---|---|---|---|
-| [Maxi-Cosi Anna³ Trio](#anna3-trio) | Cinto de 3 pontos | Assento vira moisés | Até 10 kg (Maxi-Cosi) | Citi, 0 a 13 kg | 4,7 (390 avaliações) |
-| [Maxi-Cosi Eva³ Trio](#eva3-trio) | Cinto de 3 pontos | Assento reclinável, 3 posições | Até 5 kg | Citi², 3,1 kg | 4,8 (314) |
-| [Safety 1st Mobi 4Safe Trio Isofix](#mobi-4safe-trio) | **ISOFIX** | Assento reversível com função moisés | Até 5 kg | 4Safe, 0 a 13 kg | Modelo recente, poucas avaliações |
-| [Safety 1st Magnific Trio](#magnific-trio) | Cinto de 3 pontos | Encosto totalmente reclinável | Até 3 kg | 4Safe, 0 a 13 kg | 4,6 (210) |
-| [Cosco Kids Reverse Trio](#reverse-trio) | Cinto de 3 pontos | Inclinação tipo berço | Até 3 kg | Wizz, 2,5 kg | 4,6 (114) |
+| | Base do carro | Recém-nascido no carrinho | Cesto | Bebê conforto |
+|---|---|---|---|---|
+| [Maxi-Cosi Anna³ Trio](#anna3-trio) | Cinto de 3 pontos | Assento vira moisés | Até 10 kg (Maxi-Cosi) | Citi, 0 a 13 kg |
+| [Maxi-Cosi Eva³ Trio](#eva3-trio) | Cinto de 3 pontos | Assento reclinável, 3 posições | Até 5 kg | Citi², 3,1 kg |
+| [Safety 1st Mobi 4Safe Trio Isofix](#mobi-4safe-trio) | **ISOFIX** | Assento reversível com função moisés | Até 5 kg | 4Safe, 0 a 13 kg |
+| [Safety 1st Magnific Trio](#magnific-trio) | Cinto de 3 pontos | Encosto totalmente reclinável | Até 3 kg | 4Safe, 0 a 13 kg |
+| [Cosco Kids Reverse Trio](#reverse-trio) | Cinto de 3 pontos | Inclinação tipo berço | Até 3 kg | Wizz, 2,5 kg |
 
 Em todos eles, o carrinho vai até 15 kg, segundo as fichas da Amazon, e o bebê conforto vai do nascimento aos 13 kg, sempre de costas para o movimento. Se você ainda está decidindo se o formato vale a pena, leia antes o texto [bebê conforto no carrinho (travel system)](/blog/bebe-conforto-no-carrinho-travel-system/), que explica como funciona o encaixe e o cuidado com o tempo na concha.
 
@@ -88,7 +88,7 @@ Quer saber mais do bebê conforto que vem no kit? Veja o review do [Maxi-Cosi Ci
 É o único kit da lista com base ISOFIX. A base fica presa no carro e solta o bebê conforto 4Safe com uma alavanca, o que evita passar o cinto do carro a cada saída. O carrinho tem três rodas (dianteira dupla e traseiras grandes), freio centralizado, assento reversível que vira moisés, capota com proteção UV50+ e cesto de até 5 kg.
 
 - **Pontos fortes:** base ISOFIX que fica instalada, moisés, cinto de 5 pontos com ajuste de altura.
-- **Pontos fracos:** o carrinho pesa 10,4 kg e é um modelo recente, com poucas avaliações na Amazon até agora.
+- **Pontos fracos:** o carrinho pesa 10,4 kg e é um modelo recente, ainda com pouco histórico de uso.
 - **Para quem é:** quem tem carro com ISOFIX e tira e coloca o bebê muitas vezes por dia. Confira no manual do carro se o banco tem os pontos ISOFIX e veja o guia [ISOFIX ou cinto](/guias/isofix-ou-cinto/).
 
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
@@ -99,7 +99,7 @@ Quer saber mais do bebê conforto que vem no kit? Veja o review do [Maxi-Cosi Ci
 
 O Magnific entrega o trio completo: carrinho, bebê conforto 4Safe e base presa no cinto de 3 pontos. O encosto reclina até deitar, o que resolve os primeiros meses sem moisés. Tem suspensão e rolamentos em todas as rodas, capota com proteção UV50+ e manopla com ajuste de altura.
 
-- **Pontos fortes:** kit completo gastando bem menos que os Maxi-Cosi, boa nota na Amazon.
+- **Pontos fortes:** kit completo gastando bem menos que os Maxi-Cosi.
 - **Pontos fracos:** cesto pequeno (até 3 kg) e sem moisés separado. Base sem ISOFIX.
 - **Para quem é:** quem usa o carrinho mais do carro para o passeio do que a pé.
 

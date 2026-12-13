@@ -20,6 +20,13 @@ faq:
     r: "Sim. Os dois seguem a NBR 14400. O anúncio do Citi² informa o registro nº 002992/2020; no Wizz, confira o número na etiqueta do casco."
 ---
 
+<div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
+  <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0DTLLV6MX?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Maxi-Cosi Citi² na Amazon</a>
+</div>
+<div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
+  <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B09WG3HDT7?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Cosco Wizz na Amazon</a>
+</div>
+
 > **Resposta rápida:** no dia da batida, os dois fazem o mesmo trabalho: levam o bebê de costas, seguem a mesma norma e dependem de um cinto do carro bem esticado. A diferença está na rotina. O Citi² vem com base: você instala uma vez e depois só encaixa. O Wizz mais barato não tem base: você passa o cinto a cada saída. Conte quantas vezes por semana o bebê entra no carro.
 
 O Maxi-Cosi Citi² e o Cosco Wizz são dois bebês conforto de 0 a 13 kg, para o primeiro ano, que instalam com o cinto do carro. Nenhum dos dois tem ISOFIX. O que separa um do outro é a base, o preço e o volume de avaliações de compradores.
@@ -101,3 +108,10 @@ O Citi² fica na faixa intermediária e o Wizz na de entrada. A diferença paga,
 - **Carro com ISOFIX e orçamento folgado:** nenhum dos dois. O [Maxi-Cosi Pebble 360 Pro²](/reviews/maxi-cosi-pebble-360-pro/) tem base ISOFIX com perna de apoio e é i-Size.
 
 Os quatro estão no ranking de [melhor bebê conforto](/melhor-bebe-conforto/). Qualquer que seja a escolha, confira o registro do Inmetro na etiqueta do casco e veja no manual do carro quais lugares do banco de trás têm cinto de 3 pontos.
+
+<div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
+  <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0DTLLV6MX?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Maxi-Cosi Citi² na Amazon</a>
+</div>
+<div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
+  <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B09WG3HDT7?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Cosco Wizz na Amazon</a>
+</div>

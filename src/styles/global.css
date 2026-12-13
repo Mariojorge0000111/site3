@@ -114,6 +114,8 @@ p { margin: 0 0 1em; }
   .faixa-amazon-seta { display: block; flex-shrink: 0; }
 }
 
+.aviso-topo { margin: 0; padding: 6px 16px; background: var(--papel); color: var(--suave); font-size: .78rem; line-height: 1.35; text-align: center; border-bottom: 1px solid var(--linha); }
+.aviso-topo a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .topo { position: sticky; top: 0; z-index: 40; background: rgba(255, 255, 255, .88); backdrop-filter: saturate(1.8) blur(14px); border-bottom: 1px solid var(--linha); }
 .topo .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 66px; }
 .logo { display: flex; align-items: center; gap: 10px; font-family: var(--display); font-weight: 750; color: var(--tinta); text-decoration: none; font-size: 1.18rem; letter-spacing: -.03em; white-space: nowrap; }

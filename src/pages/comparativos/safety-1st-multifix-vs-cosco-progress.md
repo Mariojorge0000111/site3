@@ -20,6 +20,13 @@ faq:
     r: "A Cosco Progress, que pesa 5,8 kg contra 10,3 kg da Multifix, segundo os fabricantes. Como ela usa só o cinto, também serve em qualquer carro com cinto de 3 pontos atrás."
 ---
 
+<div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
+  <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B09BDZZV23?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Safety 1st Multifix na Amazon</a>
+</div>
+<div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
+  <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B08YMXTLX2?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Cosco Progress na Amazon</a>
+</div>
+
 > **Resposta rápida:** na fase de costas, até 13 kg, as duas são praticamente a mesma cadeira: ambas vão presas pelo cinto do carro e nenhuma gira. A diferença só aparece depois, de frente, onde a Multifix trava no ISOFIX, e no peso, que é quase o dobro na Multifix. Então pergunte duas coisas: o carro tem ISOFIX e a cadeira vai sair dele?
 
 A Safety 1st Multifix e a Cosco Progress são as duas cadeirinhas de 0 a 36 kg que mais aparecem na busca de quem quer comprar uma cadeira só, do nascimento até cerca de 10 anos. As duas são multigrupo conversíveis, seguem a mesma norma brasileira e têm certificação do Inmetro. A diferença está em três pontos: como prendem no carro, quanto pesam e quanto custam.
@@ -121,6 +128,13 @@ A Multifix fica na faixa intermediária e a Progress na de entrada. A diferença
 Para os detalhes de cada uma, leia o review completo da [Safety 1st Multifix](/reviews/safety-1st-multifix/) e o review da [Cosco Progress](/reviews/cosco-progress/). Se ainda estiver em dúvida, coloque as duas lado a lado com outros modelos no nosso [comparador de cadeirinhas](/comparador/).
 
 Qualquer que seja a escolha, confira o selo e o registro do Inmetro na etiqueta, leia o manual do carro para saber onde ficam os pontos ISOFIX e lembre da regra da [lei da cadeirinha](/guias/lei-da-cadeirinha/): criança no banco traseiro até os 10 anos, salvo se já tiver 1,45 m.
+
+<div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
+  <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B09BDZZV23?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Safety 1st Multifix na Amazon</a>
+</div>
+<div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
+  <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B08YMXTLX2?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Cosco Progress na Amazon</a>
+</div>
 
 ## Fontes
 

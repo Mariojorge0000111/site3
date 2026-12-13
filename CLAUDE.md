@@ -33,7 +33,7 @@ Blog de afiliado do Mário Jorge: reviews ultra nichados de cadeirinhas de bebê
 - Blocos de assinatura do site: `> **Resposta rápida:**`, `## Na prática`, `## O que a gente faria`.
 - Sem travessão longo e sem clichês de IA. Não pode parecer cópia dos concorrentes.
 - Reviews justos: sempre com prós e contras. A equipe testou os modelos e confirma as especificações, mas os números da ficha são atribuídos ao fabricante.
-- Não inventar estatísticas, preços, depoimentos nem modelos de carro. Preço só como faixa de referência, com mês e ano.
+- Não inventar estatísticas, preços, depoimentos nem modelos de carro. Sem preço nem faixa de preço em reais nas páginas (política de afiliados): use só entrada, intermediária, premium ou mais alta. A multa de R$ 293,47 do CTB pode ficar.
 - Não atribuir recomendação à SBP. Podem ser citados AAP, NHTSA, Criança Segura e Abramet.
 
 ## SEO

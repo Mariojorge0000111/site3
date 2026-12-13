@@ -17,6 +17,7 @@ for f in alvo:
     if not t or not 30 <= len(t.group(1)) <= 60: prob.append(f'titulo {len(t.group(1)) if t else "ausente"}')
     if not d or not 130 <= len(d.group(1)) <= 155: prob.append(f'descricao {len(d.group(1)) if d else "ausente"}')
     if '—' in s or '–' in s: prob.append('travessao')
+    if re.search(r'R\$|\breais\b', s.replace('R$ 293,47', '')): prob.append('preco em reais (proibido)')
     for l in set(re.findall(r'\]\((/[^)\s]*)\)', s)):
         if not existe(l): prob.append(f'link quebrado {l}')
     ps = re.search(r'^produtos: \[(.*)\]$', fm, re.M)
