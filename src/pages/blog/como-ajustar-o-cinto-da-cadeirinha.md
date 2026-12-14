@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Post.astro
-titulo: "Como ajustar e afrouxar o cinto da cadeirinha: passo a passo"
-descricao: "Como ajustar o cinto de 5 pontos da cadeirinha: altura das alças, teste da pinça e como afrouxar ou apertar na fita de ajuste, sem deixar a criança solta."
+titulo: "Como ajustar o cinto da cadeirinha: afrouxar, regular e testar"
+descricao: "Como ajustar o cinto da cadeirinha e como afrouxar ou regular as alças: altura certa nos ombros, teste da pinça e o passo a passo na fita de ajuste."
 h1: "Como ajustar o cinto da cadeirinha: altura das alças, teste da pinça, como afrouxar e os erros que deixam a criança solta"
 intro: "O cinto de 5 pontos da cadeirinha está certo quando as alças saem na altura certa dos ombros, passam retas, sem torção, e ficam tão firmes que você não consegue beliscar o tecido na altura do peito. Isso leva dois minutos e vale ser conferido a cada viagem."
 categoria: "Instalação"
