@@ -1,8 +1,8 @@
 ---
 layout: ../../layouts/Review.astro
 produto: safety-1st-i-nxt-360
-titulo: "Safety 1st i-NXT 360 vale a pena? Review e comparação"
-descricao: "Review da Safety 1st i-NXT 360: exige ISOFIX e top tether, i-Size de 40 a 150 cm, defeitos e comparação com Spinel, Evolutty, ShieldPro e Kiddo."
+titulo: "Safety 1st i-NXT 360 vale a pena? Review 2026 e prós e contras"
+descricao: "Safety 1st i-NXT 360 vale a pena? Veja prós e contras, o que ela exige do carro (ISOFIX e top tether) e a comparação com Spinel, Evolutty e ShieldPro."
 h1: "Safety 1st i-NXT 360 vale a pena?"
 data: "2026-10-31"
 atualizado: "2026-12-07"
