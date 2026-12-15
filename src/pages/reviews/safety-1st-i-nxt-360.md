@@ -130,6 +130,8 @@ Para ver a i-NXT ao lado das outras da marca, o texto de [cadeirinha Safety 1st]
 
 Se a i-NXT aparecer em promoção, o texto de [cadeirinha na Black Friday](/blog/cadeirinha-black-friday/) ajuda a separar oferta de anúncio confuso.
 
+Quem está em dúvida entre a i-NXT e a Evolutty pode ir direto ao texto [i-NXT 360 ou Evolutty 360 X](/comparativos/safety-1st-i-nxt-360-vs-cosco-evolutty-360-x/).
+
 Quem compara com a ShieldPro pode ir direto ao texto [i-NXT 360 ou ShieldPro 360](/comparativos/safety-1st-i-nxt-360-vs-fisher-price-shieldpro-360/).
 
 A i-NXT lidera a nota geral. Onde ela fica na conta de cada família está em [cadeirinha custo-benefício](/blog/cadeirinha-custo-beneficio/).

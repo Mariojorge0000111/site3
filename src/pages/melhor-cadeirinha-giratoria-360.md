@@ -142,3 +142,5 @@ Se o bebê ainda nem nasceu e você pensa em começar com um casco leve antes da
 Entre as duas que ficam de costas até 18 kg, o comparativo [Spinel 360 ou Evolutty 360 X](/comparativos/maxi-cosi-spinel-360-vs-cosco-evolutty-360-x/) coloca perna de apoio de um lado e a faixa de entrada do outro.
 
 As duas i-Size giratórias da lista estão lado a lado em [i-NXT 360 ou ShieldPro 360](/comparativos/safety-1st-i-nxt-360-vs-fisher-price-shieldpro-360/).
+
+Se a dúvida é entre a i-Size com mais reclinações e a giratória que fica de costas até 18 kg, veja [i-NXT 360 ou Evolutty 360 X](/comparativos/safety-1st-i-nxt-360-vs-cosco-evolutty-360-x/).
