@@ -108,7 +108,7 @@ Isso não torna uma cadeira R44 com registro irregular. Ela é legal. A i-Size �
 
 Esta pergunta muda o ranking para muita família. A Progress pesa 5,8 kg. A Spinel 360 e a Joie Every Stage FX chegam a 14 kg. Tirar e recolocar uma cadeira de 14 kg toda sexta, para o fim de semana com os avós, cansa rápido e aumenta a chance de instalar com pressa.
 
-O giro também entra aqui. Ele não protege mais numa batida: serve para você virar o assento para a porta e acomodar a criança sem torcer o tronco. Em carro baixo ou para quem tem dor nas costas, ajuda muito. Mas giratórias são pesadas e largas, e em hatch pequeno podem empurrar o banco da frente. O artigo sobre [cadeirinha para carro pequeno](/blog/cadeirinha-para-carro-pequeno/) mostra o que medir.
+O giro também entra aqui. Ele não protege mais numa batida: serve para você virar o assento para a porta e acomodar a criança sem torcer o tronco. Em carro baixo ou para quem tem dor nas costas, ajuda muito. Mas giratórias são pesadas e largas, e em hatch pequeno podem empurrar o banco da frente. O artigo sobre [cadeirinha para carro pequeno](/blog/cadeirinha-para-carro-pequeno/) mostra o que medir. Entre as giratórias, se a dúvida é i-Size e mais reclinações ou mais tempo de costas, o comparativo [i-NXT 360 ou Evolutty 360 X](/comparativos/safety-1st-i-nxt-360-vs-cosco-evolutty-360-x/) ajuda a decidir.
 
 Sobre preço: a faixa que aparece nos cards é uma referência de outubro de 2026 e varia bastante. A Joie e a Cosco Evolutty são as que mais oscilam entre vendedores. Confira se o anúncio é do mesmo modelo da foto antes de fechar.
 

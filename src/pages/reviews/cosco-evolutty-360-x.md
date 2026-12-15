@@ -103,4 +103,4 @@ De costas, ela avança na direção do banco da frente. Em carros compactos, o p
 
 ## No mesmo assunto
 
-Para ver a Evolutty ao lado da Spinel, leia [Spinel 360 ou Evolutty 360 X](/comparativos/maxi-cosi-spinel-360-vs-cosco-evolutty-360-x/).
+Para ver a Evolutty ao lado da Spinel, leia [Spinel 360 ou Evolutty 360 X](/comparativos/maxi-cosi-spinel-360-vs-cosco-evolutty-360-x/). E para comparar com a i-NXT 360, a giratória i-Size, veja [i-NXT 360 ou Evolutty 360 X](/comparativos/safety-1st-i-nxt-360-vs-cosco-evolutty-360-x/).
