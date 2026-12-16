@@ -7,6 +7,12 @@ intro: "O **Maxi-Cosi Anna³ Trio** é o mais completo: assento que vira moisés
 data: "2026-12-10"
 atualizado: "2026-12-10"
 secao: { nome: "Guias", url: "/guias/" }
+video:
+  id: YMQY-W2--_8
+  titulo: "Melhor travel system 2026: qual vale a pena? 5 opções comparadas"
+  descricao: "Os 5 kits no vídeo: Maxi-Cosi Anna³ Trio, Maxi-Cosi Eva³ Trio, Safety 1st Mobi 4Safe Trio Isofix, Safety 1st Magnific Trio e Cosco Kids Reverse Trio."
+  publicado: "2026-12-16T12:00:00-03:00"
+  duracao: "PT5M50S"
 lista:
   - nome: "Maxi-Cosi Anna³ Trio"
     url: "/melhor-travel-system/#anna3-trio"
@@ -39,8 +45,6 @@ faq:
 > **Resposta rápida:** antes da marca, decida três coisas. A base: só o Mobi 4Safe Trio traz ISOFIX; os outros quatro prendem a base no cinto de 3 pontos do carro. Onde o recém-nascido vai deitado: moisés de verdade (Anna³, Mobi) ou encosto que reclina (Magnific, Reverse, Eva³). E o tamanho do carrinho dobrado: meça o porta-malas antes de comprar.
 
 Nossa equipe analisou e comparou as fichas oficiais da Maxi-Cosi, da Safety 1st e da Cosco, os anúncios da Amazon e do Mercado Livre e as avaliações de compradores. Os dados abaixo foram conferidos em 10/12/2026. O valor de cada kit muda toda semana, por isso deixamos o link com o valor atualizado.
-
-<!-- VIDEO: preencher o bloco video: no topo depois da publicação (ver link-artigo-video.md do projeto cadeirinha-1612-travelsystem) -->
 
 ## Os 5 travel systems lado a lado
 
