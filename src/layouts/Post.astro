@@ -19,6 +19,23 @@ const capa = imagemPost(urlRel);
 const capaAbs = new URL(capa, Astro.site).href;
 const citados = ((f.produtos ?? []) as string[]).map(produto);
 const relacionados = postsRelacionados({ tags: f.tags ?? [], excluir: urlRel, limite: 3 });
+const video = f.video && /^[A-Za-z0-9_-]{11}$/.test(f.video.id) ? f.video : null;
+const videoSchema = video
+  ? {
+      '@context': 'https://schema.org',
+      '@type': 'VideoObject',
+      name: video.titulo,
+      description: video.descricao,
+      thumbnailUrl: `https://i.ytimg.com/vi/${video.id}/hqdefault.jpg`,
+      uploadDate: video.publicado,
+      duration: video.duracao,
+      embedUrl: `https://www.youtube.com/embed/${video.id}`,
+      contentUrl: `https://www.youtube.com/watch?v=${video.id}`,
+      inLanguage: 'pt-BR',
+      publisher: { '@id': new URL('/#organizacao', `https://${SITE.dominio}/`).href },
+      mainEntityOfPage: url,
+    }
+  : null;
 const indice = (headings as { depth: number; slug: string; text: string }[]).filter((h) => h.depth === 2);
 
 const schema = [
@@ -77,6 +94,52 @@ const schema = [
         <summary style="cursor:pointer;font-weight:700;color:var(--tinta)">Neste artigo</summary>
         <ol style="margin-top:8px">{indice.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
       </details>
+    )}
+    {video && (
+      <Fragment>
+        <style is:inline>.video-lite[data-astro-cid-blpusdyn]{margin:0 0 24px}.video-lite-palco[data-astro-cid-blpusdyn]{aspect-ratio:16/9;border-radius:var(--raio);background:var(--tinta);box-shadow:var(--sombra);position:relative;overflow:hidden}.video-lite-botao[data-astro-cid-blpusdyn],.video-lite-botao[data-astro-cid-blpusdyn] img[data-astro-cid-blpusdyn],.video-lite-palco[data-astro-cid-blpusdyn] iframe{border:0;width:100%;height:100%;position:absolute;inset:0}.video-lite-botao[data-astro-cid-blpusdyn]{background:var(--tinta);cursor:pointer;color:var(--tinta);border:0;margin:0;padding:0;display:block}.video-lite-botao[data-astro-cid-blpusdyn] img[data-astro-cid-blpusdyn]{object-fit:cover}.video-lite-play[data-astro-cid-blpusdyn]{background:var(--ml);border-radius:14px;place-items:center;width:68px;height:48px;display:grid;position:absolute;top:50%;left:50%;translate:-50% -50%;box-shadow:0 8px 24px #00000047}.video-lite-botao[data-astro-cid-blpusdyn]:hover .video-lite-play[data-astro-cid-blpusdyn],.video-lite-botao[data-astro-cid-blpusdyn]:focus-visible .video-lite-play[data-astro-cid-blpusdyn]{background:#fff}.video-lite[data-astro-cid-blpusdyn] figcaption[data-astro-cid-blpusdyn]{color:var(--suave);margin-top:8px;font-size:.92rem}</style>
+        <figure class="video-lite" data-astro-cid-blpusdyn>
+          <script type="application/ld+json" set:html={JSON.stringify(videoSchema).replace(/</g, '\\u003c')} />
+          <div class="video-lite-palco" data-astro-cid-blpusdyn>
+            <button type="button" class="video-lite-botao" data-video-id={video.id} data-video-titulo={video.titulo} aria-label={`Reproduzir o vídeo: ${video.titulo}`} data-astro-cid-blpusdyn>
+              <img src={`https://i.ytimg.com/vi/${video.id}/hqdefault.jpg`} alt="" width="480" height="360" loading="lazy" decoding="async" data-astro-cid-blpusdyn />
+              <span class="video-lite-play" aria-hidden="true" data-astro-cid-blpusdyn>
+                <svg width="22" height="22" viewBox="0 0 24 24" focusable="false" data-astro-cid-blpusdyn><path fill="currentColor" d="M8 5.14v13.72a1 1 0 0 0 1.54.84l10.2-6.86a1 1 0 0 0 0-1.68L9.54 4.3A1 1 0 0 0 8 5.14z" data-astro-cid-blpusdyn></path></svg>
+              </span>
+            </button>
+          </div>
+          <figcaption data-astro-cid-blpusdyn>Vídeo: {video.titulo}</figcaption>
+          <noscript>
+            <p data-astro-cid-blpusdyn><a href={`https://www.youtube.com/watch?v=${video.id}`} rel="noopener" data-astro-cid-blpusdyn>Assistir no YouTube: {video.titulo}</a></p>
+          </noscript>
+        </figure>
+        <script is:inline>
+          (function () {
+            var raiz = document.documentElement;
+            if (raiz.dataset.videoLite === '1') return;
+            raiz.dataset.videoLite = '1';
+            document.addEventListener('click', function (evento) {
+              var alvo = evento.target;
+              if (!(alvo instanceof Element)) return;
+              var botao = alvo.closest('button[data-video-id]');
+              if (!(botao instanceof HTMLButtonElement)) return;
+              var videoId = botao.dataset.videoId || '';
+              var tituloVideo = botao.dataset.videoTitulo || 'Vídeo do YouTube';
+              var palco = botao.closest('.video-lite-palco');
+              if (!palco || !/^[A-Za-z0-9_-]{11}$/.test(videoId)) return;
+              var iframe = document.createElement('iframe');
+              iframe.src = 'https://www.youtube-nocookie.com/embed/' + videoId + '?autoplay=1';
+              iframe.title = tituloVideo;
+              iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+              iframe.allowFullscreen = true;
+              iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+              iframe.tabIndex = -1;
+              palco.replaceChildren(iframe);
+              iframe.focus();
+            });
+          })();
+        </script>
+      </Fragment>
     )}
     <slot />
   </article>

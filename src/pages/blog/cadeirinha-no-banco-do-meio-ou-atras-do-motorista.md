@@ -11,6 +11,12 @@ capa: "child seat back seat car interior"
 capaAlt: "Banco traseiro de couro de um carro, visto de lado"
 data: "2026-10-31"
 atualizado: "2026-12-09"
+video:
+  id: WB3XOudN6nw
+  titulo: "Cadeirinha no banco do meio pode? Onde instalar e qual o mais seguro"
+  descricao: "Guia em vídeo: a cadeirinha pode ir no banco do meio? Quando o meio vale a pena, como escolher entre atrás do motorista e do passageiro e como conferir se a cadeira ficou firme."
+  publicado: "2026-12-15T18:00:00-03:00"
+  duracao: "PT7M53S"
 faq:
   - p: "A lei diz em qual banco de trás a cadeirinha deve ficar?"
     r: "Não. A Resolução Contran 819/2021 exige que a criança vá no banco traseiro, no dispositivo adequado, mas não escolhe entre meio, esquerda ou direita. A escolha é sua e deve seguir o manual do carro e o da cadeira."
