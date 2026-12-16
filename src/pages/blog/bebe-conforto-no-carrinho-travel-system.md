@@ -86,7 +86,7 @@ Na prática:
 
 ## O que a gente faria
 
-**Se você vai comprar carrinho e bebê conforto juntos:** um kit pronto evita a dúvida de compatibilidade, porque carrinho, concha e base já vêm feitos para encaixar. Comparamos cinco kits, do mais completo ao mais em conta, em [melhor travel system 2026](/melhor-travel-system/).
+**Se você vai comprar carrinho e bebê conforto juntos:** um kit pronto evita a dúvida de compatibilidade, porque carrinho, concha e base já vêm feitos para encaixar. Comparamos cinco kits, do mais completo ao mais em conta, em [melhor travel system 2026](/melhor-travel-system/). [Veja em vídeo: melhor travel system 2026](/melhor-travel-system/).
 
 **Se você ainda vai comprar o bebê conforto e já tem carrinho:** começaria pelo manual do carrinho, para saber quais conchas ele aceita, e só depois escolheria o bebê conforto. Compatibilidade decide antes do preço.
 
