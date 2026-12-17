@@ -106,10 +106,10 @@ A câmera fala direto com um monitor colorido de 2,4 polegadas: sem aplicativo, 
 
 ## O que a gente daria de presente
 
-- **Presente premium:** <a href="https://www.amazon.com.br/dp/B0DFMXNW7G?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Maxi-Cosi See Pro na Amazon</a>.
-- **Pais conectados:** <a href="https://www.amazon.com.br/dp/B0GLRHDLVM?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Philips Avent SCD643 na Amazon</a>.
-- **Orçamento médio com giro remoto:** <a href="https://www.amazon.com.br/dp/B09W51HNXJ?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Maxi-Cosi See na Amazon</a>.
-- **Avós e sem internet:** <a href="https://www.amazon.com.br/dp/B0BSC8B2ZP?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Motorola VM482 na Amazon</a>.
+- **Presente premium:** <a href="https://www.amazon.com.br/dp/B0DFMXNW7G?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Maxi-Cosi See Pro na Amazon</a> · <a href="https://meli.la/2ACpTgE" target="_blank" rel="sponsored nofollow noopener">no Mercado Livre</a>.
+- **Pais conectados:** <a href="https://www.amazon.com.br/dp/B0GLRHDLVM?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Philips Avent SCD643 na Amazon</a> · <a href="https://meli.la/1Fv8BDP" target="_blank" rel="sponsored nofollow noopener">no Mercado Livre</a>.
+- **Orçamento médio com giro remoto:** <a href="https://www.amazon.com.br/dp/B09W51HNXJ?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Maxi-Cosi See na Amazon</a> · <a href="https://meli.la/1wTLMFj" target="_blank" rel="sponsored nofollow noopener">no Mercado Livre</a>.
+- **Avós e sem internet:** <a href="https://www.amazon.com.br/dp/B0BSC8B2ZP?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Motorola VM482 na Amazon</a> · <a href="https://meli.la/2fPgdnw" target="_blank" rel="sponsored nofollow noopener">no Mercado Livre</a>.
 
 Babá eletrônica ajuda, mas não substitui a supervisão nem as regras de sono seguro. E se a lista de presentes inclui o enxoval do carro, veja o comparativo [Anna³ Trio vs Magnific Trio](/comparativos/maxi-cosi-anna3-trio-vs-safety-1st-magnific-trio/) e o ranking de [melhor bebê conforto](/melhor-bebe-conforto/).
 
