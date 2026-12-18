@@ -11,6 +11,12 @@ capa: "rear facing car seat toddler"
 capaAlt: "Criança sorrindo sentada na cadeirinha no banco de trás"
 data: "2026-10-31"
 atualizado: "2026-10-31"
+video:
+  id: nR5H9e4_iUw
+  titulo: "Quando virar a cadeirinha de frente? Lei, i-Size e o limite de 18 kg"
+  descricao: "Guia em vídeo: quando virar a cadeirinha de frente, o que a lei e a norma i-Size dizem, os sinais reais e os falsos sinais e quatro cadeirinhas com limites de costas diferentes."
+  publicado: "2026-12-17T19:00:00-03:00"
+  duracao: "PT6M45S"
 faq:
   - p: "Cadeirinha de costas até quantos anos?"
     r: "Não existe uma idade única. O limite é o da cadeira: algumas vão de costas só até 13 kg, outras até 18 kg. A AAP recomenda manter de costas até a criança chegar ao limite de peso ou de altura do fabricante para essa posição."
