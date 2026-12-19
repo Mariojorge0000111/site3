@@ -5,8 +5,14 @@ descricao: "ISOFIX são dois engates de metal no banco do carro que prendem a ca
 h1: "O que é ISOFIX? Isofix ou cinto na cadeirinha"
 intro: "ISOFIX são dois engates de metal no vão do banco que prendem a cadeirinha sem o cinto do carro. Os dois sistemas são aceitos pela norma e pelo Inmetro. O ISOFIX deixa menos espaço para erro; o cinto funciona em qualquer carro, mas pede mais atenção para ficar firme."
 data: "2026-10-31"
-atualizado: "2026-10-31"
+atualizado: "2026-12-19"
 secao: { nome: "Guias", url: "/guias/" }
+video:
+  id: 1kimcoWBb-c
+  titulo: "ISOFIX ou cinto na cadeirinha? Qual prende melhor e como instalar"
+  descricao: "Guia em vídeo: o que é ISOFIX, top tether e perna de apoio, como saber se o carro tem ISOFIX, como instalar com ISOFIX e com cinto, o teste de folga e quatro cadeirinhas com instalações diferentes."
+  publicado: "2026-12-18T18:00:00-03:00"
+  duracao: "PT7M20S"
 faq:
   - p: "O que é melhor: ISOFIX ou cinto de segurança?"
     r: "Os dois são aceitos pela ABNT NBR 14400, base do regulamento do Inmetro. O ISOFIX costuma ser mais fácil de instalar bem, porque a cadeira trava em pontos fixos do carro. Uma cadeira com cinto bem esticado e sem folga também cumpre a norma; o problema é que é mais fácil errar."
@@ -20,7 +26,7 @@ faq:
     r: "Pouco. Segure a cadeira na base, perto de onde passa o cinto ou ficam os conectores, e puxe para os lados e para frente: ela não deve se deslocar mais do que alguns centímetros. Órgãos como a NHTSA usam 2,5 cm como referência."
 ---
 
-> **Resposta rápida:** a escolha depende de quantos carros a cadeira vai frequentar. Se ela fica num carro só e ele tem ISOFIX, vá de ISOFIX, porque a trava em pontos fixos tira de você a parte mais difícil, que é esticar o cinto. Se ela roda entre carros, ou um deles não tem os pontos, escolha um modelo que aceite cinto e faça o teste de folga em toda reinstalação.
+> **Resposta rápida:** a escolha depende de quantos carros a cadeira vai frequentar. Se ela fica num carro só e ele tem ISOFIX, vá de ISOFIX, porque a trava em pontos fixos tira de você a parte mais difícil, que é esticar o cinto. Se ela roda entre carros, ou um deles não tem os pontos, escolha um modelo que aceite cinto e faça o teste de folga em toda reinstalação. Veja o passo a passo em vídeo: ISOFIX ou cinto.
 
 Quase todo problema de cadeirinha que a gente vê começa na instalação. Por isso a pergunta "ISOFIX ou cinto?" é tão comum. A resposta depende do carro, da cadeira e de quantas vezes você vai tirar e colocar a cadeira. Este guia explica cada sistema, como saber o que o seu carro tem e como instalar dos dois jeitos.
 
@@ -112,7 +118,7 @@ A cadeira não deve se mexer mais do que **alguns centímetros** nesse ponto. Ó
 
 ### Só com cinto
 
-A [Cosco Progress, multigrupo de 0 a 36 kg que instala só com cinto](/reviews/cosco-progress/) não tem ISOFIX, top tether nem perna de apoio. Em troca, é leve (5,8 kg, segundo o fabricante) e serve em praticamente qualquer carro, o que ajuda quem reveza a cadeira. Quando instalamos, a etapa que mais pede cuidado foi justamente esticar bem o cinto. Tem só uma posição de costas.
+A [Cosco Progress, multigrupo de 0 a 36 kg que instala só com cinto](/reviews/cosco-progress/) não tem ISOFIX, top tether nem perna de apoio. Em troca, é leve (5,8 kg, segundo o fabricante) e serve em praticamente qualquer carro, o que ajuda quem reveza a cadeira. Na instalação, a etapa que mais pede cuidado é justamente esticar bem o cinto. Tem só uma posição de costas.
 
 ### ISOFIX ou cinto
 
