@@ -10,7 +10,13 @@ produtos: ["chicco-gofit-plus", "burigotto-protege-fix", "fisher-price-growstage
 capa: "pexels 6952419"
 capaAlt: "Lápis de cor apontados, em várias cores, num porta-lápis contra fundo bege"
 data: "2026-11-21"
-atualizado: "2026-12-09"
+atualizado: "2026-12-20"
+video:
+  id: z6y4dd2P9iY
+  titulo: "Cadeirinha para criança de 6 anos: ainda precisa de assento?"
+  descricao: "Guia em vídeo: o que a lei pede aos 6 anos, as dispensas de aplicativo, táxi e transporte escolar, peso e altura dessa idade, assento com encosto ou booster, como garantir assento em todo carro e quatro modelos."
+  publicado: "2026-12-19T11:00:00-03:00"
+  duracao: "PT7M00S"
 faq:
   - p: "Criança de 6 anos precisa de cadeirinha?"
     r: "Precisa de assento de elevação. A Resolução Contran 819/2021 coloca a criança dos 4 aos 7 anos e meio, de 15 a 36 kg, nesse dispositivo, no banco de trás. Só com o cinto do carro é infração gravíssima."
