@@ -56,7 +56,7 @@ Nossa equipe analisou e comparou as fichas oficiais da Maxi-Cosi, da Safety 1st 
 | [Safety 1st Magnific Trio](#magnific-trio) | Cinto de 3 pontos | Encosto totalmente reclinável | Até 3 kg | 4Safe, 0 a 13 kg |
 | [Cosco Kids Reverse Trio](#reverse-trio) | Cinto de 3 pontos | Inclinação tipo berço | Até 3 kg | Wizz, 2,5 kg |
 
-Em todos eles, o carrinho vai até 15 kg, segundo as fichas da Amazon, e o bebê conforto vai do nascimento aos 13 kg, sempre de costas para o movimento. Se você ainda está decidindo se o formato vale a pena, leia antes o texto [bebê conforto no carrinho (travel system)](/blog/bebe-conforto-no-carrinho-travel-system/), que explica como funciona o encaixe e o cuidado com o tempo na concha.
+Em todos eles, o carrinho vai até 15 kg, segundo as fichas da Amazon, e o bebê conforto vai do nascimento aos 13 kg, sempre de costas para o movimento. Se você ainda está decidindo se o formato vale a pena, leia antes o texto [bebê conforto no carrinho (travel system)](/blog/bebe-conforto-no-carrinho-travel-system/), que explica como funciona o encaixe e o cuidado com o tempo na concha. Se você procura um carrinho de passeio, com ou sem bebê conforto, veja também os cinco modelos comparados em [melhor carrinho de bebê 2027](/melhor-carrinho-de-bebe/).
 
 <h2 id="anna3-trio">1. Maxi-Cosi Anna³ Trio: o mais completo</h2>
 
