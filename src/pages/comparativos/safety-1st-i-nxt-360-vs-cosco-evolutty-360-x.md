@@ -5,8 +5,14 @@ descricao: "Safety 1st i-NXT 360 vs Cosco Evolutty 360 X: i-Size e 5 reclinaçõ
 h1: "Safety 1st i-NXT 360 ou Cosco Evolutty 360 X: qual giratória vale mais a pena?"
 intro: "Se você quer a homologação i-Size, 5 reclinações ajustáveis com a cadeira instalada e informações claras desde o anúncio, a **Safety 1st i-NXT 360** é a escolha. Se a prioridade é manter a criança de costas por mais tempo, até 18 kg, com giro, a **Cosco Evolutty 360 X** vai mais longe."
 data: "2026-12-15"
-atualizado: "2026-12-15"
+atualizado: "2026-12-21"
 secao: { nome: "Comparativos", url: "/comparativos/" }
+video:
+  id: zrbC6pRbeFA
+  titulo: "i-NXT 360 ou Evolutty 360 X: qual giratória vale mais a pena?"
+  descricao: "Comparativo em vídeo: Safety 1st i-NXT 360 contra Cosco Evolutty 360 X, com norma, fixação, reclinações, posição de costas e para quem cada giratória faz sentido."
+  publicado: "2026-12-20T15:00:00-03:00"
+  duracao: "PT7M03S"
 faq:
   - p: "Qual é melhor, i-NXT 360 ou Evolutty 360 X?"
     r: "Depende da prioridade. A i-NXT 360 é melhor para quem quer i-Size, com teste de impacto lateral, e 5 reclinações ajustáveis sem desinstalar. A Evolutty 360 X é melhor para quem quer manter a criança de costas até 18 kg. As duas giram e exigem ISOFIX com top tether nos primeiros grupos."
