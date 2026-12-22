@@ -11,6 +11,12 @@ capa: "pexels 16495991"
 capaAlt: "Banco traseiro de um carro visto pela porta traseira aberta"
 data: "2026-11-17"
 atualizado: "2026-11-17"
+video:
+  id: z91nAEZlEig
+  titulo: "Cadeirinha 360 vale a pena? O que o giro resolve e para quem compensa"
+  descricao: "Guia em vídeo: o que o giro da cadeirinha 360 resolve e o que não resolve, peso, espaço e fixação (ISOFIX, top tether e perna de apoio), quatro giratórias analisadas, para quem compensa e seis checagens antes de comprar."
+  publicado: "2026-12-21T19:00:00-03:00"
+  duracao: "PT6M05S"
 faq:
   - p: "Cadeirinha giratória é mais segura?"
     r: "Não pelo giro em si. Na viagem, o assento fica travado de costas ou de frente, como numa cadeira fixa. A segurança vem da norma, da fixação no carro e do tempo de costas. O giro ajuda indiretamente: facilita prender a criança direito e manter a posição de costas por mais tempo."
