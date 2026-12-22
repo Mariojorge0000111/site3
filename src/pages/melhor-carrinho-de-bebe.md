@@ -5,8 +5,14 @@ descricao: "Melhor carrinho de bebê para 2027: Rio K, Convert, Alpe, Lucca e Ho
 h1: "Melhor carrinho de bebê 2027: 5 modelos comparados, do kit com bebê conforto ao guarda-chuva"
 intro: "O **Burigotto Rio K** resolve carrinho e bebê conforto num kit só. O **Burigotto Convert** é o 3 em 1, com função berço e moisés para os primeiros meses. O **Galzerano Alpe** é o compacto mais caprichado, e o **Infanti Lucca** é o pensado para viagem. Para um carrinho leve de dia a dia, o **Cosco Hobby**, tipo guarda-chuva."
 data: "2026-12-20"
-atualizado: "2026-12-20"
+atualizado: "2026-12-22"
 secao: { nome: "Guias", url: "/guias/" }
+video:
+  id: "Q7Ss0VpeQm4"
+  titulo: "Melhor carrinho de bebê 2027: 5 opções para comprar agora"
+  descricao: "Comparação de 5 carrinhos de bebê para 2027: Burigotto Rio K, Burigotto Convert, Galzerano Alpe, Infanti Lucca e Cosco Kids Hobby."
+  publicado: "2026-12-22T20:00:00-03:00"
+  duracao: "PT6M18S"
 lista:
   - nome: "Burigotto Rio K com bebê conforto Touring X"
     url: "/melhor-carrinho-de-bebe/#rio-k"
