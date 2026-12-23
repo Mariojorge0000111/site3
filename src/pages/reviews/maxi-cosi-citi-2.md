@@ -1,13 +1,15 @@
 ---
 layout: ../../layouts/Review.astro
 produto: maxi-cosi-citi-2
-titulo: "Maxi-Cosi Citi² com base vale a pena? Review 2026"
-descricao: "Bebê conforto Maxi-Cosi Citi² até 13 kg: como funciona a base, peso, compatibilidade com carrinhos e defeitos que os compradores apontam."
-h1: "Maxi-Cosi Citi² com base vale a pena?"
+titulo: "Bebê conforto Citi² com base: para que idade e peso serve"
+descricao: "Bebê conforto Maxi-Cosi Citi² com base: para que idade e peso serve? Do nascimento até 13 kg, cerca de 1 ano. Veja como funciona a base e para quem vale."
+h1: "Bebê conforto Maxi-Cosi Citi² com base: para que idade e peso serve?"
 data: "2026-10-31"
-atualizado: "2026-10-31"
+atualizado: "2026-12-23"
 alternativas: ["maxi-cosi-pebble-360-pro", "cosco-wizz", "galzerano-cocoon"]
 faq:
+  - p: "Para que idade e peso serve o bebê conforto Citi² com base?"
+    r: "Do nascimento até 13 kg, o que dá cerca de 1 ano de idade, segundo a Maxi-Cosi. É um bebê conforto do grupo 0+, usado sempre de costas. Quando o bebê passa de 13 kg, a troca é por uma cadeirinha que continue levando a criança de costas."
   - p: "Dá para usar a base do Citi² em dois carros?"
     r: "Dá para mudar a base de carro, porque ela é presa com o cinto de 3 pontos e não depende de ISOFIX. Só que cada troca é uma nova instalação, com o mesmo cuidado da primeira. O anúncio não informa se a base é vendida separadamente para ter uma em cada carro."
   - p: "Preciso tirar a base do carro para usar o bebê conforto?"
@@ -20,9 +22,15 @@ faq:
     r: "Não. A base que vem na caixa é presa com o cinto de 3 pontos do carro. Se o seu carro tem ISOFIX, compare com uma base ISOFIX antes de decidir."
 ---
 
-> **Resposta rápida:** o Citi² é para quem tem carro sem ISOFIX, sai com o bebê quase todo dia e quer instalar uma vez só. A base vem na caixa, presa pelo cinto do carro, e o casco encaixa nela com um clique. O porém é o preço: para um bebê conforto sem ISOFIX, sem reclinação e com poucas avaliações, ele é caro.
+> **Resposta rápida:** o bebê conforto Citi² com base serve do nascimento até 13 kg, o que dá cerca de 1 ano de idade, segundo a Maxi-Cosi. Ele é para quem tem carro sem ISOFIX, sai com o bebê quase todo dia e quer instalar uma vez só. A base vem na caixa, presa pelo cinto do carro, e o casco encaixa nela com um clique. O porém é o preço: para um bebê conforto sem ISOFIX, sem reclinação e com poucas avaliações, ele é caro.
 
 Peso, faixa e registro no Inmetro são informações da Maxi-Cosi e do anúncio. Onde o texto fala de encaixe ou instalação, a fonte é o manual e as avaliações de compradores.
+
+## Para que idade e peso serve o bebê conforto Citi² com base?
+
+Do nascimento até 13 kg, cerca de 1 ano de idade. É o limite que a Maxi-Cosi informa para o Citi², e vale tanto para o casco usado na base quanto para o casco preso direto no cinto de 3 pontos do carro. Ele é do grupo 0+ e vai sempre de costas para o movimento.
+
+Na prática, o peso chega antes da idade em bebês maiores, e a idade chega antes em bebês menores. O sinal de troca é o bebê passar de 13 kg. A partir daí, a próxima cadeira deve continuar de costas pelo maior tempo possível, como explica o artigo [bebê conforto até quando](/blog/bebe-conforto-ate-quando-usar/).
 
 ## Para que serve uma base se o carro não tem ISOFIX?
 
@@ -81,6 +89,12 @@ Um cuidado que vale para o Citi² e para qualquer bebê conforto: as alças do c
 - **Poucas saídas por semana e orçamento curto:** o [Cosco Wizz](/reviews/cosco-wizz/) ou o [Galzerano Cocoon](/reviews/galzerano-cocoon/) cumprem a certificação por uma fração do preço. O Cocoon ainda deixa comprar a base depois.
 
 Todos estão comparados no ranking de [melhor bebê conforto](/melhor-bebe-conforto/). Antes do primeiro passeio, ache na etiqueta do casco o número do Inmetro e veja no manual do carro em quais lugares de trás o cinto é de 3 pontos.
+
+## O Citi² vem no travel system Eva³ Luxe Trio
+
+Sim. A Maxi-Cosi vende o travel system Eva³ Luxe Trio, que junta o carrinho Eva³ Luxe e o bebê conforto Citi² com a base. Se você já pensa em comprar carrinho e bebê conforto juntos, vale comparar o kit com o Citi² vendido sozinho antes de decidir. Veja o Eva³ Trio entre os kits do [melhor travel system](/melhor-travel-system/#eva3-trio).
+
+Se a dúvida é entre o Citi² e um bebê conforto mais barato, a comparação está em [Citi² ou Cosco Wizz](/comparativos/maxi-cosi-citi-2-vs-cosco-wizz/).
 
 ## No mesmo assunto
 
