@@ -143,7 +143,7 @@ Câmera HD com pan, tilt e zoom pelo aplicativo Maxi-Cosi Connected Home, visão
 <h3 id="gofit-plus">6. Chicco GoFit Plus: booster leve para criança maior</h3>
 
 <div class="botoes-afiliado" style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
-  <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B07M7WXK9S?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Chicco GoFit Plus na Amazon</a>
+  <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0H6GJ177K?tag=mjscadblog-20" target="_blank" rel="sponsored nofollow noopener">Ver Chicco GoFit Plus na Amazon</a>
   <a class="btn btn-ml" href="https://meli.la/2W28wxx" target="_blank" rel="sponsored nofollow noopener">Ver Chicco GoFit Plus no Mercado Livre</a>
 </div>
 
