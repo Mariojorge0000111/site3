@@ -40,6 +40,8 @@ Em cada parada:
 - troque fralda, ofereça água ou mamada;
 - confira se o cinto continua sem torção e firme antes de seguir.
 
+Como leitura complementar, o Mães com Ciência compartilha [conselhos para viagens de carro com bebês e crianças](https://maescomciencia.com/2025/12/05/conselhos-para-viagens-de-carro-com-bebes-e-criancas/), com base na experiência de uma família em viagens longas.
+
 ## Horário: aproveite o sono, mas não o seu cansaço
 
 Muitas famílias saem no horário da soneca ou logo cedo, para a criança dormir parte do caminho. Funciona para várias, não para todas. Tem criança que dorme dez minutos e acorda irritada.
