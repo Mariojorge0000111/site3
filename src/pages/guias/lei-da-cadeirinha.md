@@ -1,11 +1,17 @@
 ---
 layout: ../../layouts/Artigo.astro
-titulo: "Lei da cadeirinha 2026: tabela de idade e banco da frente"
-descricao: "Lei da cadeirinha 2026 (Resolução 819): tabela de idade e peso, multa e a partir de que idade ou altura a criança pode ir no banco da frente."
-h1: "Lei da cadeirinha 2026: o que a Resolução 819 exige, até que idade usar e qual é a multa"
+titulo: "Lei da cadeirinha 2027: tabela de idade e banco da frente"
+descricao: "Lei da cadeirinha 2027: confira a tabela de idade para cadeirinha, peso e altura, a multa e quando a criança pode andar no banco da frente."
+h1: "Lei da cadeirinha 2027: tabela de idade e peso, regras da Resolução 819 e multa"
 intro: "A regra vale para toda criança com menos de 10 anos que ainda não chegou a 1,45 m: ela viaja no banco de trás, no dispositivo certo para a fase. Quem descumpre leva multa gravíssima de R$ 293,47, 7 pontos na CNH e tem o carro retido até corrigir."
 data: "2026-10-31"
-atualizado: "2026-12-07"
+atualizado: "2026-12-31"
+video:
+  id: "i-JDpMzk3S4"
+  titulo: "Lei da cadeirinha 2026: tabela de idade e multa"
+  descricao: "Lei da cadeirinha: tabela de idade e peso, e a multa por transportar a criança fora das regras."
+  publicado: "2026-12-02T12:00:21-03:00"
+  duracao: "PT5M49S"
 secao: { nome: "Guias", url: "/guias/" }
 faq:
   - p: "Com quantos anos a criança pode andar no banco da frente?"
@@ -20,9 +26,18 @@ faq:
     r: "Não. A resolução dispensa o dispositivo no transporte remunerado individual de passageiros para crianças de até 7 anos e meio, mas só durante a corrida. A dispensa é legal, não de segurança: se puder levar o seu assento de elevação ou cadeirinha, leve."
   - p: "A Resolução 277 do Contran ainda vale?"
     r: "Não. A Resolução 277/2008 foi revogada pelo art. 8º da Resolução 819/2021, que está em vigor desde 12 de abril de 2021. Textos que ainda citam a 277 estão desatualizados."
+  - p: "A lei da cadeirinha muda em 2027?"
+    r: "A referência deste guia para 2027 continua sendo a Resolução Contran nº 819/2021 e o artigo 64 do CTB. A mudança de ano, por si só, não altera as faixas. Consulte o Contran para acompanhar novas resoluções."
+  - p: "Criança de 8 anos precisa usar cadeirinha?"
+    r: "Pela tabela da Resolução 819, de 7 anos e meio a 10 anos a criança pode usar o cinto do próprio carro, no banco de trás. Se a faixa de baixo ficar na barriga ou a diagonal passar no pescoço, continue com um assento de elevação compatível."
+  - p: "A partir de que altura a criança pode ir no banco da frente?"
+    r: "Com 1,45 m, mesmo antes dos 10 anos, a Resolução 819 permite o banco da frente, usando o dispositivo adequado. Aos 10 anos, a regra específica também deixa de se aplicar. Ainda assim, a NHTSA recomenda manter a criança atrás pelo menos até os 12 anos."
+produtos: ["cosco-wizz", "maxi-cosi-spinel-360", "cosco-progress", "burigotto-protege-fix"]
 ---
 
 > **Resposta rápida:** para saber se você está dentro da lei hoje, confira duas coisas. A primeira é se o dispositivo combina com a fase da criança, pela tabela abaixo e pelos limites do manual da cadeira. A segunda é se ele tem registro no Inmetro. A idade da tabela é só referência: quem decide a troca é o limite de peso ou altura da cadeira que você tem.
+
+> **Aviso de afiliado:** esta página tem links de afiliado da Amazon e do Mercado Livre. Se você comprar por eles, o site pode receber uma comissão, sem custo extra para você. Como Associado da Amazon, recebo por compras qualificadas. [Entenda](/aviso-de-afiliado/).
 
 A lei da cadeirinha mudou de número em 2021, mas a lógica continua a mesma: criança pequena viaja atrás, presa num dispositivo que combina com o tamanho dela. A norma em vigor é a **Resolução Contran nº 819/2021**, e a punição está no art. 168 do Código de Trânsito Brasileiro (CTB). Abaixo está o que cada artigo diz, sem juridiquês, e o que isso significa quando você for comprar e usar a cadeira.
 
@@ -143,6 +158,32 @@ A lei também exige que a própria cadeira seja certificada. Para ser vendido no
 Antes de comprar, procure o selo e o número de registro na etiqueta da cadeira e no anúncio. Produto sem registro é irregular. O passo a passo para conferir o número está em [como consultar o selo do Inmetro](/blog/selo-inmetro-cadeirinha-como-consultar/). Suspeita de fraude pode ser comunicada à Ouvidoria do Inmetro, no 0800 285 1818.
 
 Se quiser comparar faixa de uso, tipo de instalação e registro de vários modelos de uma vez, use o nosso [comparador de cadeirinhas](/comparador/).
+
+## Tabela de idade para cadeirinha em 2027: exemplos por criança
+
+A virada do ano não muda a regra descrita neste guia: a referência continua sendo a Resolução Contran nº 819/2021. Em caso de dúvida sobre uma mudança posterior, consulte as publicações oficiais do Contran. A tabela abaixo ajuda a transformar a norma em decisões para uma criança específica.
+
+| Criança | Como aplicar a tabela |
+|---|---|
+| Bebê de menos de 1 ano | Bebê conforto ou conversível, de costas, dentro do limite do fabricante |
+| Criança de 2 ou 3 anos | Pode continuar de costas enquanto couber nesse modo; virar de frente não é obrigatório ao completar 1 ano |
+| Criança de 5 ou 6 anos | Assento de elevação, ou continua no cinto de 5 pontos se ainda estiver dentro dos limites dele |
+| Criança de 8 anos com menos de 1,45 m | Pela tabela, usa o cinto do carro no banco de trás; se o cinto não assentar bem, mantenha o assento de elevação permitido para ela |
+| Criança de 9 anos com 1,45 m | A lei permite ir na frente, mas o banco de trás continua sendo a escolha mais protegida |
+
+### Como contar as fases sobrepostas
+
+As faixas de idade e de peso se sobrepõem porque cada criança cresce de um jeito. Não escolha a fase apenas pelo aniversário. Leia a etiqueta da cadeira atual, veja o peso e a altura da criança e confira se o próximo dispositivo aceita as medidas dela. Se ele exigir um peso mínimo que a criança ainda não tem, ela não deve passar para ele.
+
+### A criança pode ir no colo em trajeto curto?
+
+Não. Cada criança precisa da própria retenção adequada, inclusive em viagens curtas. O cinto de um adulto não deve prender duas pessoas. Se o carro não tem lugares suficientes, a regra de exceção para o banco da frente só vale nas condições previstas na resolução.
+
+### O que mudou para quem compra cadeira i-Size?
+
+A norma i-Size classifica os dispositivos pela altura em centímetros, mas não substitui a lei brasileira. Na compra, confira a faixa do fabricante, a instalação permitida no seu carro e o registro no Inmetro.
+
+Nossa equipe analisou e comparou modelos para as diferentes fases. Os selecionados abaixo cobrem o bebê conforto, as cadeiras que acompanham várias fases e o assento de elevação.
 
 ## Checklist rápido para ficar dentro da lei
 

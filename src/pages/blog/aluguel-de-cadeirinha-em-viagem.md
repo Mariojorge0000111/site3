@@ -103,6 +103,14 @@ Se for despachar a cadeira, proteja-a numa capa ou na caixa e confira cintos e p
 
 As opções que a gente avaliou estão em [melhor bebê conforto](/melhor-bebe-conforto/), [melhor assento de elevação](/melhor-assento-de-elevacao/) e no [comparador](/comparador/).
 
+## Leia também
+
+No carro de viagem, escolha a posição seguindo o roteiro de [cadeirinha no banco do meio ou atrás do motorista](/blog/cadeirinha-no-banco-do-meio-ou-atras-do-motorista/).
+
+## Leia também
+
+Ao reservar para uma criança de 5 anos, use o guia de [cadeirinha para criança de 5 anos](/blog/cadeirinha-para-crianca-de-5-anos/) para escolher entre cadeirinha e assento.
+
 ## Fontes
 
 - Academia Americana de Pediatria (AAP), HealthyChildren.org, "Travel Safety Tips", atualizado em 05/02/2025.

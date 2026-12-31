@@ -124,6 +124,10 @@ Anote o nome do atendente, a data e o protocolo. Se a resposta for "pode continu
 
 **Se a batida foi leve e o fabricante liberou:** continuaria usando, guardaria o protocolo e passaria a fazer uma inspeção visual da cadeira a cada lavagem de capa. Para ver todas as opções antes de qualquer decisão, a lista das [melhores cadeirinhas para carro](/melhor-cadeirinha-para-carro/) reúne os modelos que a gente avaliou.
 
+## Leia também
+
+Ao comprar a cadeira que vai substituir a antiga, confira na [lei da cadeirinha](/guias/lei-da-cadeirinha/) qual dispositivo corresponde à fase atual da criança.
+
 ## Fontes
 
 - NHTSA, "Car Seat Use After a Crash": nhtsa.gov/car-seat-use-after-crash.

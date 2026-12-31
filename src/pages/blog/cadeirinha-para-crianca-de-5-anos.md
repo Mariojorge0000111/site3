@@ -1,8 +1,8 @@
 ---
 layout: ../../layouts/Post.astro
-titulo: "Qual cadeirinha usar com 5 anos? Assento ou cadeirinha"
-descricao: "Com 5 anos a lei pede assento de elevação ou cadeirinha. Se ainda cabe no cinto de 5 pontos, ele protege mais. Veja qual escolher e como saber."
-h1: "Cadeirinha para criança de 5 anos: assento de elevação com ou sem encosto e como conferir o cinto"
+titulo: "Qual cadeirinha usar com 5 anos? Escolha pelo peso"
+descricao: "Qual cadeirinha usar com 5 anos em 2027? Compare cinto de 5 pontos e assento de elevação pelo peso e pela altura e veja qual modelo escolher."
+h1: "Cadeirinha para criança de 5 anos: qual usar conforme o peso e a altura"
 intro: "Aos 5 anos, a lei exige assento de elevação ou cadeirinha: só o cinto do carro dá multa. Muitas crianças dessa idade estão perto dos 18 kg, onde o cinto de 5 pontos do grupo 1 costuma acabar. Para quem já passou, o próximo passo é o assento com encosto."
 categoria: "Como escolher"
 tags: ["assento", "cadeirinha", "multigrupo"]
@@ -10,7 +10,13 @@ produtos: ["burigotto-protege-fix", "chicco-gofit-plus", "safety-1st-multifix", 
 capa: "pexels 31061847"
 capaAlt: "Blocos de madeira de montar espalhados sobre um piso de madeira"
 data: "2026-11-20"
-atualizado: "2026-12-09"
+atualizado: "2026-12-31"
+video:
+  id: "lr6_gBqC1T4"
+  titulo: "Cadeirinha para criança de 5 anos: assento ou 5 pontos?"
+  descricao: "Cadeirinha para criança de 5 anos: quando usar assento de elevação ou continuar no cinto de 5 pontos."
+  publicado: "2026-12-08T18:00:19-03:00"
+  duracao: "PT7M"
 faq:
   - p: "Criança de 5 anos pode andar só com o cinto do carro?"
     r: "Não. Pela Resolução Contran 819/2021, dos 4 aos 7 anos e meio a criança usa assento de elevação. Só com o cinto do carro é infração gravíssima pelo art. 168 do CTB. A exceção é o carro que veio de fábrica só com cinto de 2 pontos atrás."
@@ -22,6 +28,12 @@ faq:
     r: "A Resolução 819 dispensa o dispositivo no transporte remunerado individual de passageiros e nos táxis para crianças de até 7 anos e meio, só durante a corrida. A dispensa evita a multa, mas não protege. Um assento leve na mochila resolve."
   - p: "Ainda dá para usar cinto de 5 pontos aos 5 anos?"
     r: "Dá, se a criança estiver dentro do limite do manual. A NHTSA recomenda manter o cinto próprio com top tether até o limite de peso ou altura da cadeira, mesmo depois dos 4 anos."
+  - p: "Criança de 5 anos com 15 kg pode usar assento de elevação?"
+    r: "Pode, se o assento aceitar esse peso. O Burigotto Protege Fix começa em 15 kg, segundo o fabricante. Se ela ainda couber no cinto de 5 pontos da cadeira atual, continuar nele também é uma boa escolha."
+  - p: "Criança de 5 anos pode ir no banco da frente?"
+    r: "Como regra, não. Ela viaja no banco de trás, no dispositivo adequado. O banco da frente só entra nas exceções previstas pela Resolução Contran 819/2021, com as condições de segurança do airbag."
+  - p: "Qual cadeirinha usar com 5 anos em carro sem ISOFIX?"
+    r: "Um assento ou uma cadeira que o fabricante permita usar com o cinto de 3 pontos do carro. A Cosco Progress, por exemplo, instala com o cinto e vai até 36 kg, segundo a marca. Confira como cada assento de elevação deve ser usado sem ISOFIX antes de comprar."
 ---
 
 Aos 5 anos, a criança precisa estar num assento de elevação ou, se ainda couber, numa cadeirinha com cinto de 5 pontos. Só com o cinto do carro, ela está fora da lei e mal protegida, porque o cinto passa na barriga e no pescoço de um corpo desse tamanho. Para a maioria das famílias, 5 anos é a idade em que o assento de elevação entra de vez.
@@ -29,6 +41,8 @@ Aos 5 anos, a criança precisa estar num assento de elevação ou, se ainda coub
 A escolha que sobra é entre assento com encosto e sem encosto, e como conferir se o cinto do carro está passando onde deve.
 
 > **Resposta rápida:** com 5 anos, use assento de elevação no banco de trás, de preferência com encosto. Se a criança ainda está dentro do limite do cinto de 5 pontos da cadeira atual, pode continuar nele. O teste é ver onde o cinto do carro passa: faixa de baixo nas coxas, faixa de cima no meio do ombro.
+
+> **Aviso de afiliado:** esta página tem links de afiliado da Amazon e do Mercado Livre. Se você comprar por eles, o site pode receber uma comissão, sem custo extra para você. Como Associado da Amazon, recebo por compras qualificadas. [Entenda](/aviso-de-afiliado/).
 
 ## O que a lei exige aos 5 anos
 
@@ -82,6 +96,32 @@ Se a criança passa a faixa do ombro por trás das costas ou por baixo do braço
 2. **Deixar o assento solto no banco quando vazio.** Numa freada, ele vira objeto voando. Prenda com o cinto ou com os ganchos ISOFIX, se tiver.
 3. **Assento de elevação com cinto de 2 pontos.** Não funciona como deveria. Veja a exceção da lei acima.
 4. **Passar para o banco da frente.** O lugar da criança de 5 anos é o banco de trás. Para escolher o lugar atrás, veja [cadeirinha no banco do meio ou atrás do motorista](/blog/cadeirinha-no-banco-do-meio-ou-atras-do-motorista/).
+
+## Criança de 5 anos usa cadeirinha ou assento? Decida pelas medidas
+
+A pergunta fica mais fácil quando você pesa a criança e abre o manual da cadeira atual. Nossa equipe analisou e comparou os modelos do site para montar este roteiro.
+
+| Situação aos 5 anos | O que usar |
+|---|---|
+| Ainda cabe no cinto de 5 pontos da cadeira atual | Continue no cinto de 5 pontos, regulado na altura certa |
+| Passou do limite do cinto de 5 pontos e tem a partir de 15 kg | Assento de elevação com encosto ou multigrupo no modo assento, dentro da faixa do fabricante |
+| Pesa menos de 15 kg | Confira o peso mínimo de cada assento; não passe para um modelo que ainda não aceita esse peso |
+| Pesa 18 kg ou mais, fica bem sentada e o carro tem encosto de cabeça adequado | Pode usar assento com encosto ou, se esses cuidados forem atendidos, um booster sem encosto compatível |
+
+Se a criança está abaixo do mínimo do assento e já não cabe na cadeira atual, procure um modelo cuja faixa cubra as medidas dela. Não improvise com almofadas para fazer a transição.
+
+## Como instalar a cadeirinha ou o assento para uma criança de 5 anos
+
+1. Escolha um lugar no banco de trás com cinto de 3 pontos, de preferência autorizado para o dispositivo no manual do carro.
+2. Se o assento tiver ganchos ISOFIX, prenda-os conforme o manual. Em muitos assentos de elevação, esses ganchos seguram o assento, enquanto o cinto do carro segura a criança.
+3. Passe o cinto do carro pelas guias indicadas para a fase. Se estiver usando o modo multigrupo, retire ou guarde antes o cinto de 5 pontos como o fabricante manda.
+4. Regule o apoio de cabeça e confira o caminho do cinto com a criança sentada.
+
+O [guia ISOFIX ou cinto](/guias/isofix-ou-cinto/) mostra as diferenças entre as fixações. Uma criança de 5 anos ainda não vai no banco da frente, salvo nas exceções da lei. Mesmo quando ela aprende a afivelar sozinha, um adulto deve conferir o cinto antes de o carro andar.
+
+## Até quando essa escolha continua valendo?
+
+Pela Resolução Contran 819/2021, a faixa do assento de elevação vai até 7 anos e meio. Depois disso, mantenha o assento enquanto o cinto do carro não assentar bem sozinho. Reveja o apoio de cabeça ao longo do crescimento e troque de dispositivo quando qualquer limite do fabricante for atingido.
 
 ## Na prática
 

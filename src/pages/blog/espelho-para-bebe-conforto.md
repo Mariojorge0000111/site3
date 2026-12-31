@@ -94,6 +94,14 @@ E aproveite para olhar o resto do banco de trás. Mochila, garrafa e objetos sol
 
 **Sobre a cadeira:** o espelho não compensa uma instalação ruim. Um bebê conforto com base, como o [Maxi-Cosi Citi²](/reviews/maxi-cosi-citi-2/) em carro sem ISOFIX ou o [Maxi-Cosi Pebble 360 Pro²](/reviews/maxi-cosi-pebble-360-pro/) em carro com ISOFIX, ajuda a acertar a instalação toda vez. Para gastar pouco, o [Cosco Wizz](/reviews/cosco-wizz/) e o [Galzerano Cocoon](/reviews/galzerano-cocoon/) instalam direto com o cinto. Todos estão no ranking de [melhor bebê conforto](/melhor-bebe-conforto/).
 
+## Leia também
+
+Antes de pensar em espelho, veja onde a cadeira fica mais firme em [cadeirinha no banco do meio ou atrás do motorista](/blog/cadeirinha-no-banco-do-meio-ou-atras-do-motorista/).
+
+## Leia também
+
+O limite de uso ao longo dos meses é explicado em [bebê conforto até quando usar](/blog/bebe-conforto-ate-quando-usar/).
+
 ## Fontes
 
 - Academia Americana de Pediatria (AAP), HealthyChildren.org, "Car Safety Seats: Information for Families", atualizado em 16/04/2026.

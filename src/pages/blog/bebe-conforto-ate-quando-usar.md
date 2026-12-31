@@ -1,8 +1,8 @@
 ---
 layout: ../../layouts/Post.astro
-titulo: "Bebê conforto até quantos meses? Peso, altura e sinais"
-descricao: "Em geral até 12 ou 15 meses, mas o limite é o peso (13 kg) ou a altura do modelo. Veja os sinais de que o bebê passou do bebê conforto."
-h1: "Bebê conforto até quando usar: o limite real, os sinais de troca e a cadeira certa para depois"
+titulo: "Bebê conforto é até quantos meses? Veja quando trocar"
+descricao: "Bebê conforto é até quantos meses? Veja os limites de peso e altura de cada modelo em 2027 e descubra a hora de trocar por uma cadeirinha."
+h1: "Bebê conforto até quando usar: até quantos meses e quilos, e o que usar depois"
 intro: "Use o bebê conforto até o bebê atingir o limite de peso ou de altura do manual, o que vier primeiro. Na maioria dos modelos vendidos no Brasil, o teto é 13 kg, o que costuma acontecer perto de 1 ano."
 categoria: "Uso e cuidados"
 tags: ["bebe-conforto", "cadeirinha"]
@@ -10,7 +10,7 @@ produtos: ["cosco-wizz", "maxi-cosi-citi-2", "maxi-cosi-pebble-360-pro", "maxi-c
 capa: "baby car seat carrier"
 capaAlt: "Bebê de touca e chupeta acomodado no bebê conforto"
 data: "2026-10-31"
-atualizado: "2026-12-09"
+atualizado: "2026-12-31"
 faq:
   - p: "Bebê conforto pode ser usado até quantos meses?"
     r: "Não existe um número fixo de meses. Vale o limite de peso ou de altura do manual. Nos modelos do grupo 0+, o teto é 13 kg, que muitos bebês atingem perto de 1 ano. Nos modelos i-Size o limite vem em centímetros: no Pebble 360 Pro, por exemplo, são 87 cm, cerca de 15 meses."
@@ -24,6 +24,14 @@ faq:
     r: "A Resolução Contran nº 819/2021 define que, até 1 ano ou até 13 kg, a criança viaja no **bebê conforto ou numa cadeira conversível**, conforme o fabricante. Então uma conversível instalada de costas também cumpre a regra, desde que respeite os limites do fabricante."
   - p: "Vale mais a pena comprar bebê conforto ou ir direto para uma cadeira 0 a 36 kg?"
     r: "Depende da rotina. O bebê conforto é leve, sai do carro com o bebê dormindo e encaixa em carrinhos compatíveis. A cadeira do nascimento aos 36 kg fica no carro e evita uma segunda compra. Se você vai entrar e sair do carro com o bebê várias vezes por dia, o bebê conforto costuma compensar."
+  - p: "Pode usar bebê conforto depois de 1 ano?"
+    r: "Pode, se o bebê ainda estiver dentro de todos os limites de peso e altura do fabricante. A idade de 1 ano é uma referência da lei, não uma obrigação de abandonar a concha naquele dia."
+  - p: "Bebê conforto é até quantos quilos?"
+    r: "Os modelos do grupo 0+, como Cosco Wizz, Galzerano Cocoon e Maxi-Cosi Citi², vão até 13 kg, segundo os fabricantes. Nos modelos i-Size, o limite principal aparece em centímetros, junto com os outros limites do manual."
+  - p: "O bebê pode continuar no bebê conforto depois que aprende a sentar?"
+    r: "Pode, enquanto couber nos limites do modelo e as alças estiverem na posição correta. Sentar sozinho não determina a troca."
+  - p: "Depois do bebê conforto, qual cadeirinha usar?"
+    r: "Uma cadeirinha conversível ou multigrupo instalada de costas, desde que aceite o peso e a altura da criança nesse modo. Confira o limite de costas antes de comprar, porque ele varia bastante entre modelos."
 ---
 
 Use o bebê conforto até o seu filho atingir o limite de peso ou de altura que o fabricante escreveu no manual, o que acontecer primeiro. Na maioria dos modelos à venda no Brasil, esse limite é 13 kg, e muitos bebês chegam lá perto de 1 ano. A idade, sozinha, não decide nada.
@@ -31,6 +39,8 @@ Use o bebê conforto até o seu filho atingir o limite de peso ou de altura que 
 O que mais confunde os pais é outra coisa: sair do bebê conforto não significa virar a criança de frente. São duas decisões separadas, e este texto ajuda você a acertar as duas.
 
 > **Resposta rápida:** o bebê conforto acaba no limite do manual, em geral 13 kg ou a altura indicada, o que vier antes. Quando ele acabar, passe para uma cadeira que continue de costas. A virada para frente fica para depois, quando a nova cadeira chegar ao limite de costas dela.
+
+> **Aviso de afiliado:** esta página tem links de afiliado da Amazon e do Mercado Livre. Se você comprar por eles, o site pode receber uma comissão, sem custo extra para você. Como Associado da Amazon, recebo por compras qualificadas. [Entenda](/aviso-de-afiliado/).
 
 ## Bebê conforto até quando usar: até quantos meses, kg e cm
 
@@ -80,6 +90,36 @@ E aqui vai o que **não** é sinal de troca:
 - O aniversário de 1 ano.
 - A concha ter ficado pesada para carregar. Isso é motivo de conforto para você, não de segurança. Se for o seu caso, trocar antes é uma escolha válida, desde que a próxima cadeira vá de costas.
 
+## Tamanhos de bebê conforto: comparação entre modelos
+
+Os tamanhos de bebê conforto aparecem na etiqueta como faixa de peso ou de altura, e não como um número fixo de meses. Nossa equipe analisou e comparou as fichas dos fabricantes dos modelos abaixo.
+
+| Modelo | Faixa informada pelo fabricante | Instalação |
+|---|---|---|
+| [Cosco Wizz](/reviews/cosco-wizz/) | 0 a 13 kg | Cinto de 3 pontos do carro |
+| [Galzerano Cocoon](/reviews/galzerano-cocoon/) | 0 a 13 kg | Cinto de 3 pontos do carro; base vendida à parte |
+| [Maxi-Cosi Citi²](/reviews/maxi-cosi-citi-2/) | 0 a 13 kg | Base presa com o cinto de 3 pontos do carro |
+| [Maxi-Cosi Pebble 360 Pro²](/reviews/maxi-cosi-pebble-360-pro/) | 40 a 87 cm, cerca de 15 meses | ISOFIX com base FamilyFix 360 Pro |
+
+Dois modelos com o mesmo limite de peso ainda podem ter contornos diferentes. Confirme no manual de cada um como medir a distância entre a cabeça e a borda da concha.
+
+## Bebê conforto fase a fase: do nascimento aos 15 meses
+
+| Fase aproximada | O que observar |
+|---|---|
+| Recém-nascido | Use somente o redutor original indicado para a fase e regule as alças para os ombros |
+| Por volta de 6 meses | Confira se é hora de retirar alguma parte do redutor, conforme o manual, e reajuste o cinto |
+| Perto de 12 meses | Pese e meça o bebê e escolha a próxima cadeira antes de chegar ao limite |
+| Depois de 12 meses | Continue somente se o manual permitir e nenhum limite tiver sido atingido |
+
+Essas idades servem apenas para organizar a conferência. O bebê que já senta sozinho não precisa sair do bebê conforto por isso, e o bebê que ainda não senta também não pode ficar se já passou do limite.
+
+## Como fazer a troca para a próxima cadeirinha
+
+Instale a cadeira nova com o carro parado, seguindo o manual dela, antes da primeira saída. Transfira a criança para o modo de costas, regule as alças e veja se a base e os adaptadores do carrinho antigo ainda servem. Em geral, a base de um bebê conforto não recebe outra cadeira, a menos que o fabricante diga que são compatíveis.
+
+Se for doar ou guardar a concha antiga, confira a [validade da cadeirinha](/blog/validade-da-cadeirinha-e-cadeirinha-usada/) e informe se ela passou por algum acidente. A AAP orienta retirar o bebê da concha para dormir em uma superfície plana e firme quando chegar ao destino. Fora do carro, o bebê conforto não substitui o berço.
+
 ## Na prática: como conferir se o bebê ainda cabe
 
 1. **Pese o bebê.** Use o peso da última consulta ou suba numa balança com ele no colo e desconte o seu peso.
@@ -126,6 +166,11 @@ A gente detalha essa decisão no texto sobre [quando virar a cadeirinha de frent
 **Se o orçamento está apertado:** pensaria em pular o bebê conforto e comprar uma única cadeira do nascimento aos 36 kg que vá de costas até 18 kg. Você faz uma compra só e não perde tempo de costas. Se nem isso couber agora, o Cosco Wizz para os primeiros meses e o Cosco Progress depois cumprem a lei, sabendo que a virada vem aos 13 kg. O [comparador de cadeirinhas](/comparador/) mostra o limite de costas de cada modelo lado a lado.
 
 **Se o bebê vai entrar e sair do carro dormindo várias vezes por dia:** ficaria com um bebê conforto com base, que você encaixa e desencaixa sem reinstalar o cinto. O Maxi-Cosi Citi² resolve em carro sem ISOFIX, e o Pebble 360 Pro é o mais completo, com uso até 87 cm. Os dois estão no ranking dos [melhores bebês conforto](/melhor-bebe-conforto/).
+
+## Fontes
+
+- [AAP, HealthyChildren.org: Car Safety Seats](https://www.healthychildren.org/English/safety-prevention/on-the-go/Pages/Car-Safety-Seats-Information-for-Families.aspx)
+- Resolução Contran nº 819/2021.
 
 ## No mesmo assunto
 

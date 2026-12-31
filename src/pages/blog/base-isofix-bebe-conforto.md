@@ -123,3 +123,7 @@ Os quatro estão no ranking de [melhor bebê conforto](/melhor-bebe-conforto/). 
 ## No mesmo assunto
 
 Se o carro nem tem ISOFIX, comece por [bebê conforto com base ou sem base](/blog/bebe-conforto-com-base-ou-sem-base/) antes de olhar a base.
+
+Nem todo lugar do banco traseiro aceita a base. Compare as opções em [cadeirinha no banco do meio ou atrás do motorista](/blog/cadeirinha-no-banco-do-meio-ou-atras-do-motorista/).
+
+A base acompanha a concha enquanto ela serve. Para saber a hora da troca, leia [bebê conforto até quando usar](/blog/bebe-conforto-ate-quando-usar/).

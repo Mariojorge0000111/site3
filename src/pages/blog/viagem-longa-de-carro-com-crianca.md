@@ -127,3 +127,5 @@ E uma regra que vale em qualquer parada: **nunca deixe a criança sozinha no car
 ## No mesmo assunto
 
 Enjoo no caminho longo é comum. O que ajuda está em [criança enjoa no carro](/blog/crianca-enjoa-no-carro/).
+
+Se quem viaja tem 5 anos, confira antes em [cadeirinha para criança de 5 anos](/blog/cadeirinha-para-crianca-de-5-anos/) qual dispositivo ajuda quando ela dorme.

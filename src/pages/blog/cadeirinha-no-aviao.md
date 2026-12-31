@@ -11,6 +11,12 @@ capa: "pexels 36016234"
 capaAlt: "Cabine de avião vazia, com poltronas escuras e janelas mostrando o céu claro"
 data: "2026-11-19"
 atualizado: "2026-11-19"
+video:
+  id: "KyUor22Zu1k"
+  titulo: "Cadeirinha no avião: pode levar? Regras Latam, Gol, Azul"
+  descricao: "Se é possível levar cadeirinha no avião e o que pedem Latam, Gol e Azul."
+  publicado: "2026-11-29T12:00:00-03:00"
+  duracao: "PT6M7S"
 faq:
   - p: "Posso usar a cadeirinha do carro no avião?"
     r: "Pode, se ela for certificada para uso em aeronave e a companhia aceitar o modelo. A criança precisa ter assento próprio comprado. A Latam exige cadeira certificada para avião para bebês em assento próprio, e a Gol avalia o modelo antes do voo."
@@ -117,3 +123,5 @@ Para ver quais modelos são mais leves e fáceis de transportar, compare no [com
 ## No mesmo assunto
 
 Cadeira dobrável de viagem não substitui a certificada. O que a lei aceita está em [cadeirinha portátil de viagem](/blog/cadeirinha-portatil-de-viagem-e-permitida/).
+
+Para o trajeto de carro até o aeroporto, vale a [lei da cadeirinha](/guias/lei-da-cadeirinha/), com as faixas de idade, peso e altura.

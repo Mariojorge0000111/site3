@@ -100,6 +100,10 @@ A Resolução Contran 819/2021 não tem regra especial para prematuros. Até 1 a
 
 **Em qualquer caso:** levaria a concha escolhida para a equipe da UTI neonatal ver antes da alta. A comparação completa está no ranking de [melhor bebê conforto](/melhor-bebe-conforto/).
 
+## Leia também
+
+Os limites gerais de peso e altura estão em [bebê conforto até quando usar](/blog/bebe-conforto-ate-quando-usar/).
+
 ## Fontes
 
 - Bull MJ, Engle WA; Academia Americana de Pediatria (AAP), "Safe Transportation of Preterm and Low Birth Weight Infants at Hospital Discharge", *Pediatrics*, 2009;123(5):1424-1429.

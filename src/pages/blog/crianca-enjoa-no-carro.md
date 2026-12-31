@@ -124,3 +124,5 @@ Nesses casos, o problema pode não ser enjoo de movimento.
 ## No mesmo assunto
 
 Para organizar o dia inteiro na estrada, [viagem longa de carro com criança](/blog/viagem-longa-de-carro-com-crianca/).
+
+Para uma criança de 5 anos, a escolha entre cinto de 5 pontos e assento está em [cadeirinha para criança de 5 anos](/blog/cadeirinha-para-crianca-de-5-anos/).

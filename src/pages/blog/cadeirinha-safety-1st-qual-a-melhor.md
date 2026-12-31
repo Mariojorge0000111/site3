@@ -96,3 +96,7 @@ O porém é o carro. Nos grupos 0+ e 1, ela só instala com ISOFIX e top tether 
 **Quer ficar de costas até 18 kg:** fora da Safety 1st. A [Joie Every Stage FX](/reviews/joie-every-stage-fx/) faz isso sem giro e sem exigir ISOFIX de costas.
 
 As duas aparecem nos rankings de [melhor cadeirinha para carro](/melhor-cadeirinha-para-carro/) e de [melhor cadeirinha giratória 360](/melhor-cadeirinha-giratoria-360/). Seja qual for a escolha, confira o registro na etiqueta, como mostra o texto sobre [o selo do Inmetro](/blog/selo-inmetro-cadeirinha-como-consultar/).
+
+## Leia também
+
+Se a facilidade de regulagem pesa na escolha, o artigo sobre [como ajustar o cinto da cadeirinha](/blog/como-ajustar-o-cinto-da-cadeirinha/) mostra o que você vai conferir em cada viagem.

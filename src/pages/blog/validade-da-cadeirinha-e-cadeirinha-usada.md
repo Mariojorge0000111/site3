@@ -11,6 +11,12 @@ capa: "child car seat label"
 capaAlt: "Cadeirinha instalada no banco traseiro de um carro"
 data: "2026-10-31"
 atualizado: "2026-12-09"
+video:
+  id: "ikaVzI0fRz0"
+  titulo: "Validade da cadeirinha: onde ver e se vale comprar usada"
+  descricao: "Onde ver a validade da cadeirinha e o que observar antes de comprar uma usada."
+  publicado: "2026-12-06T10:00:08-03:00"
+  duracao: "PT7M16S"
 faq:
   - p: "Qual é a validade da cadeirinha de carro?"
     r: "Não há prazo fixado em lei no Brasil. O prazo é o que o fabricante indica no manual ou numa etiqueta na cadeira, e cada marca e modelo pode ter o seu. Sem essa informação, ligue para o atendimento da marca com o modelo e a data de fabricação."

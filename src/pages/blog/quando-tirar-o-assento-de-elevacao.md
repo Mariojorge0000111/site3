@@ -11,6 +11,12 @@ capa: "pexels 16770914"
 capaAlt: "Mão segurando a lingueta do cinto de segurança do carro"
 data: "2026-11-03"
 atualizado: "2026-12-05"
+video:
+  id: "4j6IhusH8wk"
+  titulo: "Assento de elevação até que idade? A lei e a regra do 1,45 m"
+  descricao: "Até que idade usar o assento de elevação, segundo a lei e a altura de 1,45 m."
+  publicado: "2026-12-05T11:00:18-03:00"
+  duracao: "PT6M59S"
 faq:
   - p: "Até que idade a criança usa assento de elevação?"
     r: "Pela Resolução Contran 819/2021, o assento de elevação é a fase dos 4 aos 7 anos e meio. Depois disso, e até os 10 anos, a lei aceita o cinto do carro no banco de trás. A recomendação de segurança, porém, é continuar no assento até o cinto encaixar bem no corpo, o que costuma acontecer perto de 1,45 m."

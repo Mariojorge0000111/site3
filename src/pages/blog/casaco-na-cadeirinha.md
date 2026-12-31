@@ -101,6 +101,10 @@ Se ainda tem dúvida sobre o ajuste das alças em si, o texto sobre [como instal
 
 Para comparar modelos que facilitam a rotina de colocar e tirar a criança, veja a lista das [melhores cadeirinhas giratórias 360](/melhor-cadeirinha-giratoria-360/) e o ranking dos [melhores bebês conforto](/melhor-bebe-conforto/).
 
+## Leia também
+
+Depois de tirar o casaco grosso, veja [como ajustar o cinto da cadeirinha](/blog/como-ajustar-o-cinto-da-cadeirinha/) para conferir a altura e a firmeza das alças.
+
 ## Fontes
 
 - Academia Americana de Pediatria (AAP), HealthyChildren.org, "Winter Car Seat Safety Tips", atualizado em 28/02/2025: healthychildren.org.
