@@ -1,15 +1,13 @@
 ---
 import { SITE } from '../config';
 ---
+<div id="popup-whatsapp-espaco" class="popup-whatsapp-espaco" aria-hidden="true"></div>
 <div id="popup-whatsapp" class="popup-whatsapp" hidden>
-  <div class="popup-whatsapp-fundo" data-popup-whatsapp-fundo></div>
   <div
     id="popup-whatsapp-caixa"
     class="popup-whatsapp-caixa"
-    role="dialog"
+    role="region"
     aria-label="Convite para o grupo de ofertas no WhatsApp"
-    aria-describedby="popup-whatsapp-texto"
-    tabindex="-1"
   >
     <p id="popup-whatsapp-titulo" class="popup-whatsapp-titulo"><span aria-hidden="true">🎁</span> Ofertas e cupons no WhatsApp</p>
     <button type="button" id="popup-whatsapp-fechar" class="popup-whatsapp-fechar" aria-label="Fechar convite para o grupo de ofertas no WhatsApp">
@@ -25,16 +23,18 @@ import { SITE } from '../config';
     var raiz = document.getElementById('popup-whatsapp');
     if (!raiz) return;
     var caixa = document.getElementById('popup-whatsapp-caixa');
+    var espaco = document.getElementById('popup-whatsapp-espaco');
     var fecharBtn = document.getElementById('popup-whatsapp-fechar');
     var link = document.getElementById('popup-whatsapp-link');
     var chave = 'cb_popup_whatsapp';
     var limite = 7 * 24 * 60 * 60 * 1000;
     var memoria = 0;
     var media = window.matchMedia('(max-width: 960px), (pointer: coarse) and (max-height: 500px)');
-    var timer = null;
-    var anterior = null;
     var jaMostrou = false;
     var observador = null;
+    var mutacoes = null;
+    var afiliados = null;
+    var quadro = 0;
 
     function ler() {
       var valor = memoria;
@@ -65,79 +65,138 @@ import { SITE } from '../config';
       return jaMostrou || (ultimo > 0 && Date.now() - ultimo < limite);
     }
 
-    function posicionar() {
-      if (!media.matches) {
-        caixa.style.removeProperty('bottom');
-        caixa.setAttribute('aria-modal', 'true');
-        return;
-      }
-      caixa.setAttribute('aria-modal', 'false');
-      var altura = 0;
-      var barras = document.querySelectorAll('.barra-app, .cta-fixo');
-      for (var i = 0; i < barras.length; i++) {
-        var estilo = window.getComputedStyle(barras[i]);
-        var rect = barras[i].getBoundingClientRect();
-        if (estilo.display !== 'none' && estilo.visibility !== 'hidden' && rect.height > 0) {
-          altura = Math.max(altura, window.innerHeight - rect.top);
+    function listarAfiliados() {
+      if (afiliados) return afiliados;
+      afiliados = [];
+      var links = document.querySelectorAll('a[href], .btn-amazon, .btn-ml, .cta-fixo');
+      for (var i = 0; i < links.length; i++) {
+        var el = links[i];
+        if (raiz.contains(el)) continue;
+        var href = el.getAttribute('href') || '';
+        var rel = el.getAttribute('rel') || '';
+        if (/\bsponsored\b/.test(rel) || /meli\.la|mercadolivre\.|mercado-livre\.|amazon\.|amzn\.to/.test(href) ||
+            el.matches('.btn-amazon, .btn-ml, .cta-fixo')) {
+          afiliados.push(el);
         }
       }
-      caixa.style.bottom = altura > 0 ? Math.ceil(altura) + 'px' : '0px';
+      return afiliados;
     }
 
-    function pararGatilhos() {
-      clearTimeout(timer);
-      window.removeEventListener('scroll', rolou);
-      document.removeEventListener('mouseout', saiu);
+    function cruza(a, b, margem) {
+      return b.width > 0 && b.height > 0 &&
+        a.left < b.right + margem && a.right > b.left - margem &&
+        a.top < b.bottom + margem && a.bottom > b.top - margem;
+    }
+
+    function verificarSobreposicao() {
+      quadro = 0;
+      if (raiz.hidden) return;
+      var area = caixa.getBoundingClientRect();
+      var lista = listarAfiliados();
+      var conflito = false;
+      for (var i = 0; i < lista.length && !conflito; i++) {
+        var el = lista[i];
+        if (!el.isConnected) continue;
+        var rects = el.getClientRects();
+        for (var j = 0; j < rects.length; j++) {
+          if (cruza(area, rects[j], el.closest('.cta-fixo') ? 0 : 4)) {
+            var estilo = window.getComputedStyle(el);
+            if (estilo.visibility !== 'hidden' && estilo.display !== 'none') {
+              conflito = true;
+              break;
+            }
+          }
+        }
+      }
+      raiz.style.visibility = conflito ? 'hidden' : '';
+      raiz.style.pointerEvents = conflito ? 'none' : '';
+      if (conflito) raiz.setAttribute('aria-hidden', 'true');
+      else raiz.removeAttribute('aria-hidden');
+      raiz.inert = conflito;
+    }
+
+    function aoRolar() {
+      verificarSobreposicao();
+    }
+
+    function agendar() {
+      if (!raiz.hidden && !quadro) quadro = window.requestAnimationFrame(verificarSobreposicao);
+    }
+
+    function posicionar() {
+      if (raiz.hidden) return;
+      var altura = 0;
+      if (media.matches) {
+        var barras = document.querySelectorAll('.barra-app, .cta-fixo');
+        for (var i = 0; i < barras.length; i++) {
+          var estilo = window.getComputedStyle(barras[i]);
+          var rect = barras[i].getBoundingClientRect();
+          if (estilo.display !== 'none' && estilo.visibility !== 'hidden' && rect.height > 0) {
+            altura = Math.max(altura, window.innerHeight - rect.top);
+          }
+        }
+        raiz.style.bottom = altura > 0 ? Math.ceil(altura) + 'px' : '0px';
+      } else {
+        raiz.style.removeProperty('bottom');
+      }
+      var rectCaixa = caixa.getBoundingClientRect();
+      espaco.style.height = Math.ceil(rectCaixa.height + (media.matches ? 8 : 24)) + 'px';
+      verificarSobreposicao();
     }
 
     function mostrar() {
-      if (bloqueado()) {
-        pararGatilhos();
-        return;
-      }
+      if (bloqueado()) return;
       jaMostrou = true;
-      pararGatilhos();
-      anterior = document.activeElement;
-      posicionar();
       raiz.hidden = false;
+      posicionar();
       salvar();
       window.addEventListener('resize', posicionar);
+      window.addEventListener('scroll', aoRolar, { passive: true });
+      document.addEventListener('focusin', agendar);
+      document.addEventListener('load', agendar, true);
       if ('ResizeObserver' in window) {
         observador = new ResizeObserver(posicionar);
+        observador.observe(caixa);
+        observador.observe(document.body);
         var barras = document.querySelectorAll('.barra-app, .cta-fixo');
         for (var i = 0; i < barras.length; i++) observador.observe(barras[i]);
       }
-      if (!media.matches) caixa.focus({ preventScroll: true });
-    }
-
-    function fechar(restaurarFoco) {
-      if (raiz.hidden) return;
-      var tinhaFoco = raiz.contains(document.activeElement);
-      raiz.hidden = true;
-      salvar();
-      window.removeEventListener('resize', posicionar);
-      if (observador) observador.disconnect();
-      if (restaurarFoco !== false && tinhaFoco && anterior && anterior !== document.body && typeof anterior.focus === 'function') {
-        anterior.focus({ preventScroll: true });
+      if ('MutationObserver' in window) {
+        mutacoes = new MutationObserver(function (alteracoes) {
+          for (var i = 0; i < alteracoes.length; i++) {
+            if (!raiz.contains(alteracoes[i].target) && alteracoes[i].target !== espaco) {
+              afiliados = null;
+              agendar();
+              break;
+            }
+          }
+        });
+        mutacoes.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['href', 'class', 'style', 'hidden'] });
       }
     }
 
-    function rolou() {
-      var doc = document.documentElement;
-      var total = Math.max(doc.scrollHeight, document.body.scrollHeight) - window.innerHeight;
-      var y = window.scrollY || doc.scrollTop || 0;
-      if (total > 0 && y > 0 && y / total >= 0.5) mostrar();
+    function fechar() {
+      if (raiz.hidden) return;
+      raiz.hidden = true;
+      raiz.style.removeProperty('visibility');
+      raiz.style.removeProperty('pointer-events');
+      raiz.removeAttribute('aria-hidden');
+      raiz.inert = false;
+      espaco.style.removeProperty('height');
+      salvar();
+      window.removeEventListener('resize', posicionar);
+      window.removeEventListener('scroll', aoRolar);
+      document.removeEventListener('focusin', agendar);
+      document.removeEventListener('load', agendar, true);
+      if (quadro) {
+        window.cancelAnimationFrame(quadro);
+        quadro = 0;
+      }
+      if (observador) observador.disconnect();
+      if (mutacoes) mutacoes.disconnect();
     }
 
-    function saiu(e) {
-      if (media.matches) return;
-      if (!e.relatedTarget && e.clientY <= 0) mostrar();
-    }
-
-    fecharBtn.addEventListener('click', function () { fechar(); });
-    raiz.querySelector('[data-popup-whatsapp-fundo]').addEventListener('click', function () {
-      if (!media.matches) fechar();
-    });
+    fecharBtn.addEventListener('click', fechar);
 
     link.addEventListener('click', function () {
       try {
@@ -145,65 +204,47 @@ import { SITE } from '../config';
           window.gtag('event', 'whatsapp_group_click', { page_path: location.pathname, page_location: location.href });
         }
       } catch (e) {}
-      setTimeout(function () { fechar(); }, 0);
+      setTimeout(fechar, 0);
     });
 
     document.addEventListener('keydown', function (e) {
-      if (raiz.hidden) return;
-      if (e.key === 'Escape' || e.key === 'Esc') {
-        fechar();
-        return;
-      }
-      if (e.key === 'Tab' && !media.matches) {
-        var focaveis = [fecharBtn, link];
-        var atual = document.activeElement;
-        if (e.shiftKey && (atual === fecharBtn || atual === caixa || !raiz.contains(atual))) {
-          e.preventDefault();
-          link.focus();
-        } else if (!e.shiftKey && (atual === link || !raiz.contains(atual))) {
-          e.preventDefault();
-          focaveis[0].focus();
-        }
-      }
+      if (!raiz.hidden && (e.key === 'Escape' || e.key === 'Esc')) fechar();
     });
 
-    if (!bloqueado()) {
-      window.addEventListener('scroll', rolou, { passive: true });
-      document.addEventListener('mouseout', saiu);
-      timer = setTimeout(mostrar, 30000);
-    }
+    if (!bloqueado()) setTimeout(mostrar, 20000);
   })();
 </script>
 
 <style>
-  .popup-whatsapp { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; padding: 24px; }
+  .popup-whatsapp-espaco { height: 0; }
+  .popup-whatsapp {
+    position: fixed; right: 20px; bottom: 20px; z-index: 44;
+    width: 320px; max-width: calc(100% - 40px);
+  }
   .popup-whatsapp[hidden] { display: none !important; }
-  .popup-whatsapp-fundo { position: absolute; inset: 0; background: rgba(19, 35, 63, .45); }
   .popup-whatsapp-caixa {
-    position: relative; width: 100%; max-width: 440px; max-height: calc(100vh - 48px); overflow: auto;
+    position: relative; width: 100%;
     background: #fff; color: var(--texto); border: 1px solid var(--linha);
-    border-radius: var(--raio); box-shadow: 0 20px 60px rgba(19, 35, 63, .28);
-    padding: 24px;
+    border-radius: var(--raio-p); box-shadow: 0 8px 28px rgba(19, 35, 63, .16);
+    padding: 14px;
   }
-  .popup-whatsapp-caixa:focus { outline: none; }
-  .popup-whatsapp-caixa:focus-visible { outline: 3px solid var(--cobalto); outline-offset: -3px; }
   .popup-whatsapp-titulo {
-    font-family: var(--display); font-size: 1.5rem; font-weight: 700;
-    line-height: 1.15; color: var(--tinta); margin: 0 56px 14px 0;
+    font-family: var(--display); font-size: 1.05rem; font-weight: 700;
+    line-height: 1.15; color: var(--tinta); margin: 0 46px 10px 0;
   }
-  .popup-whatsapp-texto { margin: 0 0 20px; font-size: 1rem; line-height: 1.5; }
+  .popup-whatsapp-texto { margin: 0 0 12px; font-size: .875rem; line-height: 1.4; }
   .popup-whatsapp-fechar {
-    position: absolute; top: 12px; right: 12px; width: 44px; height: 44px;
+    position: absolute; top: 8px; right: 8px; width: 44px; height: 44px;
     display: inline-flex; align-items: center; justify-content: center;
-    padding: 0; border: 1px solid var(--linha); border-radius: 50%;
+    padding: 0; border: 1px solid #c5cedd; border-radius: 50%;
     background: var(--papel); color: var(--tinta); cursor: pointer;
   }
   .popup-whatsapp-fechar:hover { background: var(--ceu); }
   .popup-whatsapp-entrar {
     display: flex; align-items: center; justify-content: center;
-    min-height: 48px; padding: 12px 18px; border-radius: 999px;
+    min-height: 42px; padding: 9px 14px; border-radius: 999px;
     background: #17734b; color: #fff; text-decoration: none;
-    font-weight: 700; line-height: 1.2; text-align: center;
+    font-size: .9rem; font-weight: 700; line-height: 1.2; text-align: center;
   }
   .popup-whatsapp-entrar:hover { background: #115c3b; color: #fff; }
   .popup-whatsapp-fechar:focus-visible, .popup-whatsapp-entrar:focus-visible {
@@ -215,23 +256,31 @@ import { SITE } from '../config';
   }
 
   @media (max-width: 960px), (pointer: coarse) and (max-height: 500px) {
-    .popup-whatsapp { inset: auto; display: block; padding: 0; z-index: 47; }
-    .popup-whatsapp-fundo, .popup-whatsapp-titulo { display: none; }
+    .popup-whatsapp { left: 0; right: 0; bottom: 0; width: 100%; max-width: none; z-index: 44; }
+    .popup-whatsapp-titulo { display: none; }
     .popup-whatsapp-caixa {
-      position: fixed; left: 0; right: 0; bottom: 0; max-width: none;
       display: grid; grid-template-columns: minmax(0, 1fr) 44px;
-      gap: 6px 8px; align-items: center;
-      padding: 8px 10px 8px 12px; border-width: 1px 0 0;
-      border-radius: 14px 14px 0 0;
-      box-shadow: 0 -6px 24px rgba(19, 35, 63, .16);
+      gap: 4px 8px; align-items: center;
+      padding: 6px 8px 6px 10px;
+      border-width: 1px 0 0; border-radius: 12px 12px 0 0;
+      box-shadow: 0 -4px 16px rgba(19, 35, 63, .12);
     }
-    .popup-whatsapp-fechar { position: static; grid-column: 2; grid-row: 1 / span 2; }
-    .popup-whatsapp-texto { grid-column: 1; grid-row: 1; margin: 0; font-size: .875rem; line-height: 1.25; color: var(--tinta); }
-    .popup-whatsapp-entrar { grid-column: 1; grid-row: 2; min-height: 40px; padding: 7px 12px; font-size: .9rem; }
+    .popup-whatsapp-texto {
+      grid-column: 1 / -1; grid-row: 1; margin: 0;
+      font-size: .8125rem; line-height: 1.2; color: var(--tinta);
+    }
+    .popup-whatsapp-entrar {
+      grid-column: 1; grid-row: 2; min-height: 36px;
+      padding: 5px 10px; font-size: .85rem;
+    }
+    .popup-whatsapp-fechar {
+      position: static; grid-column: 2; grid-row: 2;
+      width: 44px; height: 38px; border-radius: 999px;
+    }
   }
   @media (min-width: 600px) and (max-width: 960px) {
     .popup-whatsapp-caixa { grid-template-columns: minmax(0, 1fr) auto 44px; }
-    .popup-whatsapp-texto { grid-row: 1; }
+    .popup-whatsapp-texto { grid-column: 1; grid-row: 1; }
     .popup-whatsapp-entrar { grid-column: 2; grid-row: 1; }
     .popup-whatsapp-fechar { grid-column: 3; grid-row: 1; }
   }
