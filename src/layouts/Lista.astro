@@ -1,5 +1,6 @@
 ---
 import Base from './Base.astro';
+import VideoYouTube from '../components/VideoYouTube.astro';
 import CardProduto from '../components/CardProduto.astro';
 import Tabela from '../components/Tabela.astro';
 import Faq from '../components/Faq.astro';
@@ -109,6 +110,15 @@ const schema = [
   </section>
 
   <article class="texto conteudo" style="padding-bottom:24px">
+    {f.video && (
+      <VideoYouTube
+        id={f.video.id}
+        titulo={f.video.titulo}
+        descricao={f.video.descricao}
+        publicado={f.video.publicado}
+        duracao={f.video.duracao}
+      />
+    )}
     <slot />
   </article>
 

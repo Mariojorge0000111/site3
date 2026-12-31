@@ -1,16 +1,22 @@
 ---
 layout: ../../layouts/Post.astro
-titulo: "Como ajustar o cinto da cadeirinha: afrouxar, regular e testar"
-descricao: "Como ajustar o cinto da cadeirinha e como afrouxar ou regular as alças: altura certa nos ombros, teste da pinça e o passo a passo na fita de ajuste."
-h1: "Como ajustar o cinto da cadeirinha: altura das alças, teste da pinça, como afrouxar e os erros que deixam a criança solta"
+titulo: "Como ajustar o cinto da cadeirinha e aumentar as alças"
+descricao: "Como ajustar o cinto da cadeirinha em 2027: veja como aumentar, afrouxar e apertar as alças, no bebê conforto e na cadeirinha, antes de sair."
+h1: "Como ajustar o cinto da cadeirinha: aumentar, afrouxar e apertar sem deixar folga"
 intro: "O cinto de 5 pontos da cadeirinha está certo quando as alças saem na altura certa dos ombros, passam retas, sem torção, e ficam tão firmes que você não consegue beliscar o tecido na altura do peito. Isso leva dois minutos e vale ser conferido a cada viagem."
 categoria: "Instalação"
 tags: ["instalacao", "cadeirinha", "multigrupo", "giratoria"]
-produtos: ["maxi-cosi-spinel-360", "cosco-evolutty-360-x", "safety-1st-multifix", "cosco-progress"]
+produtos: ["maxi-cosi-spinel-360", "cosco-evolutty-360-x", "safety-1st-multifix", "cosco-progress", "litet-all-stages-fix-2"]
 capa: "pexels 36552332"
 capaAlt: "Cadeirinha com cinto de 5 pontos instalada no banco de trás do carro"
 data: "2026-11-03"
-atualizado: "2026-12-07"
+atualizado: "2026-12-31"
+video:
+  id: "wh7htv82J8s"
+  titulo: "Como ajustar o cinto da cadeirinha: teste da pinça"
+  descricao: "Como ajustar o cinto da cadeirinha e conferir a firmeza com o teste da pinça."
+  publicado: "2026-12-01T12:00:36-03:00"
+  duracao: "PT6M11S"
 faq:
   - p: "Como saber se o cinto da cadeirinha está apertado o suficiente?"
     r: "Faça o teste da pinça. Com a criança presa, tente beliscar a alça na altura do peito, no sentido vertical, entre o polegar e o indicador. Se você conseguir formar uma dobra no tecido, está frouxo. Aperte até os dedos escorregarem sem pegar nada."
@@ -22,6 +28,12 @@ faq:
     r: "Se a sua cadeira tiver presilha de peito, ela fica na altura das axilas, segundo a AAP. Muitas cadeiras vendidas no Brasil não têm essa peça e usam só a fivela entre as pernas e as ombreiras. Nesse caso, siga o manual."
   - p: "Quando a criança deixa de usar o cinto de 5 pontos?"
     r: "Quando passar do limite de peso ou de altura do cinto de 5 pontos da cadeira, que costuma ser 18 kg nas cadeiras do grupo 1. A partir daí, ela passa a usar o cinto do carro, com a cadeira funcionando como assento de elevação."
+  - p: "Como aumentar o cinto da cadeirinha?"
+    r: "Acione a liberação indicada no manual e puxe as alças dos ombros para a frente. Se a criança cresceu, confira também a altura das alças. Depois de prender a criança, aperte de novo e faça o teste da pinça."
+  - p: "O cinto da cadeirinha não afrouxa. O que fazer?"
+    r: "Não force nem corte a cinta. Confira no manual onde fica a liberação daquele modelo e se há torção ou sujeira travando o mecanismo. Se continuar sem soltar, fale com o fabricante e use outra cadeira enquanto isso."
+  - p: "Posso tirar o cinto da cadeirinha para lavar?"
+    r: "Só se o manual permitir a retirada. Muitas cintas devem ser limpas com pano úmido, sem tirar. Ao remontar, siga o mesmo caminho mostrado pelo fabricante e confira todos os encaixes antes de viajar."
 ---
 
 O cinto de 5 pontos da cadeirinha está bem ajustado quando três coisas acontecem ao mesmo tempo. As alças saem na altura certa dos ombros. Elas passam retas, sem torção. E estão firmes a ponto de você não conseguir beliscar o tecido na altura do peito. Parece detalhe, mas é esse cinto que segura a criança dentro da cadeira numa batida.
@@ -29,6 +41,8 @@ O cinto de 5 pontos da cadeirinha está bem ajustado quando três coisas acontec
 Instalar a cadeira no carro e ajustar o cinto na criança são duas etapas diferentes. Uma cadeira muito bem presa com ISOFIX não adianta nada se a criança está folgada dentro dela.
 
 > **Resposta rápida:** de costas, alças na altura dos ombros ou um pouco abaixo; de frente, na altura ou um pouco acima. Afivele, puxe a fita de ajuste até ficar firme e faça o teste da pinça na altura do peito. Se der para beliscar, aperte mais.
+
+> **Aviso de afiliado:** esta página tem links de afiliado da Amazon e do Mercado Livre. Se você comprar por eles, o site pode receber uma comissão, sem custo extra para você. Como Associado da Amazon, recebo por compras qualificadas. [Entenda](/aviso-de-afiliado/).
 
 ## Duas coisas diferentes: a cadeira presa ao carro e a criança presa à cadeira
 
@@ -71,6 +85,47 @@ Quem busca "afrouxar", "folgar" ou "regular" o cinto quase sempre quer uma de du
 4. **Na hora de prender de novo, aperte pela fita de ajuste** e termine com o teste da pinça descrito acima. Nunca deixe a folga "do jeito que ficou".
 
 Se a criança já está apertada, não afrouxe só o cinto: veja se as alças não estão baixas demais para a posição da cadeira e se ela não passou do peso ou da altura do cinto de 5 pontos. Afrouxar para a criança dormir à vontade é um dos erros da lista mais abaixo.
+
+## Como colocar o cinto na cadeirinha passo a passo
+
+Para prender a criança, afrouxe primeiro, acomode a criança e só depois tire a folga. Fazer tudo com o carro parado deixa a conferência mais tranquila.
+
+1. Com o cinto aberto, afaste as alças para as laterais da cadeira, se o modelo permitir.
+2. Sente a criança com o bumbum e as costas encostados no fundo do assento.
+3. Passe uma alça por cada ombro, sem cruzar, e confira se o tecido está plano até embaixo.
+4. Junte as duas linguetas e encaixe na fivela central, conforme o manual. Puxe de leve cada lingueta para confirmar que ficou presa.
+5. Ajuste a presilha de peito, se houver, e aperte pela fita de ajuste. Termine com o teste da pinça.
+
+## Como aumentar o cinto da cadeirinha quando a criança cresce
+
+Aumentar o cinto pode significar duas coisas. Para dar espaço e colocar a criança, use a liberação da fita de ajuste. Para acompanhar o crescimento, mude também a altura das alças ou do apoio de cabeça.
+
+| O que você percebeu | O que conferir |
+|---|---|
+| A criança não entra porque o cinto está curto | Libere a fita de ajuste e puxe as alças dos ombros para a frente |
+| A alça aperta o ombro ou sai fora da altura certa | Regule a altura das alças para a posição da cadeira |
+| Depois de limpar, a alça parece diferente | Confirme no manual o caminho da cinta, da parte de trás até a fivela |
+| A alça chegou ao último ajuste | Confira peso e altura com os limites do cinto de 5 pontos |
+
+Não faça emendas, nós ou extensões no cinto. Se a cinta saiu do encaixe traseiro ou ficou danificada, pare de usar a cadeira até remontá-la pelo manual ou receber orientação do fabricante.
+
+## Como ajustar o cinto do bebê conforto
+
+No bebê conforto, o bebê viaja sempre de costas. Por isso, as alças costumam sair na altura dos ombros ou um pouco abaixo, respeitando o manual do modelo. Solte o cinto antes de deitar o bebê na concha, passe os braços pelas alças sem torcer o tecido e feche a fivela. Depois, retire a folga aos poucos e confira se o queixo não fica encostado no peito.
+
+Se o redutor original impede que o bebê fique bem acomodado ou se ele já chegou ao limite indicado, leia [bebê conforto até quando usar](/blog/bebe-conforto-ate-quando-usar/). O cinto que prende o bebê na concha é separado do cinto do carro ou da base que prende a concha ao veículo.
+
+## O que muda no cinto da Litet, da Cosco e da Safety 1st
+
+A localização do botão de liberação varia entre modelos e versões da mesma marca. Por isso, procure o nome exato na etiqueta e consulte o manual daquela cadeira. Nossa equipe analisou e comparou as fichas destes modelos quanto à regulagem:
+
+| Modelo | O que a ficha informa sobre o ajuste |
+|---|---|
+| [Cosco Progress](/reviews/cosco-progress/) | Apoio de cabeça com 9 alturas, regulado junto com o cinto |
+| [Safety 1st Multifix](/reviews/safety-1st-multifix/) | Cinto e apoio de cabeça regulam juntos |
+| [Litet All Stages Fix 2.0](/reviews/litet-all-stages-fix-2/) | Apoio de cabeça com 14 posições |
+
+Antes de trocar uma multigrupo para o modo de assento de elevação, veja no manual onde retirar ou guardar as alças. A passagem depende do limite da cadeira, e não só da idade.
 
 ## Na prática: o checklist de dois minutos antes de sair
 

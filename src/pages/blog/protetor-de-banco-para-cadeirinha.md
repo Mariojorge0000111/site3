@@ -90,6 +90,10 @@ O protetor que fica pendurado nas costas do banco da frente, contra os chutes da
 
 Para comparar a forma de instalação de vários modelos, use o [comparador de cadeirinhas](/comparador/).
 
+## Leia também
+
+A escolha do lugar vem antes de qualquer acessório: compare [cadeirinha no banco do meio ou atrás do motorista](/blog/cadeirinha-no-banco-do-meio-ou-atras-do-motorista/).
+
 ## Fontes
 
 - Academia Americana de Pediatria (AAP), HealthyChildren.org, "Car Safety Seats: Information for Families", atualizado em 16/04/2026.

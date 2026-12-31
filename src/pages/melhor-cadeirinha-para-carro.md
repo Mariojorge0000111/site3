@@ -8,6 +8,12 @@ tituloAnalises: "As 10 cadeiras, uma por uma"
 intro: "A **Safety 1st i-NXT 360** é a melhor cadeirinha para carro que avaliamos: gira com a cadeira instalada, tem homologação i-Size e vai do nascimento aos 36 kg. Se o seu carro não tem ISOFIX ou o orçamento é menor, a **Cosco Progress** resolve com o cinto do carro, e a **Safety 1st Multifix** funciona dos dois jeitos."
 data: "2026-10-31"
 atualizado: "2026-10-31"
+video:
+  id: "jMFl5WF7MVI"
+  titulo: "MELHOR CADEIRINHA DE BEBÊ PARA CARRO 2026: TOP 5 (avaliamos 17 modelos)"
+  descricao: "Seleção das melhores cadeirinhas de bebê para carro, a partir da avaliação de 17 modelos."
+  publicado: "2026-11-27T18:00:39-03:00"
+  duracao: "PT4M55S"
 produtos:
   - slug: "safety-1st-i-nxt-360"
     selo: "Melhor no geral"

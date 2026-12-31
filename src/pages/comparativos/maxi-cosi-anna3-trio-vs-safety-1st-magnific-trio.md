@@ -6,6 +6,12 @@ h1: "Maxi-Cosi Anna³ Trio ou Safety 1st Magnific Trio: qual travel system vale 
 intro: "Se você anda muito a pé, quer o recém-nascido deitado num moisés e precisa de cesto grande, o **Anna³ Trio** justifica o preço. Se o carrinho vai mais do carro para o passeio e o orçamento é mais curto, o **Magnific Trio** entrega carrinho, bebê conforto e base gastando bem menos."
 data: "2026-12-03"
 atualizado: "2026-12-03"
+video:
+  id: "dqAfADrhhuw"
+  titulo: "Anna³ Trio vs Magnific Trio: qual travel system comprar?"
+  descricao: "Comparação entre os travel systems Maxi-Cosi Anna³ Trio e Safety 1st Magnific Trio."
+  publicado: "2026-12-04T12:00:36-03:00"
+  duracao: "PT5M15S"
 secao: { nome: "Comparativos", url: "/comparativos/" }
 faq:
   - p: "Qual é melhor, Anna³ Trio ou Magnific Trio?"

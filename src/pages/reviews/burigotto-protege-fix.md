@@ -6,6 +6,12 @@ descricao: "Review do Burigotto Protege Fix: assento de elevação com encosto e
 h1: "Review Burigotto Protege Fix: assento de elevação com ISOFIX que cabe no orçamento"
 data: "2026-10-31"
 atualizado: "2026-10-31"
+video:
+  id: "ufhwrGSaIjU"
+  titulo: "Burigotto Protege Fix vale a pena? Prós e limitações"
+  descricao: "Prós e limitações do assento de elevação Burigotto Protege Fix."
+  publicado: "2026-12-12T11:00:40-03:00"
+  duracao: "PT6M44S"
 alternativas: ["chicco-gofit-plus", "fisher-price-maxguard", "cosco-progress"]
 faq:
   - p: "O ISOFIX do Protege Fix segura a criança?"

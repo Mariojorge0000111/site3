@@ -11,6 +11,12 @@ capa: "baby in car seat"
 capaAlt: "Mãe sorrindo para o bebê sentado na cadeirinha do carro"
 data: "2026-10-31"
 atualizado: "2026-10-31"
+video:
+  id: "GY9hiwCwfhY"
+  titulo: "Grupos da cadeirinha 0+, 1, 2 e 3: qual usar em cada fase"
+  descricao: "Os grupos da cadeirinha 0+, 1, 2 e 3 e qual dispositivo usar em cada fase."
+  publicado: "2026-12-11T18:00:06-03:00"
+  duracao: "PT7M19S"
 faq:
   - p: "Cadeirinha 0 a 36 kg é de qual grupo?"
     r: "É uma multigrupo, que cobre os grupos 0+, 1, 2 e 3 numa peça só. Ela começa como cadeira de costas para o recém-nascido e termina como assento de elevação. Confira no manual até quantos quilos ela fica de costas, porque isso muda bastante de um modelo para outro."

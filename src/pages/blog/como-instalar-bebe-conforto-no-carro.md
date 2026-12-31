@@ -134,6 +134,10 @@ Uma boa rotina é fazer o teste de firmeza toda vez que for abastecer. É rápid
 
 **Se ainda está escolhendo o modelo:** começaria pelo ranking dos [melhores bebês conforto](/melhor-bebe-conforto/), que separa as opções por tipo de instalação e mostra o que cada uma pede do seu carro.
 
+## Leia também
+
+Com o bebê conforto preso ao carro, confira também [como ajustar o cinto da cadeirinha](/blog/como-ajustar-o-cinto-da-cadeirinha/), que é o que segura o bebê dentro dela.
+
 ## Fontes
 
 - Resolução Contran nº 819/2021: gov.br/transportes.

@@ -11,6 +11,12 @@ capa: "car seat buckle"
 capaAlt: "Mão segurando a fivela de um cinto de segurança"
 data: "2026-10-31"
 atualizado: "2026-10-31"
+video:
+  id: "lii3olVFJrM"
+  titulo: "Selo Inmetro na cadeirinha: como consultar antes de comprar"
+  descricao: "Como consultar o selo do Inmetro antes de comprar uma cadeirinha."
+  publicado: "2026-12-10T19:00:12-03:00"
+  duracao: "PT6M56S"
 faq:
   - p: "Toda cadeirinha precisa ter selo do Inmetro?"
     r: "Sim. Desde a Portaria Inmetro 246/2021, a certificação é compulsória e o registro no Inmetro é exigido para vender o produto no país. Isso vale para bebê conforto, cadeirinha e assento de elevação. Produto sem registro à venda no Brasil está irregular."
@@ -136,3 +142,5 @@ E, claro, devolva a compra. Uma cadeira sem certificação não tem como provar 
 ## No mesmo assunto
 
 O selo é um filtro, não a escolha inteira. O passo a passo de [como escolher cadeirinha](/blog/como-escolher-cadeirinha/) junta carro, fase e norma.
+
+Além do registro no Inmetro, a cadeira precisa ser adequada à criança. A tabela está no guia da [lei da cadeirinha](/guias/lei-da-cadeirinha/).

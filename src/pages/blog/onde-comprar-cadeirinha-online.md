@@ -102,6 +102,10 @@ Por isso a gente sugere: instale a cadeira no carro nos primeiros dias, faça o 
 
 Para escolher o modelo antes de abrir a loja, veja as listas de [melhor cadeirinha para carro](/melhor-cadeirinha-para-carro/) e de [melhor bebê conforto](/melhor-bebe-conforto/), ou use o [comparador](/comparador/).
 
+## Leia também
+
+Antes de comparar anúncios, leia a [lei da cadeirinha](/guias/lei-da-cadeirinha/) para saber qual dispositivo é obrigatório para a fase da criança.
+
 ## Fontes
 
 - Código de Defesa do Consumidor, Lei nº 8.078/1990, arts. 26 e 49: planalto.gov.br.

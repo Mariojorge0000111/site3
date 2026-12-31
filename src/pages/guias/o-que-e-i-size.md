@@ -6,6 +6,12 @@ h1: "O que é i-Size (R129): norma, Inmetro e quando a cadeirinha i-Size vale a 
 intro: "i-Size é a categoria de cadeirinhas da norma europeia UN R129: classifica pela altura da criança, inclui teste de impacto lateral e só permite o bebê de costas (ou deitado de lado) abaixo de 15 meses. No Brasil ela é aceita pelo Inmetro, ao lado da NBR 14400 e da norma americana FMVSS 213."
 data: "2026-10-31"
 atualizado: "2026-12-09"
+video:
+  id: "ev6l3aQuFMw"
+  titulo: "Cadeirinha i-Size: o que muda da R44 e quando vale a pena"
+  descricao: "O que muda na cadeirinha i-Size em relação à R44 e quando vale a pena."
+  publicado: "2026-12-07T19:00:38-03:00"
+  duracao: "PT8M56S"
 secao: { nome: "Guias", url: "/guias/" }
 faq:
   - p: "O que significa i-Size na cadeirinha?"

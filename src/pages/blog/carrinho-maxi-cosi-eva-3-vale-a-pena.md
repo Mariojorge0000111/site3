@@ -10,6 +10,12 @@ capa: "carrinho-maxi-cosi-eva-3-vale-a-pena"
 capaAlt: "Carrinho de bebê compacto Maxi-Cosi Eva³ aberto"
 data: "2026-12-31"
 atualizado: "2026-12-31"
+video:
+  id: "qYzWBtQyQsU"
+  titulo: "Maxi-Cosi Eva³ Trio vs Burigotto Rio 22: vale pagar mais?"
+  descricao: "Comparação entre os travel systems Maxi-Cosi Eva³ Trio e Burigotto Rio 22."
+  publicado: "2026-12-23T14:00:09-03:00"
+  duracao: "PT7M8S"
 faq:
   - p: "O carrinho Maxi-Cosi Eva³ serve para recém-nascido?"
     r: "Sim. O encosto do Maxi-Cosi Eva³ reclina quase totalmente na posição berço com ajuste de apoio para os pés e cinto de 5 pontos, permitindo uso desde o nascimento. Na versão Eva³ Trio, você também pode encaixar o bebê conforto direto no chassi."

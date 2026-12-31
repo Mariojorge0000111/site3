@@ -11,6 +11,12 @@ capa: "pexels 3875082"
 capaAlt: "Roupinhas de recém-nascido, body e babadores espalhados sobre uma colcha cinza"
 data: "2026-11-17"
 atualizado: "2026-11-17"
+video:
+  id: "90YNo_dd9ug"
+  titulo: "Bebê conforto na saída da maternidade: como instalar e usar"
+  descricao: "Como instalar e usar o bebê conforto na saída da maternidade."
+  publicado: "2026-12-13T15:00:14-03:00"
+  duracao: "PT6M53S"
 faq:
   - p: "O bebê precisa sair da maternidade no bebê conforto?"
     r: "Sim. Pela Resolução Contran 819/2021, a criança de até 1 ano ou até 13 kg viaja no bebê conforto ou numa cadeira conversível, de costas e no banco de trás. Não existe exceção para o trajeto da maternidade em carro particular."
@@ -117,6 +123,10 @@ O que a gente faria: levar o bebê conforto e instalar com o cinto de 3 pontos d
 **Carro com ISOFIX e orçamento folgado:** o [Maxi-Cosi Pebble 360 Pro²](/reviews/maxi-cosi-pebble-360-pro/), com base ISOFIX e perna de apoio. Ele não compensa se a ideia é usar o bebê conforto só para sair da maternidade.
 
 Os quatro estão no ranking de [melhor bebê conforto](/melhor-bebe-conforto/).
+
+## Leia também
+
+Nos meses seguintes à maternidade, acompanhe o crescimento do bebê pelo guia [bebê conforto até quando usar](/blog/bebe-conforto-ate-quando-usar/).
 
 ## Fontes
 

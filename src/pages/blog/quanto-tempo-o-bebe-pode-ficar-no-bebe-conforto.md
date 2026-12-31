@@ -11,6 +11,12 @@ capa: "pexels 6182086"
 capaAlt: "Mãe sorrindo para o bebê no bebê conforto, no banco de trás do carro"
 data: "2026-11-03"
 atualizado: "2026-12-07"
+video:
+  id: "xbbiAGTK2vY"
+  titulo: "Quanto tempo o bebê pode ficar no bebê conforto? Regra 2h"
+  descricao: "Quanto tempo o bebê pode ficar no bebê conforto e como funciona a regra de 2 horas."
+  publicado: "2026-11-28T21:20:42-03:00"
+  duracao: "PT6M48S"
 faq:
   - p: "Qual é a regra das 2 horas do bebê conforto?"
     r: "É a orientação de não deixar o bebê mais de 2 horas seguidas no bebê conforto. Ela vem de fabricantes e entidades de segurança infantil, principalmente europeias, e não de uma lei. Depois desse tempo, a ideia é parar, tirar o bebê da concha e deixá-lo deitado de costas por um tempo antes de seguir."

@@ -103,6 +103,10 @@ A vontade da criança de "ir como os maiores" não está na lista. Nem o anivers
 
 As opções de assento estão comparadas em [melhor assento de elevação](/melhor-assento-de-elevacao/). Quando chegar a dúvida seguinte, sair do assento, o teste está em [quando tirar o assento de elevação](/blog/quando-tirar-o-assento-de-elevacao/).
 
+## Leia também
+
+No ano seguinte, muitas crianças chegam ao limite do cinto de 5 pontos. Veja [cadeirinha para criança de 5 anos](/blog/cadeirinha-para-crianca-de-5-anos/).
+
 ## Fontes
 
 - [Resolução Contran nº 819/2021 (Ministério dos Transportes)](https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8192021.pdf/@@display-file/file)

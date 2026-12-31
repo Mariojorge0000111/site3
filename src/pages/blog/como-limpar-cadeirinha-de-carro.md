@@ -141,3 +141,5 @@ A concha do bebê conforto segue as mesmas regras da cadeirinha: capa conforme o
 ## No mesmo assunto
 
 Na hora de reinstalar depois da lavagem, confira se o [ISOFIX universal serve em qualquer carro](/blog/isofix-universal-serve-em-qualquer-carro/) antes de contar com o encaixe em qualquer banco.
+
+Com a capa de volta no lugar, siga o passo a passo de [como ajustar o cinto da cadeirinha](/blog/como-ajustar-o-cinto-da-cadeirinha/) antes da próxima saída.

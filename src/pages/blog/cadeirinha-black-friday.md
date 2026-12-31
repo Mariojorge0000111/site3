@@ -11,6 +11,12 @@ capa: "pexels 6214472"
 capaAlt: "Carrinho de compras em miniatura sobre o teclado de um notebook, ao lado de um caderno"
 data: "2026-11-15"
 atualizado: "2026-11-15"
+video:
+  id: "ieMkU1ZM8bQ"
+  titulo: "Cadeirinha na Black Friday 2026: 7 cuidados ANTES de comprar (não caia em cilada)"
+  descricao: "Cuidados antes de comprar uma cadeirinha na Black Friday."
+  publicado: "2026-11-24T06:00:24-03:00"
+  duracao: "PT4M59S"
 faq:
   - p: "Quando é a Black Friday 2026?"
     r: "Na sexta-feira, 27 de novembro de 2026. Muitas lojas antecipam ofertas ao longo do mês, então vale começar a acompanhar os preços desde já."
