@@ -9,7 +9,7 @@ tags: ["carrinho","maxi-cosi","leona-2","compacto","review"]
 capa: "carrinho-maxi-cosi-leona-2-vale-a-pena"
 capaAlt: "Review completo do carrinho Maxi-Cosi Leona² reversível compacto até 22 kg em 2027"
 data: "2027-01-01"
-atualizado: "2027-01-01"
+atualizado: "2027-01-02"
 faq:
   - p: "O Maxi-Cosi Leona² vai até quantos quilos?"
     r: "O Maxi-Cosi Leona² é certificado para uso desde recém-nascido até 22 kg (cerca de 4 anos), superando o limite de 15 kg do Maxi-Cosi Eva³ no Brasil."
@@ -90,7 +90,7 @@ O **Maxi-Cosi Leona²** vale muito a pena em 2027 para quem pode investir na lin
 
 ## Leia também no Cadeirinha Bebê
 
-- Carrinho de bebê Maxi-Cosi: qual o melhor modelo em 2027?
+- [Carrinho de bebê Maxi-Cosi: qual o melhor modelo em 2027?](/blog/carrinho-de-bebe-maxi-cosi-qual-o-melhor/)
 - Melhor carrinho de bebê até 22 kg em 2027
 - Maxi-Cosi Eva³ ou Safety 1st Spark Plus: qual escolher?
 - Melhor carrinho de bebê reversível em 2027
